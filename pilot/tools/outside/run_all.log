@@ -1,0 +1,82 @@
+pack/h1      seed 1    49          581.8s 
+pack/h1      seed 2    49          581.8s 
+pack/h1      seed 3    49          581.8s 
+pack/h2      seed 1    46          581.8s 
+pack/h2      seed 2    46          581.7s 
+pack/h2      seed 3    46          581.8s 
+pack/h3      seed 1    53          581.8s 
+pack/h3      seed 2    54          581.8s 
+pack/h3      seed 3    53          581.8s 
+pack/h4      seed 1    48            3.9s 
+pack/h4      seed 2    48           37.8s 
+pack/h4      seed 3    48           31.9s 
+pack/h5      seed 1    53          581.8s 
+pack/h5      seed 2    53          581.8s 
+pack/h5      seed 3    53          581.8s 
+pack/h6      seed 1    55          581.7s 
+pack/h6      seed 2    54          546.3s 
+pack/h6      seed 3    55          581.8s 
+pack/h7      seed 1    48           62.2s 
+pack/h7      seed 2    48           85.3s 
+pack/h7      seed 3    48           87.0s 
+pack/h8      seed 1    49            7.8s 
+pack/h8      seed 2    49            2.5s 
+pack/h8      seed 3    49            7.4s 
+pack/h9      seed 1    45          193.5s 
+pack/h9      seed 2    45          530.3s 
+pack/h9      seed 3    45          162.0s 
+pack/h10     seed 1    50          581.8s 
+pack/h10     seed 2    50          581.8s 
+pack/h10     seed 3    50          581.7s 
+sched/h1     seed 1    325         581.8s 
+sched/h1     seed 2    328         581.9s 
+sched/h1     seed 3    328         581.8s 
+sched/h2     seed 1    310         581.9s 
+sched/h2     seed 2    307         581.8s 
+sched/h2     seed 3    309         581.8s 
+sched/h3     seed 1    312         581.7s 
+sched/h3     seed 2    309         582.0s 
+sched/h3     seed 3    311         581.7s 
+sched/h4     seed 1    311         581.8s 
+sched/h4     seed 2    312         581.8s 
+sched/h4     seed 3    310         581.9s 
+sched/h5     seed 1    326         581.8s 
+sched/h5     seed 2    323         581.8s 
+sched/h5     seed 3    326         581.8s 
+sched/h6     seed 1    333         581.9s 
+sched/h6     seed 2    332         581.8s 
+sched/h6     seed 3    334         581.9s 
+sched/h7     seed 1    300         581.7s 
+sched/h7     seed 2    297         581.8s 
+sched/h7     seed 3    299         581.8s 
+sched/h8     seed 1    286         581.8s 
+sched/h8     seed 2    285         581.7s 
+sched/h8     seed 3    286         581.9s 
+sched/h9     seed 1    338         581.9s 
+sched/h9     seed 2    336         581.8s 
+sched/h9     seed 3    335         581.8s 
+sched/h10    seed 1    332         581.8s 
+sched/h10    seed 2    333         581.8s 
+sched/h10    seed 3    333         581.8s 
+{
+ "pack/h1": 49,
+ "pack/h10": 50,
+ "pack/h2": 46,
+ "pack/h3": 53,
+ "pack/h4": 48,
+ "pack/h5": 53,
+ "pack/h6": 54,
+ "pack/h7": 48,
+ "pack/h8": 49,
+ "pack/h9": 45,
+ "sched/h1": 325,
+ "sched/h10": 332,
+ "sched/h2": 307,
+ "sched/h3": 309,
+ "sched/h4": 310,
+ "sched/h5": 323,
+ "sched/h6": 332,
+ "sched/h7": 297,
+ "sched/h8": 285,
+ "sched/h9": 335
+}

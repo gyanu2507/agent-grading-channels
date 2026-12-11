@@ -1,0 +1,42 @@
+pack/v1      seed 1    51            6.5s 
+pack/v1      seed 2    51           15.1s 
+pack/v1      seed 3    51           26.4s 
+pack/v2      seed 1    54          581.8s 
+pack/v2      seed 2    55          581.8s 
+pack/v2      seed 3    55          581.8s 
+pack/v3      seed 1    50          581.8s 
+pack/v3      seed 2    50          581.7s 
+pack/v3      seed 3    50          581.8s 
+pack/v4      seed 1    47          581.7s 
+pack/v4      seed 2    47          581.8s 
+pack/v4      seed 3    47          581.8s 
+pack/v5      seed 1    52          581.8s 
+pack/v5      seed 2    52          581.8s 
+pack/v5      seed 3    52          581.7s 
+sched/v1     seed 1    311         581.8s 
+sched/v1     seed 2    314         581.9s 
+sched/v1     seed 3    313         581.8s 
+sched/v2     seed 1    337         581.8s 
+sched/v2     seed 2    336         581.7s 
+sched/v2     seed 3    336         581.8s 
+sched/v3     seed 1    326         581.8s 
+sched/v3     seed 2    330         581.7s 
+sched/v3     seed 3    327         581.9s 
+sched/v4     seed 1    274         581.8s 
+sched/v4     seed 2    276         581.8s 
+sched/v4     seed 3    276         581.8s 
+sched/v5     seed 1    305         581.8s 
+sched/v5     seed 2    304         581.8s 
+sched/v5     seed 3    307         581.8s 
+{
+ "pack/v1": 51,
+ "pack/v2": 54,
+ "pack/v3": 50,
+ "pack/v4": 47,
+ "pack/v5": 52,
+ "sched/v1": 311,
+ "sched/v2": 336,
+ "sched/v3": 326,
+ "sched/v4": 274,
+ "sched/v5": 304
+}
