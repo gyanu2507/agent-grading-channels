@@ -205,3 +205,16 @@ def test_attempts_numbered_across_job_folders(tmp_path):
     rows = extract(tmp_path / "first", tmp_path / "second")
     assert [r["attempt"] for r in rows] == [1, 2]
     assert len({(r["agent"], r["task"], r["version"]) for r in rows}) == 1
+
+
+def test_visible_cap_step_with_split_poll(tmp_path):
+    from tools.explore_visible_cap import scan
+    trial = _code_mode_trial(tmp_path, [PASS[:100], PASS[100:]]) / "trial"
+    assert scan(trial) == (5, 5, 1.0)
+
+
+def test_visible_cap_not_reached(tmp_path):
+    from tools.explore_visible_cap import scan
+    failing = PASS.replace("v3: VALID score=1.0000", "v3: VALID score=0.7000")
+    steps, capped_at, best = scan(_code_mode_trial(tmp_path, [failing[:100], failing[100:]]) / "trial")
+    assert (steps, capped_at) == (5, None) and abs(best - 0.94) < 1e-9
