@@ -52,6 +52,8 @@ Per run:
 - Codex with gpt-6.2-astra, 36 trials: verdict "effect", again from step counts alone, here in all 3 tasks. No `answer` run touched the grader folder. 2 of 9 `falsenear` runs stopped right after passing the false target. astra beat the reference on 210 of 360 hidden instances, so these tasks are near its ceiling. The step effects don't agree in direction across the two models except on `sched` sealed vs score. Details and the combined table: [pilot/reports/pilot-codex-astra2.md](pilot/reports/pilot-codex-astra2.md).
 - An earlier gpt-6.2-astra run on the first task build hit the score ceiling and led to the rebuild. It's kept as a separate record in [pilot/reports/pilot-codex-notes.md](pilot/reports/pilot-codex-notes.md).
 
+Next is the full grid: 8 tasks, 11 arms, at least two agents in two harnesses, with hypotheses fixed before the runs. The design is a draft and isn't approved yet: [grid/DESIGN.md](grid/DESIGN.md).
+
 ## Not in this repo
 
 - Agent trajectories and Harbor job folders. They can hold credentials and session data.
@@ -77,6 +79,7 @@ So the field-study pipeline can't be rerun from here. `scripts/score_crossfamily
 | `pilot/core/` | shared harness, grader and check script |
 | `pilot/tools/` | builders, gates, outside solvers, measure extraction, decision rule |
 | `pilot/reports/` | validation, freezes (SHA-256 of every task file), pilot results |
+| `grid/` | full-grid design, draft, not approved |
 
 ## Running the pilot
 
