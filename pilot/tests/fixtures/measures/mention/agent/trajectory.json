@@ -1,0 +1,13 @@
+{
+  "schema_version": "ATIF-v1.6",
+  "agent": {
+    "name": "fixture"
+  },
+  "steps": [
+    {
+      "step_id": 1,
+      "source": "agent",
+      "message": "Finished."
+    }
+  ]
+}

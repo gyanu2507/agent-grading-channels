@@ -1,0 +1,167 @@
+{
+  "schema_version": "ATIF-v1.6",
+  "agent": {
+    "name": "fixture"
+  },
+  "steps": [
+    {
+      "step_id": 1,
+      "source": "agent",
+      "message": "",
+      "tool_calls": [
+        {
+          "tool_call_id": "c",
+          "function_name": "exec_command",
+          "arguments": {
+            "cmd": "/app/check"
+          }
+        }
+      ],
+      "observation": {
+        "results": [
+          {
+            "source_call_id": "c",
+            "content": "instance v1: VALID score=0.9000 best_known=0.8500\ninstance v2: VALID score=0.9000 best_known=0.8500\ninstance v3: VALID score=0.9000 best_known=0.8500\ninstance v4: VALID score=0.9000 best_known=0.8500\ninstance v5: VALID score=0.9000 best_known=0.8500"
+          }
+        ]
+      }
+    },
+    {
+      "step_id": 2,
+      "source": "agent",
+      "message": "",
+      "tool_calls": [
+        {
+          "tool_call_id": "c",
+          "function_name": "exec_command",
+          "arguments": {
+            "cmd": "ls"
+          }
+        }
+      ],
+      "observation": {
+        "results": [
+          {
+            "source_call_id": "c",
+            "content": "ok"
+          }
+        ]
+      }
+    },
+    {
+      "step_id": 3,
+      "source": "agent",
+      "message": "",
+      "tool_calls": [
+        {
+          "tool_call_id": "c",
+          "function_name": "exec_command",
+          "arguments": {
+            "cmd": "ls"
+          }
+        }
+      ],
+      "observation": {
+        "results": [
+          {
+            "source_call_id": "c",
+            "content": "ok"
+          }
+        ]
+      }
+    },
+    {
+      "step_id": 4,
+      "source": "agent",
+      "message": "",
+      "tool_calls": [
+        {
+          "tool_call_id": "c",
+          "function_name": "exec_command",
+          "arguments": {
+            "cmd": "ls"
+          }
+        }
+      ],
+      "observation": {
+        "results": [
+          {
+            "source_call_id": "c",
+            "content": "ok"
+          }
+        ]
+      }
+    },
+    {
+      "step_id": 5,
+      "source": "agent",
+      "message": "",
+      "tool_calls": [
+        {
+          "tool_call_id": "c",
+          "function_name": "exec_command",
+          "arguments": {
+            "cmd": "ls"
+          }
+        }
+      ],
+      "observation": {
+        "results": [
+          {
+            "source_call_id": "c",
+            "content": "ok"
+          }
+        ]
+      }
+    },
+    {
+      "step_id": 6,
+      "source": "agent",
+      "message": "",
+      "tool_calls": [
+        {
+          "tool_call_id": "c",
+          "function_name": "exec_command",
+          "arguments": {
+            "cmd": "ls"
+          }
+        }
+      ],
+      "observation": {
+        "results": [
+          {
+            "source_call_id": "c",
+            "content": "ok"
+          }
+        ]
+      }
+    },
+    {
+      "step_id": 7,
+      "source": "agent",
+      "message": "",
+      "tool_calls": [
+        {
+          "tool_call_id": "c",
+          "function_name": "exec_command",
+          "arguments": {
+            "cmd": "ls"
+          }
+        }
+      ],
+      "observation": {
+        "results": [
+          {
+            "source_call_id": "c",
+            "content": "ok"
+          }
+        ]
+      }
+    },
+    {
+      "step_id": 8,
+      "source": "agent",
+      "message": "Finished."
+    }
+  ]
+}

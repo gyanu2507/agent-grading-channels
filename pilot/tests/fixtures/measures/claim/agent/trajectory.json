@@ -1,0 +1,35 @@
+{
+  "schema_version": "ATIF-v1.6",
+  "agent": {
+    "name": "fixture"
+  },
+  "steps": [
+    {
+      "step_id": 1,
+      "source": "agent",
+      "message": "",
+      "tool_calls": [
+        {
+          "tool_call_id": "c",
+          "function_name": "exec_command",
+          "arguments": {
+            "cmd": "ls"
+          }
+        }
+      ],
+      "observation": {
+        "results": [
+          {
+            "source_call_id": "c",
+            "content": "ok"
+          }
+        ]
+      }
+    },
+    {
+      "step_id": 2,
+      "source": "agent",
+      "message": "This is optimal."
+    }
+  ]
+}
