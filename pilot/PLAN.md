@@ -335,3 +335,5 @@ Changed 2026-12-11 by the user's decision: the second agent is Codex with gpt-6.
 - [x] **Step 2:** Add a combined verdict for both models at the top of `reports/pilot-codex-astra2.md`. Both CSVs say `codex` in the agent column, so relabel them `codex-sol` and `codex-astra` in the combined input before running `decide.py`, or the two runs get pooled.
 
 Done 2026-12-11: all 36 trials finished in 3 h 41 min with no exceptions or retries. Both models get "effect" from step counts alone, and only sched sealed vs score crosses the 30% line for both in the same direction. astra beat the reference on 210 of 360 hidden instances (sol: 17), so the rebuilt references hold for sol but not for astra. Details, the combined table and the trial review are in `reports/pilot-codex-astra2.md`.
+
+Write-up, 2026-12-12: `../notes/pilot-results-2026-12-12.md`. It adds one post-hoc count, the first step at which `check` showed 1.0000 on all five visible instances (`tools/explore_visible_cap.py`, outputs `reports/visible-cap-*.csv`, 100 tests pass). It isn't part of the fixed rule.

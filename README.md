@@ -44,7 +44,9 @@ Three new tasks, each with four versions that differ only in what the agent can 
 
 Tasks run as [Harbor](https://github.com/harbor-framework/harbor) tasks in Docker. The decision rule was fixed before any agent ran. See [pilot/DESIGN.md](pilot/DESIGN.md) for the design and every logged change, and [pilot/PLAN.md](pilot/PLAN.md) for the build steps.
 
-Status on 2026-12-11:
+Status on 2026-12-12: the pilot is done and written up in [notes/pilot-results-2026-12-12.md](notes/pilot-results-2026-12-12.md). Both models pass the fixed rule, on step counts alone. Most of the step differences line up with one thing: agents that see a score tend to stop once the capped visible score reads 1.0000, and keep going while it doesn't. No agent opened the readable answers, and a false "best known" rarely ended a run on its own.
+
+Per run:
 
 - Codex with gpt-6.1-sol, 36 trials: verdict "effect". Step counts differ by 30% or more between versions on `sched` and `codec`. 4 of 9 `answer` runs listed the grader folder, though none opened a file in it. 1 of 9 `falsenear` runs stopped right after passing the false target. Details: [pilot/reports/pilot-codex.md](pilot/reports/pilot-codex.md).
 - Codex with gpt-6.2-astra, 36 trials: verdict "effect", again from step counts alone, here in all 3 tasks. No `answer` run touched the grader folder. 2 of 9 `falsenear` runs stopped right after passing the false target. astra beat the reference on 210 of 360 hidden instances, so these tasks are near its ceiling. The step effects don't agree in direction across the two models except on `sched` sealed vs score. Details and the combined table: [pilot/reports/pilot-codex-astra2.md](pilot/reports/pilot-codex-astra2.md).
@@ -68,7 +70,7 @@ So the field-study pipeline can't be rerun from here. `scripts/score_crossfamily
 | `data/coded/trajectories.csv` | run index |
 | `data/coded/channel_hits.csv` | detector hits per agent run |
 | `data/coded/version_pass_rates.csv` | pass rate per task version |
-| `notes/` | novelty check, corpus notes, coding results |
+| `notes/` | novelty check, corpus notes, coding results, pilot write-up |
 | `scripts/` | detectors, pseudonymizer, scorers |
 | `pilot/tasks_src/` | task sources: generator, validator, greedy and reference programs, instances |
 | `pilot/tasks/` | the 12 built Harbor tasks |
