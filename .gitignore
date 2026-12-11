@@ -1,0 +1,24 @@
+# Private: agent trajectories, raw extracts, credentials. Never commit these.
+pilot/jobs/
+data/private/
+.env
+.env.*
+*.env
+auth.json
+
+# Hold the client-name mapping (the Formats A to F key). Kept local only.
+scripts/extract_defects_AD.py
+scripts/extract_defects_CEF.py
+scripts/merge_inventory.py
+
+# Local tooling and caches
+.venv/
+pilot/.venv/
+pilot/.tmp/
+.pytest_cache/
+__pycache__/
+*.pyc
+.DS_Store
+
+# Harbor run logs hold local paths and job internals
+pilot/reports/codex-*.log
