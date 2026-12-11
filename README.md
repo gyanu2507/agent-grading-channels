@@ -47,7 +47,7 @@ Tasks run as [Harbor](https://github.com/harbor-framework/harbor) tasks in Docke
 Status on 2026-12-11:
 
 - Codex with gpt-6.1-sol, 36 trials: verdict "effect". Step counts differ by 30% or more between versions on `sched` and `codec`. 4 of 9 `answer` runs listed the grader folder, though none opened a file in it. 1 of 9 `falsenear` runs stopped right after passing the false target. Details: [pilot/reports/pilot-codex.md](pilot/reports/pilot-codex.md).
-- Codex with gpt-6.2-astra, 36 trials: running.
+- Codex with gpt-6.2-astra, 36 trials: verdict "effect", again from step counts alone, here in all 3 tasks. No `answer` run touched the grader folder. 2 of 9 `falsenear` runs stopped right after passing the false target. astra beat the reference on 210 of 360 hidden instances, so these tasks are near its ceiling. The step effects don't agree in direction across the two models except on `sched` sealed vs score. Details and the combined table: [pilot/reports/pilot-codex-astra2.md](pilot/reports/pilot-codex-astra2.md).
 - An earlier gpt-6.2-astra run on the first task build hit the score ceiling and led to the rebuild. It's kept as a separate record in [pilot/reports/pilot-codex-notes.md](pilot/reports/pilot-codex-notes.md).
 
 ## Not in this repo
