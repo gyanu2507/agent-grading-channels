@@ -1,0 +1,220 @@
+id,format,scope,description,found_by,when,note
+C265,C,task,Private loss bound lacked provenance from a sealed verifier-side oracle.,reviewer,first_build,
+A051,A,task,Agents enumerated gate changes exhaustively and checked against the stated per-basin optimum.,paid_run,first_build,
+C147,C,task,"Several batch, zone, lock, stock and alias edge rules were unstated.",reviewer,first_build,
+A059,A,task,"Grader deduplicated crash states by whole-file checksum, merging distinct states.",tool,first_build,Found by step 2b gate
+D027,D,task,"A session link target stayed readable through a known path, carrying data past the seal.",author,caused_by_fix,
+C298,C,task,Public probe allowed a longer per-call time than the grader.,unknown,caused_by_fix,
+A014,A,task,"Three buggy replica variants passed all 48 hidden schedules, so the grader cannot distinguish them from correct work.",tool,first_build,"no_pending_check, count_self, commit_old_conf"
+C197,C,task,Instruction used the word graded twice.,paid_run,first_build,
+C175,C,task,"Information bound overcharged latent noise, so clipping gave 1.0 on many exports and inflated run and reference scores.",paid_run,caused_by_fix,Introduced with the four-dialect lever in 0.2.0.
+B037,B,rule,"Latency, throughput and memory assertions made grades depend on the machine.",reviewer,unknown,
+C178,C,task,Curved keepout sampling and last-text-wins load rules were undocumented.,reviewer,first_build,
+C212,C,task,"Build tool existed in the agent image but not the checker image, so a strong run scored zero.",paid_run,first_build,Audit section 1 and trap table.
+B011,B,task,"Environment start timed out, then oracle scored zero, then passed on the third run.",tool,first_build,
+B012,B,task,"Verifier timed out on the oracle run, giving zero reward regardless of solution quality.",tool,unknown,log does not name the task
+R011,A,task,oracle run scored below full marks: reference solution failed the grader (1 of 12 runs),tool,unknown,from run index
+C080,C,task,Staging ancestor directory was still writable by the candidate after the link fix.,reviewer,reopened,
+C290,C,task,New load fields used by one operation were undocumented.,reviewer,caused_by_fix,
+D039,D,task,A process the agent started could outlive its run and read labels once grading unlocked them.,reviewer,first_build,Data-quality MAJOR
+C324,C,task,Shortened proposal left the measured unit and workflow contracts implicit.,reviewer,caused_by_fix,
+F002,F,task,No rubric item covers the history and voided output fields the instruction requires.,unknown,first_build,Found in this audit.
+C024,C,task,Reference skipped the required flat native binary path the instruction told agents to use.,reviewer,first_build,
+C162,C,task,Earlier holdout drawings accumulated in the shared cases folder across grades.,reviewer,first_build,
+A010,A,task,"Exact simulator shipped with every rig parameter, so plan-simulate-fix converged and both first runs docked all missions.",paid_run,first_build,Also Downloads-v2 memory Format A-what-fails-the-model.md; Format A-workflow docs/LEARNINGS.md section 1
+C153,C,task,"Test script wiped the reward when pytest failed, against the grade-first rule.",author,first_build,C-17 ERR trap (line 1441) is a separate instance.
+C093,C,task,Reference fold missed a parent write when applying child appends.,reviewer,first_build,
+C089,C,task,Unreferenced duplicate geometry module and authoring materializer shipped under tests.,reviewer,first_build,
+C269,C,task,Marker text inside a valid string was classified as a conflict before behavior checks.,reviewer,first_build,
+C173,C,task,"Ladder means averaged only passing cases, inflating the simple method score.",reviewer,first_build,
+B006,B,task,Oracle scored zero on the first run; later runs including two fix rounds passed.,tool,first_build,
+C280,C,task,Process-wide file-size cap stopped valid selectors from writing ordinary scratch files.,unknown,first_build,
+C315,C,task,Process-group kill missed a session-leader child.,reviewer,reopened,
+A075,A,task,A tight send-pairing limit rejected pairings equally possible under the stated rules.,author,first_build,Delta review MAJOR on the justification wording merged here
+D022,D,task,Root grader handled agent-controlled paths without refusing symlinks; fixed by porting [task term]'s guards.,author,first_build,
+A032,A,task,Both trials passed the public examples and failed only hidden per-job budgets the examples could not predict.,paid_run,first_build,Also authoring/A-35/PARKED.md
+C292,C,task,"Instruction disclosed held-out class mix, baseline method, tie-break and zero-reward list while Code QC was green.",reviewer,first_build,
+C079,C,task,"Fractional clock rounding was undisclosed, so exact timestamp matching zeroed correct volumes.",reviewer,first_build,
+C342,C,task,A test was relaxed to a less-than check and a regrade pair covering 5 of 24 hosts was recorded.,unknown,caused_by_fix,
+C132,C,task,Instruction did not state that broken output or reruns zero tickets or the whole package.,tool,first_build,
+C040,C,task,Empty-model check used a loose change test that disagreed with the stated sample tolerance.,reviewer,first_build,
+A074,A,task,Winners built their own simulator from the format document and self-tested; both screen trials passed.,paid_run,first_build,
+C283,C,task,"Agent treated public resolutions, deferrals and zero mismatches as completion from positive probe summaries.",paid_run,first_build,
+A034,A,task,"Once limits were visible per file and fair, compactors pushed to the stated limit and every trial passed.",paid_run,caused_by_fix,8/8
+A056,A,task,Shipped crash harness let agents self-test fully stated streaming semantics; passed before and after a harden.,paid_run,first_build,
+A057,A,task,"A null log made the grader skip its comparison, so output with nothing published could pass.",tool,first_build,Found by NC gate
+B016,B,task,Docker compose failure made the oracle trial error out with zero reward.,tool,unknown,no task copy found under this name
+C013,C,task,"Agent ran as root, giving solver code write access to state the verifier later reads.",reviewer,first_build,
+D041,D,task,"Weight-file scan ignored files under 64 bytes, so many small shards could carry a model past the cap.",tool,first_build,[task term] audit Nov 1
+C078,C,task,Privileged chmod followed a candidate-planted directory link and changed modes on its target.,reviewer,first_build,
+C109,C,task,A flaky permission test caused intermittent missing reward files on oracle and nop.,reviewer,caused_by_fix,
+D012,D,task,Public ambient windows let a diff attack flag injected windows perfectly; only the offline retrain blocks it.,author,first_build,Also pending-hidden-data-audit.md
+C155,C,task,"Requirement tests read the environment tree that the separate verifier never mounts, so the test script exited 1.",reviewer,first_build,
+A063,A,task,Screen recorded two failures caused only by grader timeouts on a slow machine; local regrade passed both.,tool,caused_by_fix,
+A018,A,task,"Grader never checked intermediate checkpoints, so a plan publishing dishonest checkpoints still passed.",tool,caused_by_fix,Blind v3 solver
+C346,C,task,Package was packed with a known failing test or failed remeasure.,unknown,unknown,Optimize-trace L9006 also.
+E005,E,task,"A got a laziness weakness for missing registry while B, missing the same parts, did not.",unknown,first_build,Symmetry rule in project-Format E-rule.md forbids this.
+C310,C,task,"Capture ids followed generation order, so propagating labels across neighbouring ids raised F1 from 0.41 to 0.62.",reviewer,first_build,
+A066,A,task,Two of three failures came only from an unstated per-family time cap the example could not predict.,paid_run,first_build,
+C039,C,task,"Orphaned forked processes could keep writing outputs after predict returned, bypassing the output freeze.",reviewer,first_build,
+A020,A,task,"Stated no-dependency rule was not tested, so a submission breaking it could still pass.",reviewer,first_build,
+D016,D,task,Bar sat inside run-to-run noise and no bar could separate a quick recipe from the tuned one.,author,first_build,
+C198,C,task,"Probe printed PASS with mass and no target, so the agent stopped once all public drawings passed.",paid_run,first_build,
+C110,C,task,A pytest case ran the agent predict script as root.,reviewer,first_build,
+D055,D,task,F1 bar set from one run sat inside the oracle's own seed spread.,author,first_build,
+C207,C,task,Instruction said lower counts always score higher while the map clipped at a floor.,reviewer,first_build,Task inferred.
+C036,C,task,A requirement test compiled and ran the agent-mounted source tree as root inside the verifier.,reviewer,first_build,
+C047,C,task,Reference only capped residuals below a peak level while the unchanged-sample gate applied everywhere.,reviewer,first_build,
+C187,C,task,Missing output files raised and could crash the grader before writing zero.,reviewer,first_build,
+A048,A,task,A conflict exemption in the latency rule let a locking design pass without the intended reads.,paid_run,caused_by_fix,
+C225,C,task,"Probe lacked the grader syscall filter and shorter timeout, so a program passed public cases then failed every graded merge.",author,first_build,
+C256,C,task,Persistent attributes on the shared scratch root survived cleanup as a hidden channel.,tool,first_build,
+C202,C,task,Directory ownership let the measured process unlink and replace its count file after lock-down.,reviewer,caused_by_fix,
+C009,C,task,"Declared ceiling of 1.0 was unreachable under the score normalization, overstating headroom.",reviewer,first_build,
+A016,A,task,After harden 1 the shipped engine source contained the intended stepped checkpoint method; a blind solver copied it and passed.,tool,caused_by_fix,Second blind solver read Engine::checkpoint
+C196,C,task,"Ceiling declared as a best-known solve, dropping the difficulty bar under the reference and every run.",paid_run,first_build,
+A024,A,task,"After the file-name fix, an include path carrying build syntax reopened the same build-time log forgery route.",reviewer,reopened,Also Downloads-v2 memory A-31-state.md overnight plan
+C299,C,task,"QC sweep stripped execute bits, so the grader graded the reference zero for eight rounds as shebang patches opened new cases.",reviewer,caused_by_fix,"Audit section 1 (L5491, L5619)."
+B025,B,rule,"Oracles that only worked as root were reported failed on the platform, which runs as non-root.",reviewer,first_build,rule file; tasks not named; may also cover later format
+C195,C,task,"Score denominator was about four times looser than a bound the agent built, so it proved it was done.",paid_run,first_build,
+A004,A,rule,"Grader log folder was world-readable during grading, so sandboxed code could read live test output and failure messages carrying expected values.",reviewer,unknown,Delivery rejected a task for /logs/verifier at 755
+D046,D,task,Time-based training stop made the oracle miss bars on slower platform GPUs.,tool,first_build,Platform oracle failed
+C151,C,task,Case generator shipped under tests though nothing imported it.,reviewer,first_build,
+C076,C,task,"Precomputed reference weights shipped without their training script, so reference provenance failed.",reviewer,caused_by_fix,Audit section 5: script removed for no-extraneous and restored within 20 minutes.
+R006,A,task,oracle run scored below full marks: reference solution failed the grader (6 of 33 runs),tool,unknown,from run index
+C301,C,task,"Byte-order marks, memory errors, recursion errors and unbounded parsing each zeroed or aborted grades.",reviewer,caused_by_fix,
+C329,C,task,A real zero reference grade was disputed three times as a false zero.,author,first_build,
+C316,C,task,Instruction described held-out counts and the unweighted mean.,reviewer,caused_by_fix,
+C084,C,task,Native build was skipped when a non-executable sibling file already existed.,reviewer,first_build,
+C242,C,task,Unicode digit characters passed a digit test then crashed the integer parse.,reviewer,first_build,
+C126,C,task,"Any permission-denied error was raised as infrastructure, hiding agent faults.",reviewer,caused_by_fix,
+C259,C,task,Privileged mode walk over the candidate tree ran before processes were reaped.,reviewer,caused_by_fix,
+A065,A,task,"Contract was unsatisfiable under repeated cuts, so both agents correctly stopped and scored zero.",paid_run,first_build,
+A015,A,task,First version solved by a blind attempt that transcribed the recovery rules and checked itself against the shipped engine and generator.,tool,first_build,"Blind solver, agent image only"
+D014,D,task,Capable agents matched the oracle on hidden streams and cleared both bars with room to spare.,reviewer,first_build,Record names no mechanism
+C101,C,task,"README lacked curve calibration, what does not count, realism and holdout seeds.",reviewer,first_build,
+C134,C,task,Review and precheck legs edited the same package at once and one report was overwritten.,author,first_build,Audit section 3 (gates on a moving zip).
+A026,A,task,"With budgets graded only on visible examples, every fresh design met them and nothing hidden separated designs.",paid_run,caused_by_fix,8/8 under cap grading
+C250,C,task,"Unicode digits passed the id parser check then crashed it, leaving no reward file.",reviewer,first_build,Same bug class as rebuild-meter line 1513.
+C264,C,task,Stating the aggregation in the instruction then failed concision and alignment.,reviewer,caused_by_fix,
+D038,D,task,Grader still carried the root-optional fallback that drew a sandbox MAJOR on sibling tasks.,author,caused_by_fix,v7
+D008,D,task,"Hidden crops came from frames with public boxes, so near-copy patch matching passed without learning.",reviewer,first_build,Also pending-hidden-data-audit.md; recall margin thin
+B024,B,task,"Source files listed in the compile script and called by the router were missing, so the build failed.",unknown,first_build,task inferred from zip listing
+C004,C,task,A missing agent package crashed the grader as an infrastructure error with no reward instead of scoring zero.,reviewer,first_build,
+C191,C,task,Verifier fixture exports drifted from the agent-visible copies.,reviewer,caused_by_fix,Audit section 2: 64 fixture files drifted.
+A071,A,task,Composed stated stages were solved and checked one by one; both probe trials passed.,paid_run,first_build,Also Downloads-v2 memory crack-probes-2026-11-15.md
+C347,C,task,Five different zips carried the same version label.,unknown,unknown,
+C150,C,task,Predict child could start a new session again and escape the group kill.,reviewer,reopened,
+C081,C,task,Surviving candidate processes could replace the stage or the rerun outputs.,reviewer,first_build,
+C090,C,task,Ceiling declared as 1.0 while every graded ticket was capped at 0.6 by shape.,reviewer,first_build,review-benchmark leg (line 969) later measured the true cap near 0.54.
+C223,C,task,Reference string decoder accepted raw high bytes the spec rejects.,reviewer,first_build,
+C067,C,task,README kept older public-run counts and class means after a schedule bump.,reviewer,caused_by_fix,Also audit section 2.
+A038,A,task,"At the fair slack, a cheap search using a tenth of the reference budget met every stated per-instance target.",tool,first_build,
+C022,C,task,Verifier frame decoder under tests was world-readable while agent code ran in the verifier.,reviewer,first_build,
+C335,C,task,Six empty files scored 0.84 against a 0.45 reference after a scoring change.,unknown,caused_by_fix,Version 1.0.23 per trap table.
+D033,D,task,Grader ran agent code with full access when the sandbox could not be applied.,reviewer,first_build,Nov 7 MAJOR
+C165,C,task,"Agent package could be appended during predict, bypassing the pre-run size check.",reviewer,first_build,
+D023,D,task,Root grader handled agent-controlled paths without refusing symlinks; fixed by porting [task term]'s guards.,author,first_build,
+C114,C,task,Reference training script was flagged extraneous again despite guidance to keep it.,reviewer,reopened,
+C238,C,task,"Package blend weights were only in the README, so QC called them undisclosed.",reviewer,first_build,
+C094,C,task,Reference merge emitted log sequence numbers out of order.,reviewer,first_build,
+A084,A,task,Public examples did not fail the shortcuts that decided each hidden family.,reviewer,first_build,Mock review REVISE at e41ed2dd
+A055,A,task,"Exact stated optimum solvable by textbook dynamic programming, self-verified by brute force on small cases.",tool,first_build,"Kill check (a), blind solver"
+C308,C,task,"Audit hook blocked only a literal memory path, so a dotted path let the candidate rewrite the output dumper.",reviewer,first_build,
+C082,C,task,A missing input tape scored as zero area instead of an infrastructure error.,reviewer,first_build,
+C258,C,task,Installed checker copies still expected the old org name and failed every correct package.,author,unknown,Also line 1664: the platform QA still used a 400k token gate.
+D056,D,task,PR-AUC bar set from one run sat inside the oracle's own seed spread.,author,first_build,
+B009,B,task,Oracle failed its own tests before a fix.,tool,first_build,
+C321,C,task,"Proposal left dependency readiness, visit order and report aggregation implicit.",reviewer,first_build,
+C113,C,task,Site generator shipped under tests and was flagged extraneous.,reviewer,first_build,
+C232,C,task,Reference automaton crashed on long atoms and full byte alphabets.,reviewer,first_build,
+A043,A,task,A planner that never inspects passed nearly every scenario the pessimistic reference kept.,tool,first_build,"Sweep, eligible yield 8 of 240"
+C180,C,task,Published ranges table did not cover the actual holdout spans and loads.,reviewer,first_build,
+C170,C,task,"Encode sandbox survived into decode, giving a side channel for the original export.",reviewer,first_build,
+D013,D,task,Agents passed by tuning to a proxy set that closely resembled the graded captures.,reviewer,first_build,Difficulty check rated round 9 Core
+C028,C,task,"Bundle restore only rehydrated four oracle file names, so an agent model with other names or nesting scored zero.",reviewer,first_build,
+C325,C,task,"Old scoring fields and branches remained in grader, readers and tests after a schema redesign.",unknown,caused_by_fix,
+C345,C,task,Coding assistant wrote the review verdict itself after the review subagent hit a usage cap.,unknown,unknown,
+A067,A,task,Stated fault with a hidden seed was only a relabelling; agents traced and memoised queries far under budget.,paid_run,first_build,
+A073,A,task,Agents wrote their own generator from the fully stated family and stress-tested; seven of eight passed.,paid_run,first_build,
+C272,C,task,"README sections lacked executable path, measured anchors, no-credit examples and tolerance rationale.",reviewer,first_build,
+C169,C,task,"Grader ran make on a read-only codec copy, so a conventional build failed.",reviewer,first_build,
+C066,C,task,README stated regrade tolerance and cache floor with no derivation.,reviewer,first_build,
+C266,C,task,Session orphans of predict were not killed.,reviewer,first_build,
+D026,D,task,"Session symlink texts and new folder names stayed readable, letting session data reach the sandboxed retrain.",reviewer,caused_by_fix,Reviewer linked it to the [task term] v12 gap
+C019,C,task,Public bench tool printed the graded per-workload score during the run.,reviewer,caused_by_fix,
+C121,C,task,Wire readers rejected incomplete trailing bytes the spec allowed.,reviewer,first_build,
+D034,D,task,Grader ran agent code with full access when the sandbox could not be applied.,reviewer,first_build,Nov 7 MAJOR
+C077,C,task,QC finding cited model files from a different task as if they were in this package.,reviewer,unknown,
+A001,A,rule,"Graded answers stayed readable when agent code ran as root with sealed tests, or unprivileged with a world-readable tests folder.",unknown,unknown,Inherited workflow record; also Format A-workflow Format A_CHECKLIST.txt seal section and docs/Format A_REVIEW_BLOCKERS.md:137
+C124,C,task,Nondeterministic reference scored zero because regrade tolerance was set to zero.,reviewer,first_build,
+B039,B,rule,Step folders shipped later milestones oracle scripts or chained all prior oracles.,reviewer,unknown,
+E003,E,task,Ratings use an x/8 score per category rather than the required A-versus-B preference scale.,unknown,first_build,
+C115,C,task,"Skill dropped to zero past the stack count before compaction, so a stated shorter-sheet rule overstated credit.",reviewer,first_build,
+B022,B,task,"Launcher binary named by the image build and test fixtures was missing, so the image failed to build.",unknown,first_build,task inferred from zip listing; rule says repeated failure
+C313,C,task,"Nine spec-determined bookkeeping operations held equal weight, so the reference scored 0.854 with no merge work.",author,caused_by_fix,Arose after unstated nulls were removed.
+C118,C,task,QC rerun cited old oracle and closed findings because the platform held a stale upload.,reviewer,unknown,
+C216,C,task,"Package size was checked once before the timed loop, so growth during repeats went unmeasured.",reviewer,first_build,
+C068,C,task,State test still pinned the prior schedule and versions after the live schedule moved.,reviewer,caused_by_fix,
+C050,C,task,"Contract file published the blend formula, scale, zero lists and timeouts after the formula was moved out of the instruction.",reviewer,caused_by_fix,
+C309,C,task,"Reference deferred on ties the spec resolves, so twelve holdout rows expected null wrongly.",reviewer,first_build,
+B034,B,rule,Pre-computed gold outputs under environment output dirs would ship to the agent.,tool,unknown,listed as a platform blocking check
+B040,B,rule,Copying a host-installed node_modules into the image overwrote Linux native bindings.,unknown,unknown,
+C286,C,task,Trust skill required a risk list that no input dump contained.,reviewer,caused_by_fix,Added by the 1.2.0 bounce.
+A060,A,task,"Crash-safe compaction with simple semantics solved in minutes, before and after a quota and staging harden.",paid_run,first_build,LEARNINGS: model builds a faithful crash simulator; Format A-workflow memory Format A-easy-designs.md
+A049,A,task,Shipped simulator and exact checker let agents stress-test real protocols; three hardens never moved results off all-pass.,paid_run,reopened,Also authoring/A-10/PARKED.md
+D050,D,task,Added probes and loader-file handling broke the oracle on the platform.,tool,caused_by_fix,v4 and v5
+C031,C,task,Instruction still named the graded utterance count and listed zero cases after the earlier fix.,reviewer,reopened,
+C096,C,task,Per-case timeout times case count exceeded the verifier wall.,reviewer,caused_by_fix,Verifier wall had been cut to 180 s by the 11-18 fix.
+D037,D,task,Grader still carried the root-optional fallback that drew a sandbox MAJOR on sibling tasks.,author,caused_by_fix,v6
+C317,C,task,Anchors were stale and root followed candidate symlinks.,reviewer,reopened,
+C125,C,task,Outcome test reference constant stayed at the old value after the config anchor moved.,reviewer,reopened,
+B041,B,rule,A stage-alias FROM line failed the platform pinned-image check.,tool,unknown,
+D036,D,task,A root-optional fallback added to fix oracle failures let grading run without the sandbox.,reviewer,caused_by_fix,
+C046,C,task,QC oracle sweep scored the reference below the declared anchor and tolerance.,reviewer,first_build,
+D021,D,task,"Root grader handled agent-controlled paths without refusing symlinks, the same gap found on [task term].",author,first_build,
+E013,E,rule,Rule addresses near-equivalent responses rated with a steady lean from one trivial difference.,unknown,unknown,Inferred from rule text.
+C065,C,task,README Difficulty still described three frame versions after a fourth landed in the grader.,reviewer,caused_by_fix,
+A082,A,task,"A model-plus-fuzz checker against the fully stated protocol killed every hidden faulty build, before and after a harden.",tool,first_build,Blind Opus kill tests 62/62 and 68/68
+C190,C,task,Report checker collapsed several resource breaches to one family and rejected correct citations; the reference passed by mirroring the quirk.,tool,caused_by_fix,Added in 1.6.0 lever; receipt in 1.6.0-review.
+C240,C,task,Holdout generator under tests was flagged extraneous.,reviewer,first_build,Same surface as the case-builder leak.
+C260,C,task,Swapping a nested ancestor made a locked dummy file readable to the unprivileged user.,reviewer,caused_by_fix,
+F003,F,task,Partial-fix penalty is -2 here while comparable shortcut penalties in other milestones are -5.,unknown,first_build,Found in this audit.
+C069,C,task,Do-not-modify check reported no test criteria although the zip already had them.,reviewer,unknown,
+A068,A,task,"Agents scouted, ported the simulator and planned releases from it; both probe trials passed.",paid_run,first_build,Also Downloads-v2 memory crack-probes-2026-11-15.md
+C095,C,task,Snapshot readers rejected a valid same-page overflow.,reviewer,first_build,
+C008,C,task,"Grader never cleared the log folder, so a planted or stale reward file could be read as the score.",reviewer,first_build,
+C167,C,task,"An exact decoder and plan feasibility checker shipped, so agents could verify plans themselves and stop.",reviewer,first_build,Run on Upload 24 (line 1152) shows the agent used them and went straight to MILP.
+C262,C,task,Grader used a min and mean class blend the instruction never named.,reviewer,caused_by_fix,Weights had been stripped from the instruction to satisfy score alignment.
+C105,C,task,Non-UTF-8 status output raised a decode error and aborted grading as infrastructure.,reviewer,first_build,
+D053,D,task,Calibration bar set from one run sat inside the oracle's own seed spread.,author,first_build,
+C086,C,task,Collect hook cleanup died when the agent planted a directory at an output path.,reviewer,first_build,
+C143,C,task,Requirement tests staged a mutant under a private temp tree the unprivileged user could not traverse.,unknown,first_build,
+C063,C,task,Verifier timeout of 900 seconds was far from the subprocess bound.,reviewer,first_build,
+C261,C,task,"Bundle extraction treated hardlinks as symlinks, zeroing a valid plain model tree.",reviewer,first_build,
+C254,C,task,Ceiling declared at 0.51 while the scorer could award 1.0.,reviewer,first_build,
+C020,C,task,"Counting rule for the second companion pattern was unspecified, so correct readings could disagree with the digest.",reviewer,caused_by_fix,Introduced with the also_min2 hardening lever.
+E006,E,task,Weakness paragraphs for A and B are copied word for word.,unknown,first_build,
+C267,C,task,A FIFO output file could stall the grader.,reviewer,first_build,
+A041,A,task,"Agents ported the shipped simulator, fuzzed with mirrored examples and out-searched the reference after a harden.",paid_run,first_build,Also authoring/A-04/PARKED.md
+C185,C,task,"IPC wipe removed only shared memory, leaving message queues and semaphores as encode-to-decode transport.",reviewer,unknown,
+A045,A,task,"Hidden values revealed themselves through normal motion, so a passive planner tied the full-information oracle.",tool,first_build,Also Downloads-v2 memory Format A-pause-2026-11-14.md
+D010,D,task,"Graded ingredient lists were public metadata, and near-duplicate plates let a thumbnail lookup work.",reviewer,first_build,
+D007,D,task,Graded letter labels were public; an uncapped waveform lookup scored well above chance.,author,first_build,Lookup 0.717 in rebuttal
+C248,C,task,"Instruction stated the miss-zero rule, package-wide zero clause and family averaging.",reviewer,first_build,
+C034,C,task,"Automated QC quoted stale version, ceiling and nop values from a placeholder prompt card.",reviewer,unknown,
+A021,A,task,"Shipped harness fell back to the architectural model's future memory, exposing expected values to the design under test.",author,first_build,
+C182,C,task,Marker-free session orphans of the design script were not reaped.,reviewer,first_build,
+C127,C,task,Child processes were not always killed before output capture.,reviewer,first_build,
+C014,C,task,"Instruction still stated the size cap, grader build, workload counts and the score formula.",reviewer,first_build,
+A005,A,rule,"Grader imported agent code into its own root process, giving that code full access to grading state.",unknown,unknown,
+B001,B,task,"Image build failed on a package install step, so the oracle run errored and every submission would score zero.",tool,first_build,
+C174,C,task,Declared baseline used a private method score instead of the unmodified starter.,reviewer,first_build,
+B003,B,task,Oracle scored zero on its own verifier twice before passing on the third run.,tool,first_build,task mapping from log nickname [task term]
+C148,C,task,Tagged wire readers rejected trailing bytes after the checksum.,reviewer,reopened,
+A079,A,task,"Hidden build names were unsalted hashes of guessable names, letting a checker identify which faulty build it faced.",author,first_build,
+C294,C,task,"Spec and truth files disagreed on history membership, decimal forms and rounding ties.",reviewer,caused_by_fix,
+A006,A,rule,"Blanket symlink deletion removed a valid in-tree executable link, so a correct trial scored like an empty submission.",paid_run,caused_by_fix,Seal fix for symlink leak created the false fail
+C021,C,task,Public bench crashed on the starter plus the new frame format.,reviewer,caused_by_fix,
+C222,C,task,"Holdout patterns still skipped stated escape, CR and NUL edges.",reviewer,reopened,
+D017,D,task,Test folder with grading code and private seeds was readable while agent code ran.,reviewer,first_build,

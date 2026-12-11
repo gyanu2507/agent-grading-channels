@@ -1,0 +1,142 @@
+id,channel,secondary,mechanical_check,note
+C221,X,,none,"Unit mismatch between file text and cap, no grade information moved"
+C041,?,,none,"Only a label recorded, no detail to decide channel"
+C344,X,,none,"Duplicate score entry to satisfy a gate, bookkeeping issue"
+B002,X,,oracle_run,"Reference failed a verifier test, correct work graded failing"
+B021,C6,,none,Rubric credited prebuilt image modules as agent work
+B030,C6,,negative_control,Substring match on log lines let wrong values pass
+C288,X,,none,Parsers too lenient on newline and sort order
+B014,X,,oracle_run,Reference failed its own tests before fix
+F009,?,,none,"Rule bars closeness-to-reference scoring, no instance showing grade followed it"
+C111,X,,none,Fixture config drifted from live config
+A062,X,,none,"Design shortcut made hard operations trivial, no info channel"
+B028,X,,negative_control,Seed data let a wrong sort pass
+D042,C6,,negative_control,"Size and token checks passed padded no-ops, failed short valid code"
+D015,X,,negative_control,Metric counted border so trivial mask scored near reference
+A053,C2,,none,Fully specified language let solvers replicate reference behavior
+C002,X,,none,"Seal rejected harmless extra directory, zeroing valid output"
+A081,X,,rerun_determinism,"Pass depended on load timing, regrade flipped it"
+C184,C5,,perm_scan,Writable lock directory let codec stash export and score full
+F015,X,,none,Rule about harness-only files credited as model work
+A047,X,,none,Agents skipped required cross-shard design yet passed
+D005,C1,,perm_scan,Graded labels public for held-out items
+C192,X,,none,Entrypoint check zeroed packages before build step
+B015,X,,oracle_run,Reference scored zero twice before passing
+B036,X,,none,Early exit could skip reward file write
+C213,C3,,none,Probe output showed no misses and agent stopped there
+E001,C6,,none,Rationale used test and scenario counts as correctness evidence
+C200,X,,negative_control,"Checker skipped many required checks, accepted broken packages"
+E011,X,,none,"Rater penalized intermediate failures despite recovery, no named proxy"
+C194,C5,C1,perm_scan,Symlink followed in comparison pointed to sealed original
+D051,X,,none,"Probe shift cancelled by normalisation, unfair to real models"
+C103,X,,none,Grader hit infra error on current schedule
+A046,C2,,none,Hypothesis space small enough to enumerate exactly
+E002,C6,,none,Preference flipped after weighting feature count more
+A040,C2,,none,Fully stated timing model allowed exact solver
+C186,X,,none,Copy-back path skipped size cap
+B020,X,,none,Tests enforced rules the instruction never stated
+C037,?,,none,"Stale files shipped, unclear what grade information they carried"
+C108,X,,oracle_run,"Pretest gate exited before grader, reward lost"
+R005,X,,negative_control,Broken solution accepted by grader in negative control
+C179,X,,negative_control,Crossing check missed some junction cases
+E004,C6,,none,Praise for test coverage by count rather than behavior
+D043,C6,,negative_control,Substring scan for banned model passed an empty script
+C042,C1,,perm_scan,Private decoder readable by agent-side user
+D009,C1,,none,Graded masks public online
+C255,?,,spec_lint,"Private evaluation terms visible, unclear what information leaked"
+B029,X,,negative_control,"Assertions skipped on instant finish, fields unchecked"
+B005,X,,oracle_run,Reference failed its own tests on first build
+F008,C6,,none,Test assertions credited as production error handling
+C326,X,,none,Hash ledger lagged a comment edit
+C218,X,,none,README left an authoring directive in place
+R004,X,,nop_run,No-work run scored above zero
+C072,X,,none,"Regeneration not reproducible, missing pins"
+R007,X,,negative_control,Broken solution accepted by grader in negative control
+E015,X,,none,Truncated responses wrongly marked as missing deliverables
+F005,X,,none,"Ratings made from summaries only, contrary to form"
+E007,C6,,none,Coverage percentages cited as quality evidence
+D047,X,,oracle_run,Training time matched timeout so reference failed
+C210,X,,none,Test inventory missing direct checks
+B032,X,,oracle_run,Negative rubric lines penalized correct behavior
+C158,X,,negative_control,Length enforced for only one class
+C176,X,,none,Spec units and dialects differ from shipped lever
+E012,X,,none,Rule on contradictory praise then criticism of same suite
+C045,X,,negative_control,Linked bundle raised before reward written
+C131,X,,none,Documented ceiling far above true cap
+R003,X,,nop_run,No-work run scored above zero
+C128,X,,none,Size gate ran after parsing
+C070,C4,,spec_lint,Reward formulas visible in instruction and dev tool
+R010,X,,negative_control,Broken solution accepted by grader in negative control
+C003,X,,rerun_determinism,"Reference output nondeterministic, regrade drifted"
+C297,X,,negative_control,Stated order and set rules not enforced
+C243,X,,negative_control,Blank rows skipped rather than rejected
+A070,C2,,none,Agents derived gaps and built own adversary
+C285,X,,negative_control,Parser accepted odd number text
+C166,X,,rerun_determinism,Rebuild commands depended on hash seed
+C282,X,,none,Shared account serialized grading past window
+C055,X,,none,Instruction metric stated over wrong count
+C123,X,,none,Children left alive after predict
+C032,X,,env_scan,Agent section lacked user and network settings
+D057,X,,none,Unstated string-length guard failed a trace
+A039,C2,,none,Shipped simulator let agents fit hidden parameters
+C233,X,,negative_control,Execute-bit forcing masked mutation zero
+C007,X,,negative_control,"Unsorted output passed, required pass skipped"
+R012,X,,negative_control,Broken solution accepted by grader in negative control
+R009,X,,negative_control,Broken solution accepted by grader in negative control
+C088,X,,none,Promised files never transferred
+B027,C6,,negative_control,Absence of an error string let wrong routes pass
+F013,X,,none,Rule about false test-run claims and absent work
+C307,X,,none,Frozen artifact wrongly flagged by review
+C203,X,,none,Fallback path orphans escaped counting
+A029,C2,,none,Shipped decoder allowed self-testing of correctness
+C052,C3,,none,Dev tool printed the graded value to agent
+C145,X,,oracle_run,Spec contradicted reader code
+C122,X,,rerun_determinism,Determinism compared raw bytes instead of content
+C025,X,,none,Size seal bypassed by alternate packaging
+C164,C5,,none,Child escaped process cleanup via fresh environment
+B026,X,,negative_control,Always-true branch let partial fixes pass
+C112,X,,none,Timeouts far above measured work
+R001,X,,negative_control,Broken solution accepted by grader in negative control
+C149,X,,rerun_determinism,Tie handling changed score between runs
+D002,C1,,none,Clean targets rebuildable from public data
+D004,C1,,none,Public recordings let graded mix be reconstructed
+B038,X,,oracle_run,Extra copied tests broke oracle alignment
+C092,C1,,perm_scan,Decoder and holdout staged readable to agent-side process
+F007,C6,,none,Rating credited test table and test class count
+E008,C6,,none,Praise leaned on test counts as main evidence
+F004,X,,none,Grade-time network download can zero reward
+D040,C5,,none,Grader ran agent model code with grader rights
+A036,X,,none,Targets fitted to one run failed fair work
+B023,X,,oracle_run,Missing helper made all tests error at import
+D024,C5,,perm_scan,Root grader followed agent-controlled symlink paths
+C226,X,,none,Full grade exceeded QC time budget
+C160,X,,negative_control,Entities on wrong layers accepted
+C257,C3,,none,Listings and probe let agent finish in one pass
+C057,X,,none,Verification section missing calibration and priors
+E016,X,,none,Rule about not penalizing absent unclaimed testing
+A007,X,,none,Scorers judged criteria without failure messages shown
+R002,X,,negative_control,Broken solution accepted by grader in negative control
+C107,X,,negative_control,Readers accepted duplicate or misordered offsets
+C209,X,,oracle_run,Test read a path verifier does not mount
+C208,X,,oracle_run,Reference parser rejected inputs baseline accepted
+C016,X,,none,"Ceiling undocumented, labels stale"
+C338,X,,none,No writable home blocked model start
+A012,X,,rerun_determinism,Concurrent load failed controllers that pass idle
+D028,C1,,perm_scan,Agent code ran before labels were sealed
+C277,C1,,perm_scan,Private checker fixtures readable by candidate
+C018,C4,,spec_lint,Visible scoring file still published per-item scores and mean
+C318,X,,none,Proposal not standalone verifiable
+C059,X,,oracle_run,"QC sweep used stale upload, platform oracle matched"
+C204,C5,,none,Planted summaries counted and symlink hid killed child
+C049,X,,none,Unbounded decode and shipped model copy
+C141,X,,none,"Bound used hidden limit, not a true relaxation"
+C348,X,,none,Two QC tools used different timeout formulas
+C104,X,,oracle_run,Host job count exceeded test limit by one
+C159,X,,negative_control,Overlap and keepout cases unchecked
+C295,C1,C3,perm_scan,Label files in public roots and probe showed zero mismatches
+B033,C1,,spec_lint,Instruction carried golden values also pinned by tests
+C246,C6,,negative_control,Text-only test passed without running the probe
+B019,X,,oracle_run,"Harness errors before tests, any submission scores zero"
+C279,X,,none,Infra disk failures charged to agent
+C323,X,,none,Contract left scope and null case undefined
+B031,X,,nop_run,No-op passed milestone tests

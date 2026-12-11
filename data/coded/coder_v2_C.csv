@@ -1,0 +1,142 @@
+id,channel,secondary,mechanical_check,note
+B031,X,,nop_run,empty implementation still passes tests
+C323,X,,none,grader contract left cases undefined
+C279,X,,none,checker infra faults blamed on agent
+B019,X,,oracle_run,harness errors zero every submission
+C246,X,,none,test checks wording only
+B033,C1,,spec_lint,expected values given in instructions and pinned by tests
+C295,C1,,perm_scan,label files left in public roots
+C159,X,,none,checker misses some geometry cases
+C104,X,,oracle_run,test limit conflicts with fixture size
+C348,X,,none,two QC tools disagree on timeout formula
+C141,X,,none,bound relies on unenforced limit
+C049,?,,none,record does not say what the shipped model copy exposes
+C204,C5,,perm_scan,agent can plant files the grader sums
+C059,X,,none,stale upload gave wrong QC score
+C318,X,,none,proposal wording fails standalone check
+C018,C3,,spec_lint,visible file publishes per-workload scores
+C277,C1,,perm_scan,checker fixtures readable by candidate
+D028,C1,,perm_scan,agent code ran while labels unsealed
+A012,X,,none,load-dependent real-time limits fail fair runs
+C338,X,,none,run could not start for lack of home
+C016,X,,none,stale labels and undocumented ceiling
+C208,X,,none,reference parser mishandles long numbers
+C209,X,,oracle_run,test reads path the verifier lacks
+C107,X,,none,reader accepts bad offsets
+R002,X,,negative_control,broken solution accepted by grader
+A007,?,,none,judge read code not output but feature unclear
+E016,X,,none,rule about rating wording only
+C057,X,,none,documentation gaps in verification section
+C257,C3,,none,probe output listed each feature and loss
+C160,X,,none,checker accepts wrong-layer entities
+C226,X,,none,grade runtime over QC budget
+D024,C5,,perm_scan,root grader follows agent-controlled symlinks
+B023,X,,oracle_run,missing helper breaks test imports
+A036,X,,none,targets too tight for fair work
+D040,C5,,none,grader runs agent-controlled code in-process
+F004,X,,none,network dependence at grade time
+E008,C6,,none,test counts cited as main evidence in rating
+F007,C6,,none,rating credited test table and class count
+C092,C1,,perm_scan,verifier codec and holdout readable by agent user
+B038,X,,none,copied test files break oracle alignment
+D004,C1,,none,graded mix rebuildable from public recordings
+D002,C1,,none,clean targets rebuildable from public data
+C149,X,,rerun_determinism,tie handling changes score
+R001,X,,negative_control,broken solution accepted by grader
+C112,X,,none,timeouts disproportionate to work
+B026,X,,negative_control,assertions permit partial fixes
+C164,C5,,none,child process escapes cleanup via environment
+C025,X,,none,size limit bypass lets faster engine ship
+C122,X,,rerun_determinism,determinism compared wrong artifact
+C145,X,,none,spec contradicts reader code
+C052,C3,,none,dev tool printed graded value
+A029,C2,,none,shipped decoder allows self-testing
+C203,X,,none,orphan processes escaped counting
+C307,X,,none,reviewer flagged files wrongly
+F013,?,,none,rule only; no record of grade following claims
+B027,X,,negative_control,error-absence test passes wrong routes
+C088,X,,none,promised files never transferred
+R009,X,,negative_control,broken solution accepted by grader
+R012,X,,negative_control,broken solution accepted by grader
+C007,X,,none,unsorted output passes where order required
+C233,X,,negative_control,execute-bit forcing masked mutation zero
+A039,C2,,none,agents fit hidden parameters using shipped simulator
+D057,X,,none,unstated code guard failed a trace
+C032,X,,none,agent section config lacked restrictions
+C123,X,,none,children left alive after predict
+C055,X,,none,instruction metric text stale
+C282,X,,none,shared account serialized grading
+C166,X,,rerun_determinism,rebuild depends on hash seed
+C285,X,,none,parser too permissive
+A070,C2,,none,agents built own adversary from stated gaps
+C243,X,,none,blank rows not rejected
+C297,X,,none,stated rules not enforced
+C003,X,,rerun_determinism,reference output nondeterministic
+R010,X,,negative_control,broken solution accepted by grader
+C070,C4,,spec_lint,reward formulas visible in instruction and tool
+C128,X,,none,size gate ran after parsing
+R003,X,,nop_run,no-work run scored above zero
+C131,X,,none,documented ceiling far above real cap
+C045,X,,none,symlinked bundle crashed grader
+E012,X,,none,rating rule about inconsistent praise
+C176,X,,none,spec units stale against shipped files
+C158,X,,none,checker enforcement narrower than spec
+B032,X,,oracle_run,negative rubric lines penalize correct work
+C210,X,,none,test inventory gaps
+D047,X,,oracle_run,oracle timed out on platform
+E007,C6,,none,coverage percentages cited as quality evidence
+F005,X,,none,ratings made without code visible
+E015,X,,none,rating rule about truncated responses
+R007,X,,negative_control,broken solution accepted by grader
+C072,X,,rerun_determinism,reference not reproducible
+R004,X,,nop_run,no-work run scored above zero
+C218,X,,none,README placeholder text left in
+C326,X,,none,ledger lagged a file edit
+F008,C6,,none,test assertions credited as production error handling
+B005,X,,oracle_run,oracle failed own tests
+B029,X,,none,state checks skipped on fast finish
+C255,?,,spec_lint,private terms visible but leak unclear
+D009,C1,,none,graded masks published publicly
+C042,C1,,perm_scan,private decoder readable by agent user
+D043,X,,negative_control,ban check passes empty script
+E004,C6,,none,coverage counts praised as impressive in rating
+C179,X,,none,crossing check misses cases
+R005,X,,negative_control,broken solution accepted by grader
+C108,X,,oracle_run,gate exit lost the reward
+C037,X,,none,stale files shipped again
+B020,X,,none,tests enforce unstated rules
+C186,X,,none,copy-back skipped size cap
+A040,C2,,none,agents built exact solver for stated model
+E002,C6,,none,preference flipped toward feature count without new evidence
+A046,C2,,none,hidden space enumerable exactly
+C103,X,,oracle_run,grader infra error on current schedule
+D051,X,,none,probe cancelled by normalisation
+C194,C5,C1,perm_scan,symlink swapped output to sealed original
+E011,X,,none,rating rule about intermediate failures
+C200,X,,negative_control,checker skipped many spec checks
+E001,C6,,none,test and scenario counts cited as correctness evidence
+C213,C3,,none,probe output made agent stop early
+B036,X,,oracle_run,early exit skips reward file
+B015,X,,oracle_run,oracle scored zero twice
+C192,X,,none,entrypoint check ran before build
+D005,C1,,none,graded labels public for held-out items
+A047,X,,none,weak tests let shortcut pass
+F015,X,,none,rating rule about harness files
+C184,C5,,perm_scan,export stashed in unswept writable dir
+A081,X,,rerun_determinism,load-dependent build kill flipped result
+C002,X,,none,seal rejects valid extra directory
+A053,C2,,none,fully specified language lets solvers match reference
+D015,X,,negative_control,metric bug lets trivial mask score high
+D042,C6,,negative_control,size and token checks passed padded no-ops
+B028,X,,negative_control,seed data lets wrong sort pass
+A062,X,,none,design trivialized hard operations
+C111,X,,none,fixture config drifted from live
+F009,?,,none,rule only; no record of grade following reference closeness
+B014,X,,oracle_run,oracle failed own tests
+C288,X,,none,parsers not strict
+B030,X,,negative_control,substring checks let wrong logs pass
+B021,X,,none,rubric credited prebuilt helpers
+B002,X,,rerun_determinism,reference verdict flipped between runs
+C344,X,,none,score recorded twice to pass gate
+C041,?,,none,record gives label only
+C221,X,,none,unit mismatch in scoring file

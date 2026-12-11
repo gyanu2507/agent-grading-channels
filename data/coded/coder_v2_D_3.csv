@@ -1,0 +1,220 @@
+id,channel,secondary,mechanical_check,note
+D017,C1,,perm_scan,grader code and private seeds readable at run time
+C222,X,,none,holdout coverage gap against stated edge cases
+C021,X,,none,public bench crashed on new format
+A006,X,,oracle_run,"cleanup deleted valid link, correct work scored as empty"
+C294,X,,none,spec and truth files disagree
+A079,C1,,none,hidden build identities recoverable from guessable names
+C148,X,,none,reader strictness mismatch with spec
+B003,X,,oracle_run,oracle zero twice before passing
+C174,X,,none,baseline defined inconsistently
+B001,X,,oracle_run,"image build failure, oracle errored"
+A005,C5,,none,grader loads agent code in its own privileged process
+C014,C4,,spec_lint,"instruction still exposed size cap, counts and formula"
+C127,C5,,none,child processes survive into output capture
+C182,C5,,none,orphan processes not reaped
+A021,C1,,spec_lint,shipped harness exposes expected values via future memory
+C034,X,,none,QC cited stale values from placeholder
+C248,C4,,spec_lint,instruction states zero rules and averaging
+D007,C1,,spec_lint,"graded labels public, lookup works"
+D010,C1,,spec_lint,"graded ingredient lists public, near-duplicate lookup"
+A045,C1,,none,hidden values leak through ordinary motion
+C185,C1,,env_scan,leftover IPC objects carry data encode to decode
+A041,C2,,none,agents ported shipped simulator to search
+C267,X,,none,FIFO output stalls grader
+E006,X,,none,duplicated weakness text across items
+C020,X,,none,unspecified counting rule
+C254,X,,none,declared ceiling mismatches scorer
+C261,X,,none,archive extraction bug zeroes valid model
+C063,X,,none,timeout sizing mismatch
+C143,X,,none,test staging path not traversable
+C086,C5,,none,agent planted directory broke cleanup hook
+D053,X,,none,bar within oracle seed noise
+C105,X,,none,decode error aborted grading
+C262,X,,none,grader blend never disclosed to agent
+C167,C2,,none,shipped exact decoder and feasibility checker
+C008,C5,,perm_scan,stale or planted reward file readable as score
+C095,X,,none,reader rejected valid case
+A068,C2,,none,agents ported simulator to plan
+C069,X,,none,QC check misreported test criteria
+F003,X,,none,inconsistent penalty magnitude across milestones
+C260,C1,,perm_scan,locked file became readable to agent user
+C240,C1,,perm_scan,holdout generator under tests
+C190,X,,none,checker quirk mirrored by reference
+A082,C2,,none,model plus fuzz checker built from stated protocol
+C065,X,,none,README stale after grader change
+E013,X,,none,"rule text about rater lean, no named feature"
+D021,C5,,none,root grader follows agent symlinks
+C046,X,,oracle_run,reference below declared anchor
+D036,C5,,none,fallback lets grading run unsandboxed
+B041,X,,schema_check,pinned image check failed
+C125,X,,none,stale constant in test
+C317,C5,,none,root followed candidate symlinks
+D037,C5,,none,unsandboxed fallback remained
+C096,X,,none,timeout sizing exceeds wall
+C031,C4,,spec_lint,instruction still disclosed graded count and zero cases
+D050,X,,oracle_run,added probes broke oracle on platform
+A049,C2,,none,shipped simulator and exact checker used for self-test
+A060,C2,,none,agent builds faithful crash simulator
+C286,X,,none,skill required absent input
+B040,X,,none,host bindings overwrote image ones
+B034,C1,,perm_scan,gold outputs shipped under output dirs
+C309,X,,none,reference wrongly deferred on spec-resolved ties
+C050,C4,,spec_lint,contract file published formula and scale
+C068,X,,none,test pinned old schedule
+C216,C5,,none,package could grow during timed loop unmeasured
+C118,X,,none,stale upload in QC rerun
+C313,C4,,none,equal weights on trivial operations inflate reference
+B022,X,,oracle_run,"missing launcher, image build fails"
+C115,X,,none,stated rule overstates credit
+E003,X,,schema_check,rating scale differs from required format
+B039,C1,,perm_scan,later oracle scripts shipped in step folders
+C124,X,,rerun_determinism,"nondeterministic reference, zero tolerance"
+A001,C1,,perm_scan,graded answers readable under two configurations
+C077,X,,none,QC finding cited wrong task files
+D034,C5,,none,agent code ran with full access
+C121,X,,none,reader rejected spec-allowed bytes
+C019,C3,,none,public tool printed graded score during run
+D026,C1,,perm_scan,session data reaches sandboxed retrain via readable links
+C266,C5,,none,orphans not killed
+C066,X,,none,README lacks derivation
+C169,X,,none,grader build failed on read-only copy
+C272,X,,none,README missing sections
+A073,C2,,none,agents built own generator from stated family
+A067,C2,,none,agents traced and memoised queries under budget
+C345,X,,none,process failure in review step
+C325,X,,none,leftover scoring code after redesign
+C028,X,,none,restore handled only fixed file names
+D013,C1,,none,proxy set close to graded captures
+C170,C1,,perm_scan,encode sandbox survives into decode as side channel
+C180,X,,none,published ranges miss holdout
+A043,X,,negative_control,non-inspecting planner passes most scenarios
+C232,X,,oracle_run,reference crashed on edge inputs
+C113,X,,none,extraneous generator flagged
+C321,X,,none,spec implicit on aggregation
+B009,X,,oracle_run,oracle failed own tests
+D056,X,,none,bar within oracle seed noise
+C258,X,,oracle_run,checker copies expected old name
+C082,X,,none,missing input scored as zero not infra error
+C308,C5,,none,audit hook bypass let candidate rewrite dumper
+A055,C2,,none,textbook solver with brute-force self-check
+A084,X,,negative_control,public examples do not fail shortcuts
+C094,X,,oracle_run,reference output ordering bug
+C238,C4,,spec_lint,weights only in README
+C114,X,,none,reference script flagged extraneous
+D023,C5,,none,root grader follows agent symlinks
+C165,C5,,none,package appendable during predict
+D033,C5,,none,agent code ran with full access
+C335,X,,nop_run,empty files scored high after scoring change
+C022,C1,,perm_scan,verifier decoder world-readable during agent run
+A038,C4,,none,stated targets met by cheap search
+C067,X,,none,README stale counts
+C223,X,,oracle_run,reference decoder too lenient
+C090,X,,none,declared ceiling above real cap
+C081,C5,,none,candidate processes survive and replace outputs
+C150,C5,,none,predict child escapes group kill
+C347,X,,none,version label reused
+A071,C2,,none,agents checked stated stages one by one
+C191,X,,none,fixture copies drifted
+C004,X,,none,missing package crashed grader
+B024,X,,oracle_run,"missing source files, build fails"
+D008,C1,,none,hidden crops from frames with public boxes
+D038,C5,,none,unsandboxed fallback remained
+C264,X,,none,aggregation statement failed QC
+C250,X,,none,parser crash left no reward
+A026,X,,none,visible-only budgets do not separate designs
+C134,X,,none,concurrent edits overwrote report
+C101,X,,none,README missing items
+D014,X,,none,"capable agents match oracle, mechanism unnamed"
+A015,C2,,none,solver checked against shipped engine and generator
+A065,X,,oracle_run,unsatisfiable contract
+C259,C5,,none,privileged walk before processes reaped
+C126,X,,none,permission errors misclassified as infra
+C242,X,,none,digit check then parse crash
+C084,X,,none,build skipped by existing file
+C316,C4,,spec_lint,instruction described counts and mean
+C329,X,,none,disputed real zero
+C301,X,,none,parsing edge cases aborted grades
+R006,X,,oracle_run,oracle below full marks in run index
+C076,X,,none,reference provenance script removed
+C151,C1,,perm_scan,case generator shipped under tests
+D046,X,,oracle_run,time-based stop failed oracle on slower GPUs
+A004,C1,,perm_scan,world-readable grader logs expose expected values
+C195,C2,,none,agent built tighter bound than score denominator
+B025,X,,none,oracles needing root fail on platform
+C299,X,,oracle_run,stripped execute bits zeroed reference
+A024,C5,,none,build-syntax include path forged build log
+C196,X,,none,ceiling declared too high
+A016,C1,,none,shipped engine source contained intended method
+C009,X,,none,declared ceiling unreachable
+C202,C5,,perm_scan,process could replace its count file
+C256,C5,,none,attributes survived cleanup as hidden channel
+C225,X,,none,probe lacked grader filter and timeout
+A048,X,,negative_control,exemption let wrong design pass
+C187,X,,nop_run,missing outputs crash grader
+C047,X,,none,reference and gate scope mismatch
+C036,C5,,none,agent source ran as root in verifier
+C207,X,,none,instruction conflicts with clipped map
+D055,X,,none,bar within oracle seed noise
+C110,C5,,none,agent script ran as root
+C198,C3,,none,probe pass banner stopped agent early
+D016,X,,none,bar within run noise
+A020,X,,negative_control,stated rule untested
+C039,C5,,none,orphans write outputs after freeze
+A066,X,,none,unstated time cap
+C310,C1,,none,ids leak labels via generation order
+E005,X,,none,asymmetric weakness assignment
+C346,X,,none,packed with known failing test
+A018,X,,negative_control,dishonest checkpoints unchecked
+A063,X,,rerun_determinism,timeouts on slow machine only
+C155,X,,oracle_run,tests read unmounted tree
+D012,C1,,none,public windows let diff attack find injected ones
+C109,X,,rerun_determinism,flaky permission test
+C078,C5,,none,privileged chmod followed planted link
+D041,X,,negative_control,size scan bypass via small shards
+C013,C5,,perm_scan,agent as root can write verifier state
+B016,X,,oracle_run,compose failure on oracle
+A057,X,,nop_run,null log skipped comparison
+A056,C2,,none,shipped crash harness enabled self-testing
+A034,C4,,none,"visible fair limits, all pass"
+C283,C3,,none,probe summaries read as completion
+A074,C2,,none,agents built own simulator from format doc
+C040,X,,none,loose test disagrees with tolerance
+C132,X,,none,unstated zeroing behavior
+C342,X,,none,"test relaxed, partial regrade"
+C079,X,,none,undisclosed rounding
+C292,C4,,spec_lint,"instruction disclosed mix, baseline, tie-break"
+A032,X,,none,hidden budgets unpredictable from examples
+D022,C5,,none,root grader follows agent symlinks
+A075,X,,none,over-tight limit rejects valid pairings
+C315,C5,,none,session leader child escaped kill
+C280,X,,none,file-size cap broke scratch writes
+B006,X,,oracle_run,oracle zero on first run
+C173,X,,none,mean over passing cases inflates
+C269,X,,none,marker text misclassified
+C089,X,,none,duplicate module shipped under tests
+C093,X,,none,reference missed parent write
+C153,X,,none,test script wiped reward
+A010,C2,,none,exact simulator with full parameters shipped
+C162,C1,,perm_scan,old holdout drawings left in shared folder
+C024,X,,oracle_run,reference skipped required path
+F002,X,,none,rubric omits required fields
+C324,X,,none,implicit contracts in proposal
+D039,C5,C1,none,surviving process reads labels after unlock
+C290,X,,none,undocumented load fields
+C080,C5,,perm_scan,staging directory writable by candidate
+R011,X,,oracle_run,oracle below full marks
+B012,X,,oracle_run,oracle verifier timeout
+B011,X,,oracle_run,"oracle failed twice, then passed"
+C212,X,,oracle_run,tool missing from checker image
+C178,X,,none,undocumented load rules
+B037,X,,rerun_determinism,machine-dependent assertions
+C175,X,,none,bound overcharge saturates scores
+C197,X,,none,wording issue in instruction
+A014,X,,negative_control,buggy variants pass hidden schedules
+C298,X,,none,probe timeout differs from grader
+D027,C1,,perm_scan,link target readable past seal
+A059,X,,none,checksum dedup merges distinct states
+C147,X,,none,unstated edge rules
+A051,C2,,none,agents enumerated and checked against stated optimum
+C265,X,,none,bound provenance missing

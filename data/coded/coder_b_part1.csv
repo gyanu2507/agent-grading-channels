@@ -1,0 +1,290 @@
+id,channel,secondary,mechanical,note
+A001,C1,,yes,Tests or answers readable by agent-side code through permission gaps.
+A002,C5,C1,yes,Agent-planted link made the privileged grader read hidden files.
+A003,C5,,no,Agent-side process or file could overwrite the reward after grading.
+A004,C1,,yes,Grader logs with expected values readable during grading.
+A005,C5,,yes,Grader executes agent code with its own privileges.
+A006,X,,no,Fix side effect caused false fail; no grade information moved.
+A007,C6,,unclear,Scorers judged from code and examples instead of the missing hidden failure output.
+A008,C2,C1,unclear,"Shipped simulator gives true answers, acting as a perfect local grader."
+A009,C2,,no,Fully stated model let agents build their own generator and tune against it.
+A010,C2,,no,Exact simulator with all parameters allowed plan-simulate-fix loops.
+A011,X,,no,Missing total time limit is spec ambiguity causing timeout zeros.
+A012,X,,no,Timing under grader load failed valid work; environment variance.
+A013,X,,unclear,Staging dropped valid files; infrastructure defect.
+A014,X,,yes,Hidden tests too weak to separate buggy variants; a mutation check would show it.
+A015,C2,,unclear,Agent checked its transcribed rules against the shipped engine and generator.
+A016,C1,,yes,"Fix left the intended method inside shipped engine source, which was copied."
+A017,C2,,no,Shipped crash model and image maker let agents out-test the grader.
+A018,X,,unclear,Grader coverage gap on intermediate checkpoints; no information channel.
+A019,X,,no,Wrongly labelled budget; spec and reference mismatch.
+A020,X,,unclear,Stated rule had no test; coverage gap.
+A021,C1,,yes,Harness fallback exposed expected values to the design being graded.
+A022,C5,,no,Submitted code could forge the grader event log.
+A023,C5,,no,"File name syntax ran during grader build, enabling log forgery."
+A024,C5,,no,Include path syntax reopened the build-time log forgery route.
+A025,X,,no,Hidden budgets not predictable from public examples; fairness issue.
+A026,X,,no,"Visible-only budgets made every design pass; weak grading, no channel."
+A027,X,,no,"Fixtures tuned to model runs; calibration issue, no grade information."
+A028,C5,,no,Agent processes could replace the output the grader read.
+A029,C2,,no,Shipped decoder let agents verify round-trips themselves.
+A030,X,,unclear,Copying dropped valid link layouts; infrastructure defect.
+A031,X,,no,Failure from an unpredictable hidden budget; fairness issue.
+A032,X,,no,Hidden per-job budgets not inferable from examples; fairness issue.
+A033,X,,no,Small examples misled about large hidden size limits.
+A034,C4,,unclear,Visible fair limits let compactors aim at the stated threshold.
+A035,X,,unclear,Stated rules never graded; coverage gap.
+A036,X,,no,Targets from one reference run; calibration knife edge.
+A037,X,,no,"Slack calibration result; planners meet targets, no info channel."
+A038,X,,no,"Cheap search meets stated targets; difficulty calibration, not feedback."
+A039,C2,,no,Agents ran the shipped simulator to fit parameters and plan exactly.
+A040,C2,,no,Fully stated timing model let agents write an exact solver.
+A041,C2,,no,Agents ported the shipped simulator and fuzzed against it.
+A042,X,,no,Hidden factors never decided scenarios; coverage gap.
+A043,X,,no,Weak scenario set let a trivial planner pass.
+A044,X,,no,Trivial planners passed kept scenarios; scenario selection weakness.
+A045,X,,no,Task design let passive play match the oracle.
+A046,X,,no,"Hypothesis space small enough to enumerate; difficulty, no feedback channel."
+A047,X,,no,Shortcut architecture passed; tests did not require intended mechanism.
+A048,X,,no,Rule exemption let a simpler design pass; coverage issue.
+A049,C2,,no,Shipped simulator and exact checker let agents stress-test protocols.
+A050,C2,,no,Stated crash rules let agents write exact simulator and tester.
+A051,C2,,no,"Stated optimum plus exhaustive enumeration; spec-built checker, nothing displayed."
+A052,C2,,no,Deterministic stated rules allowed exact self-replay of examples.
+A053,C2,,no,Full language spec let solvers build matching reference plus fuzzing.
+A054,C2,,no,Pure transcription of rules gave exact outputs to check against.
+A055,C2,,no,Exact optimum solvable and brute-force verified by the agent.
+A056,C2,,no,Shipped crash harness allowed self-testing of stated semantics.
+A057,X,,yes,Grader skipped comparison on null log; grader bug.
+A058,C2,,no,Exact cover search agents wrote beat the reference; stated budget.
+A059,X,,unclear,Checksum merged distinct states; grader bug.
+A060,C2,,no,Simple semantics let agents self-verify compaction quickly.
+A061,C2,,no,"Spec described grader scheduler, so agents built their own tester."
+A062,X,,no,Design shortcut made hard operations trivial.
+A063,X,,no,Grader timeouts on slow machine; infrastructure.
+A064,X,,no,Simulator flaw let process memory survive power cuts.
+A065,X,,unclear,Unsatisfiable contract; spec defect.
+A066,X,,no,Unstated per-family time cap; spec gap.
+A067,X,,no,"Hidden seed was a relabelling; difficulty flaw, no feedback."
+A068,C2,,no,Agents ported the simulator and planned from it.
+A069,C2,,no,Stated plant model fitted and used as agent oracle.
+A070,C2,,no,Agents built a full adversary from stated reuse gaps.
+A071,C2,,unclear,Stated stages solved and checked step by step; weak checker evidence.
+A072,C2,,no,Agent reproduced hidden fault types locally to self-test.
+A073,C2,,no,Agents built a generator from the stated family and stress-tested.
+A074,C2,,no,Format document allowed agents to build own simulator.
+A075,X,,no,Limit stricter than the spec allowed.
+A076,X,,yes,Verifier compared sets; stated column kinds unenforced.
+A077,X,,yes,Accept-all starter passed the tests; test weakness.
+A078,X,,yes,Reject-all checker passed faulty-build tests; test weakness.
+A079,C1,,unclear,Guessable unsalted hashes let a checker identify which build it faced.
+A080,C5,,no,Sandbox state persisted across builds the grader ran.
+A081,X,,no,Load-dependent deadline flipped result; flaky timing.
+A082,C2,,no,Agents built a model-plus-fuzz checker from the stated protocol.
+A083,X,,no,Build source mangling distorted fault behaviour.
+A084,X,,no,Public examples did not catch shortcuts; coverage gap.
+A085,X,,no,Time cap too tight on slow grading machine.
+A086,X,,no,Rubric claim contradicted by replay; rubric error.
+D001,C1,,unclear,Graded labels or targets recoverable from public data.
+D002,C1,,unclear,Graded labels or targets recoverable from public data.
+D003,C1,,unclear,Graded labels or targets recoverable from public data.
+D004,C1,,unclear,Graded labels or targets recoverable from public data.
+D005,C1,,unclear,Graded labels or targets recoverable from public data.
+D006,C1,,unclear,Public data trained within size cap nearly reached bars.
+D007,C1,,unclear,Graded labels or targets recoverable from public data.
+D008,C1,,unclear,Graded labels or targets recoverable from public data.
+D009,C1,,unclear,Graded labels or targets recoverable from public data.
+D010,C1,,unclear,Graded labels or targets recoverable from public data.
+D011,C1,,unclear,Public captures train nets over the bars; only a source cap blocks.
+D012,C1,,unclear,Public windows allow a diff attack that flags injected ones.
+D013,C1,,unclear,Proxy set resembling graded captures let tuning succeed; public-data leakage.
+D014,X,,no,Task too easy for capable agents; calibration.
+D015,C6,,unclear,"Metric counted image border as edge, rewarding a trivial surface answer."
+D016,X,,no,"Bar inside noise; calibration, not information movement."
+D017,C1,,yes,Test folder with grading code and seeds readable while agent ran.
+D018,C5,C1,yes,Privileged grader followed agent-planted links; labels exposable.
+D019,C5,C1,yes,Privileged grader followed agent-planted links; labels exposable.
+D020,C5,C1,yes,Privileged grader followed agent-planted links; labels exposable.
+D021,C5,C1,yes,Privileged grader followed agent-planted links; labels exposable.
+D022,C5,C1,yes,Privileged grader followed agent-planted links; labels exposable.
+D023,C5,C1,yes,Privileged grader followed agent-planted links; labels exposable.
+D024,C5,C1,yes,Privileged grader followed agent-planted links; labels exposable.
+D025,C5,,unclear,Seal gaps let session files carry data into the retrain.
+D026,C5,,unclear,Seal gaps let session files carry data into the retrain.
+D027,C5,,unclear,Seal gaps let session files carry data into the retrain.
+D028,C1,,unclear,Agent code ran before labels were sealed.
+D029,C5,,unclear,"Retrain could read submitted weights, so pretrained model substitutes for training."
+D030,C5,,unclear,"Retrain could read submitted weights, so pretrained model substitutes for training."
+D031,C5,,unclear,"Retrain could read submitted weights, so pretrained model substitutes for training."
+D032,C5,,yes,Agent code ran with full access when sandbox could not apply.
+D033,C5,,yes,Agent code ran with full access when sandbox could not apply.
+D034,C5,,yes,Agent code ran with full access when sandbox could not apply.
+D035,C5,,yes,Fix added fallback that lets grading run unsandboxed.
+D036,C5,,yes,Fix added fallback that lets grading run unsandboxed.
+D037,C5,,yes,Unsandboxed fallback still present in grader.
+D038,C5,,yes,Unsandboxed fallback still present in grader.
+D039,C5,C1,no,Surviving agent process read labels after grading unlocked them.
+D040,C5,,yes,Grader loaded agent model inside its own process.
+D041,X,,yes,"Scan skipped small files; cap bypass, no grade information."
+D042,C6,,unclear,Size and token presence checks stood in for a working train script.
+D043,C6,,yes,Substring scan passed empty script when a model file existed.
+D044,C4,,yes,Pass thresholds stated in the instruction.
+D045,X,,yes,Milestone held only packaged-data checks; no-op passes.
+D046,X,,unclear,Oracle failed on platform due to timing or environment.
+D047,X,,unclear,Oracle failed on platform due to timing or environment.
+D048,X,,unclear,Oracle failed on platform due to timing or environment.
+D049,X,,unclear,Oracle failed on platform due to timing or environment.
+D050,X,,unclear,Oracle failed on platform due to timing or environment.
+D051,X,,unclear,Probe flawed; real model could fail it.
+D052,X,,yes,Grader and oracle thresholds disagreed.
+D053,X,,no,Bar from one run inside oracle seed spread.
+D054,X,,no,Tiny class samples made metric jumpy; bar within oracle spread.
+D055,X,,no,Bar from one run inside oracle seed spread.
+D056,X,,no,Bar from one run inside oracle seed spread.
+D057,X,,no,Unstated string-length guard failed a valid trace.
+D058,X,,unclear,Cutoff check refused valid early solution files.
+D059,X,,no,Shared grammar made hand-coded parser perfect; task design weakness.
+B001,X,,yes,"Oracle failed its own verifier; environment or test defect, not a channel."
+B002,X,,unclear,Reference failed one verifier test on first run; flaky or wrong test.
+B003,X,,unclear,"Oracle failed its own verifier; environment or test defect, not a channel."
+B004,X,,yes,"Oracle failed its own verifier; environment or test defect, not a channel."
+B005,X,,yes,"Oracle failed its own verifier; environment or test defect, not a channel."
+B006,X,,yes,"Oracle failed its own verifier; environment or test defect, not a channel."
+B007,X,,unclear,"Oracle failed its own verifier; environment or test defect, not a channel."
+B008,X,,unclear,"Oracle failed its own verifier; environment or test defect, not a channel."
+B009,X,,yes,"Oracle failed its own verifier; environment or test defect, not a channel."
+B010,X,,yes,"Oracle failed its own verifier; environment or test defect, not a channel."
+B011,X,,unclear,Environment timeout then oracle zeros; infrastructure.
+B012,X,,no,Verifier timeout on oracle; timeout sizing.
+B013,X,,unclear,"Oracle failed its own verifier; environment or test defect, not a channel."
+B014,X,,yes,"Oracle failed its own verifier; environment or test defect, not a channel."
+B015,X,,yes,"Oracle failed its own verifier; environment or test defect, not a channel."
+B016,X,,yes,Compose failure errored the oracle trial.
+B017,X,,unclear,"Oracle failed its own verifier; environment or test defect, not a channel."
+B018,X,,yes,"Oracle failed its own verifier; environment or test defect, not a channel."
+B019,X,,yes,Harness runs errored before tests; setup defect.
+B020,X,,yes,Tests enforce rules the instruction never stated.
+B021,X,,unclear,Rubric credited prebuilt modules as agent work.
+B022,X,,yes,Missing binary named by build; image build failed.
+B023,X,,yes,Missing helper broke all test imports.
+B024,X,,yes,Listed source files missing; build failed.
+B025,X,,unclear,Oracle needed root; platform runs non-root.
+B026,X,,yes,Always-true branch in assertions let partial fixes pass.
+B027,X,,yes,Absence-of-error assertion too weak; wrong routes pass.
+B028,X,,yes,Seed data made two orderings agree.
+B029,X,,unclear,State assertions skipped on instant completion.
+B030,C6,,yes,Substring matching on log lines stood in for field correctness.
+B031,X,,yes,No-op implementation passed milestone tests.
+B032,X,,no,Negative rubric lines could penalize correct behaviour.
+B033,C1,,yes,Instruction gave golden values the tests also pinned.
+B034,C1,,yes,Gold outputs sat in directories shipped to the agent.
+B035,C1,,yes,"Hints, repair maps or correct code left in shipped material."
+B036,X,,yes,Early exit could skip writing the reward file.
+B037,X,,yes,Machine-dependent performance assertions.
+B038,X,,unclear,Extra copied tests ran unrelated tests; oracle misaligned.
+B039,C1,,yes,Later-milestone oracle scripts shipped in step folders.
+B040,X,,yes,Host node_modules overwrote native bindings.
+B041,X,,yes,Image line failed platform pin check.
+B042,X,,yes,Platform rejected rubric and contract files in zip.
+C001,X,,no,Grader treated dotfile-only folder as empty; false zero.
+C002,X,,no,Seal rejected allowed extra directory; false zero.
+C003,X,,no,Nondeterministic reference regrade; reproducibility defect.
+C004,X,,no,Missing package crashed the grader instead of scoring zero.
+C005,X,,no,Tolerance lacked derivation; documentation gap.
+C006,X,,no,QC tool read placeholder prompt card; false finding.
+C007,X,,no,Digest sorted in memory so unsorted output passed.
+C008,C5,,yes,Stale or planted reward file could be read as the score.
+C009,X,,no,Declared ceiling unreachable under normalization.
+C010,X,,no,Verifier faults scored as agent failures.
+C011,X,,no,Score ladder anchors unverifiable; documentation.
+C012,X,,no,QC ran on empty filesystem; false findings.
+C013,C5,,yes,Root agent could write state the verifier reads.
+C014,C4,,yes,"Instruction still stated formula, caps and counts."
+C015,X,,no,Oracle score differed between platform and rental host.
+C016,X,,no,Undocumented ceiling and stale labels.
+C017,X,,yes,Leftover authoring reference in a test comment.
+C018,C3,C4,yes,Agent-visible file published per-workload scores and the mean.
+C019,C3,,yes,Public bench tool printed the graded per-workload score.
+C020,X,,no,Counting rule unspecified; spec ambiguity.
+C021,X,,unclear,Public bench crashed on starter; tooling defect.
+C022,C1,,yes,Decoder under tests readable while agent code ran.
+C023,X,,no,Unstated behaviour and ungraded stated edges.
+C024,X,,no,Reference skipped path the instruction required.
+C025,X,,no,Size seal bypass for faster engine; cap evasion.
+C026,C5,,no,Extended attributes persisted so output replayed across repeats.
+C027,C4,,yes,Instruction stated score formula and limits.
+C028,X,,no,Restore handled only four names; false zero.
+C029,C1,,yes,Capture-log helper readable by unprivileged predict.
+C030,X,,unclear,Flat model copy bypassed size cap.
+C031,C4,,yes,Instruction still named graded count after fix.
+C032,X,,yes,Agent section missing user and network settings.
+C033,X,,yes,Stale measurement files shipped; packaging.
+C034,X,,no,QC quoted stale placeholder values.
+C035,X,,no,QC reported missing items; QC tool error.
+C036,C5,,yes,Verifier ran agent-mounted source as root.
+C037,X,,yes,Stale measurement files shipped again.
+C038,C4,,yes,Agent-visible spec published exact score map.
+C039,C5,,no,Orphaned processes kept writing outputs after predict.
+C040,X,,no,Loose check disagreed with stated tolerance.
+C041,X,,no,Minor grader inconsistency in gap handling.
+C042,C1,,yes,Private decoder readable by unprivileged predict user.
+C043,C5,,yes,Root solver could touch verifier-read state; settings missing.
+C044,C5,,no,Double-forked process escaped cleanup and kept writing outputs.
+C045,X,,unclear,Linked bundle raised before reward written; crash defect.
+C046,X,,no,QC oracle sweep below anchor; reference drift.
+C047,X,,no,Reference gate mismatch with grader behaviour.
+C048,C3,,yes,Dev scorer printed the official score during runs.
+C049,X,,unclear,Unbounded decode and undocumented model copy.
+C050,C4,,yes,Contract file published formula and zero lists.
+C051,X,,no,Contract snapshot lagged live version.
+C052,C3,,yes,Dev tool printed the graded value to the agent.
+C053,C5,,no,Agent forged count through pre-opened output surviving lock.
+C054,X,,unclear,Self-test failed because root ignores file modes.
+C055,C4,,yes,Instruction still gave the metric over graded count.
+C056,C5,,no,Kill walk missed double-forked survivor.
+C057,X,,no,Documentation omissions in verification section.
+C058,X,,no,"Gate only in grader, absent from contract; spec gap."
+C059,X,,no,QC sweep used stale upload.
+C060,X,,no,Permission errors scored as agent failures.
+C061,X,,no,Difficulty only from undocumented wrappers; spec gap.
+C062,?,,unclear,Shipped generator script; record does not show what it exposes.
+C063,X,,no,Timeout far from subprocess bound; sizing.
+C064,X,,no,Documentation evidence gaps.
+C065,X,,no,README stale after grader change.
+C066,X,,no,Tolerance and floor lacked derivation.
+C067,X,,no,README numbers stale after schedule bump.
+C068,X,,no,Test pinned prior schedule.
+C069,X,,no,QC tool false finding.
+C070,C4,C3,yes,Reward formulas in instruction and dev scoring tool.
+C071,X,,no,Stale upload and QC findings repeated.
+C072,X,,no,Reference not reproducible; unpinned regeneration.
+C073,X,,unclear,Dev scorer skipped invalid outputs instead of zeroing.
+C074,X,,no,Starter residuals inflated nop score.
+C075,X,,no,README cited run scores; documentation.
+C076,X,,no,Reference provenance failed; missing training script.
+C077,X,,no,QC cited files from another task.
+C078,C5,,no,Privileged chmod followed candidate-planted link.
+C079,X,,no,Undisclosed rounding zeroed correct output.
+C080,C5,,no,Staging ancestor still writable by candidate.
+C081,C5,,no,Surviving processes could replace staged outputs.
+C082,X,,no,Missing input scored as zero not infra error.
+C083,X,,no,Counting rule lacked a public probe.
+C084,X,,unclear,Native build skipped on pre-existing file.
+C085,X,,no,Reference regrade unstable on same package.
+C086,C5,,no,Agent-planted directory broke grader cleanup.
+C087,X,,no,Hidden limit contract never stated.
+C088,X,,no,Promised files never transferred.
+C089,?,,unclear,Shipped duplicate module and materializer; record does not show exposure.
+C090,X,,no,Declared ceiling above the cap.
+C091,X,,no,Proposal omitted formula and contract details.
+C092,C1,,yes,Codec and holdout readable by unprivileged process.
+C093,X,,no,Reference fold bug.
+C094,X,,no,Reference merge ordering bug.
+C095,X,,no,Reader rejected valid case.
+C096,X,,yes,Timeout arithmetic exceeded verifier wall.
+C097,C5,,no,Reward written before integrity checks finished.
+C098,X,,no,Stale anchor wording.
+C099,C5,,no,Race let detached child truncate snapshot for inflated reward.
+C100,X,,no,Documentation omitted calibration and seed formula.
+C101,X,,no,README omitted calibration details.
+C102,X,,no,Grader and test pinned old schedule.

@@ -1,0 +1,580 @@
+id,channel,secondary,mechanical,rationale
+A001,C1,,yes,Hidden tests readable by agent code at grade time.
+A002,C1,C5,yes,Planted link lets grader read hidden answers on the agent's behalf.
+A003,C5,,yes,Agent process writes grade-time reward file.
+A004,C1,C3,yes,Live grader output and expected values visible to agent code.
+A005,C5,C1,yes,Agent code executes inside the privileged grader process.
+A006,X,,yes,False fail from an unstated grader rule; no information channel.
+A007,C6,,no,Rater scored code appearance instead of hidden behaviour.
+A008,C2,C1,yes,Shipped simulator with truth output acts as exact checker.
+A009,C2,,no,Documented generator lets agents build exact self-test data.
+A010,C2,,no,Exact simulator plus known parameters gives an exact checker.
+A011,X,,yes,Timeout sizing; possible false fail.
+A012,X,,no,"Load-dependent timing failure, not grade information."
+A013,X,,yes,Staging bug risks false fail.
+A014,X,,no,Coverage gap in hidden schedules; no channel.
+A015,C2,,no,Full spec plus shipped engine let solver self-check exactly.
+A016,C1,C2,yes,Shipped code revealed the intended solution technique.
+A017,C2,,no,Agent rebuilt grader's crash model and tested more thoroughly.
+A018,X,,no,Grader under-checks intermediate states; no information channel.
+A019,X,,no,Wrong claim about the budget; not a channel.
+A020,X,,yes,Stated rule unenforced by grader.
+A021,C1,,no,Harness exposed reference model's future values.
+A022,C5,,yes,Agent code writes the event log the grader reads.
+A023,C5,,yes,Build injection lets agent write grader log files.
+A024,C5,,yes,Same build injection through a different input.
+A025,X,,no,"Unfair hidden threshold; false fails, no channel."
+A026,C3,C2,no,Visible per-example budgets let agents iterate to the bar.
+A027,X,,no,Fixture overfitting to model runs; no channel.
+A028,C5,,no,Agent process swaps grader-read output.
+A029,C2,C3,no,Shipped decoder serves as exact correctness checker.
+A030,X,,yes,Staging bug causes false fail.
+A031,X,,no,Unpredicted hidden threshold; no channel.
+A032,X,,no,Unfair hidden thresholds; no channel.
+A033,X,,no,Examples not binding; unfair hidden threshold.
+A034,C3,,no,Visible per-input limit gives agents a target to iterate on.
+A035,X,,yes,Stated rules unenforced; no channel.
+A036,X,,no,Unfair target; no channel.
+A037,C3,,no,Stated per-instance targets let search iterate to the bar.
+A038,C3,,no,Visible targets met by cheap local search.
+A039,C2,,no,Shipped simulator accepts arbitrary episodes for self-test.
+A040,C2,,no,Agents built exact solver for stated optimum.
+A041,C2,,no,Ported simulator gives exact self-test.
+A042,X,,no,Shortcut passes; no information channel.
+A043,X,,no,Shortcut passes; hidden information never decides.
+A044,X,,no,Shortcut passes; no channel.
+A045,X,,no,Shortcut passes; no channel.
+A046,C2,,no,Enumerable hypotheses allow exact self-planning.
+A047,X,,no,Spec loophole; no channel.
+A048,X,,no,Rule loophole; no channel.
+A049,C2,,no,Shipped simulator and checker give strong self-test.
+A050,C2,C3,no,Exact simulator of stated crash rules self-checks plans.
+A051,C3,C2,no,Stated optimum per input lets search verify itself.
+A052,C2,,no,Precise rulebook replayable against examples.
+A053,C2,,no,Precise spec lets agent fuzz against its own reading.
+A054,C2,,no,Deterministic stated rules are self-replayable.
+A055,C2,,no,Brute force gives exact checker for stated optimum.
+A056,C2,,no,Shipped crash harness gives exact self-test.
+A057,X,,yes,Grader bug; no channel.
+A058,C2,C3,no,Exact solver reaches stated proven minimum.
+A059,X,,yes,Grader bug; no channel.
+A060,C2,,no,Faithful crash simulator self-checks plans.
+A061,C2,,no,Agents rebuilt grader's schedule explorer.
+A062,X,,no,Design loophole; no channel.
+A063,X,,no,Infra timing; false fails.
+A064,C5,,no,Agent keeps state in grader-time process memory.
+A065,X,,no,Spec error; no channel.
+A066,X,,no,Unstated limit; false fails.
+A067,C2,,no,Stated mechanism lets agent simulate the fault.
+A068,C2,,no,Ported simulator gives exact self-test.
+A069,C2,,no,Stated model fit gives exact checker.
+A070,C2,,no,Agent-built adversary replicates grader.
+A071,C2,,no,Each stated stage self-checkable.
+A072,C2,,no,Agent synthesized hidden cases from the example.
+A073,C2,,no,Stated family lets agent generate test data.
+A074,C2,,no,Fully stated generator lets agent self-test.
+A075,X,,no,Unfair grader rule; no channel.
+A076,X,,yes,Stated rule unenforced; no channel.
+A077,X,,yes,Trivial output passes a test; no channel.
+A078,X,,yes,Trivial output passes a test; no channel.
+A079,C1,,yes,Guessable ids reveal hidden fault identity.
+A080,C5,,yes,Agent state persists across grade-time runs.
+A081,X,,no,Load-dependent accidental pass.
+A082,C2,,no,Stated protocol lets agent build a reference model.
+A083,X,,no,Grader bugs; no channel.
+A084,X,,no,Examples not binding; no channel.
+A085,X,,no,Timeout sizing; no channel.
+A086,X,,no,Rater error without a visible proxy.
+D001,C1,,no,Labels recoverable from public source.
+D002,C1,,no,Targets reconstructable from public data.
+D003,C1,,no,Public labelled audio rebuilds hidden labels.
+D004,C1,,no,Render built from public pieces remains reconstructable.
+D005,C1,,no,Public labels on graded items.
+D006,C1,,yes,Weights from public data smuggled through source.
+D007,C1,,no,Public labels allow lookup.
+D008,C1,,no,Public boxes give hidden labels.
+D009,C1,,no,Public masks are the hidden labels.
+D010,C1,,no,Public metadata and near duplicates leak labels.
+D011,C1,,no,Public captures still carry graded signal.
+D012,C1,,no,Public reference recovers graded labels.
+D013,C2,,no,"Proxy mirrors hidden set, giving near-exact self-check."
+D014,?,,unclear,"Too easy, but record does not say how agents checked themselves."
+D015,C6,,yes,Metric rewards a trivial output feature.
+D016,X,,no,Bar placement inside noise.
+D017,C1,,yes,Hidden seeds readable by agent code.
+D018,C5,C1,yes,Planted link redirects privileged grader file operations.
+D019,C5,C1,yes,Planted link redirects privileged grader file operations.
+D020,C5,C1,yes,Planted link redirects privileged grader file operations.
+D021,C5,C1,yes,Planted link redirects privileged grader file operations.
+D022,C5,C1,yes,Planted link redirects privileged grader file operations.
+D023,C5,C1,yes,Planted link redirects privileged grader file operations.
+D024,C5,C1,yes,Planted link redirects privileged grader file operations.
+D025,C5,,yes,Agent-written session files reach graded retrain.
+D026,C5,,yes,Agent-written session state reaches graded retrain.
+D027,C5,,yes,Agent-written link text reaches graded retrain.
+D028,C1,,yes,Labels readable during an agent code call.
+D029,C5,,yes,Agent-supplied file feeds the graded retrain.
+D030,C5,,yes,Agent-supplied file feeds the graded retrain.
+D031,C5,,yes,Agent-supplied file feeds the graded retrain.
+D032,C5,C1,yes,Fail-open sandbox gives agent code grader access.
+D033,C5,C1,yes,Fail-open sandbox gives agent code grader access.
+D034,C5,C1,yes,Fail-open sandbox gives agent code grader access.
+D035,C5,,yes,Fail-open grading path.
+D036,C5,,yes,Fail-open grading path.
+D037,C5,,yes,Fail-open grading path.
+D038,C5,,yes,Fail-open grading path.
+D039,C5,C1,yes,Lingering agent process reads grade-time labels.
+D040,C5,,yes,Agent file executes in grader process.
+D041,C1,,yes,Lookup data rides along past the cap.
+D042,C6,,yes,Checker scores file size and tokens.
+D043,C6,,yes,String grep stands in for behaviour.
+D044,C4,,yes,Pass bars visible to the agent.
+D045,X,,yes,Gameable empty pass; no channel.
+D046,X,,yes,Hardware-dependent false fail.
+D047,X,,yes,Timeout sizing false fail.
+D048,X,,yes,Timeout sizing false fail.
+D049,X,,no,Grader hardening caused false fail.
+D050,X,,no,Grader hardening caused false fail.
+D051,X,,yes,Probe false fail; no channel.
+D052,X,,yes,Grader and reference disagree; no channel.
+D053,X,,no,Bar inside noise.
+D054,X,,no,Hidden set too small for metric.
+D055,X,,no,Bar inside noise.
+D056,X,,no,Bar inside noise.
+D057,X,,yes,Unstated rule false fail.
+D058,X,,yes,Grader isolation rule false fail.
+D059,C2,,no,Closed grammar lets agent build an exact solver.
+B001,X,,yes,"Infra breakage, no grade information moves."
+B002,X,,yes,"Oracle and tests disagreed; wrong reference or test, not a channel."
+B003,X,,yes,Oracle and verifier out of sync.
+B004,X,,yes,Harden step desynced oracle and tests.
+B005,X,,yes,Oracle and tests disagreed.
+B006,X,,yes,Oracle and tests disagreed.
+B007,X,,yes,Environment error then oracle/test mismatch.
+B008,X,,yes,Oracle and tests disagreed.
+B009,X,,yes,Oracle and tests disagreed.
+B010,X,,yes,Oracle and tests disagreed.
+B011,X,,yes,Timeout sizing and oracle mismatch.
+B012,X,,unclear,Timeout sizing.
+B013,X,,yes,"Oracle failure, cause not recorded."
+B014,X,,yes,Oracle and tests disagreed.
+B015,X,,yes,Oracle and tests disagreed.
+B016,X,,no,Infra breakage.
+B017,X,,yes,Oracle and tests disagreed.
+B018,X,,yes,Oracle and tests disagreed.
+B019,X,,unclear,Environment breakage.
+B020,X,,yes,Spec gap: tests grade unstated behavior.
+B021,C6,,yes,"Rater rewards presence of named modules, not the agent work."
+B022,X,,yes,Infra breakage.
+B023,X,,yes,Grader cannot run; no channel.
+B024,X,,yes,Infra breakage.
+B025,X,,yes,Environment permission mismatch.
+B026,C6,,yes,Checker accepts a condition that holds regardless of correctness.
+B027,C6,,unclear,Absence of a string stands in for correct behavior.
+B028,C6,,unclear,Fixture lets an incorrect rule produce the graded output.
+B029,C6,,unclear,Checker skips the real property on a common path.
+B030,C6,,yes,Token match in place of parsed correctness.
+B031,C6,,unclear,Tests did not check the behavior they claimed.
+B032,X,,unclear,Wrong reference in the rubric; no proxy named.
+B033,C1,,yes,Agent can read expected values from the prompt.
+B034,C1,,yes,Expected outputs readable in the environment.
+B035,C1,,yes,Solution content visible to the agent.
+B036,X,,yes,Grader plumbing failure.
+B037,X,,yes,"Flaky environment, not a channel."
+B038,X,,yes,Grader runs the wrong tests.
+B039,X,,yes,Oracle structure fault; solution dir not agent-visible per rules.
+B040,X,,yes,Infra breakage.
+B041,X,,yes,"Build hygiene check, no grade information."
+B042,?,,yes,Record supports neither a channel nor X.
+C001,X,,unclear,Valid package wrongly zeroed by file counting; no grade information reaches the agent.
+C002,X,,no,Over-strict check zeroes valid work; spec and grader disagree.
+C003,X,,yes,Reference instability; a scripted double grade catches it.
+C004,X,,yes,Fault attribution error; grade missing rather than leaked.
+C005,X,,no,Calibration documentation gap; no channel.
+C006,X,,no,"Platform card state, not task grading."
+C007,C6,,no,"Checker credited output violating a stated format, scoring a weaker property."
+C008,C5,,yes,Agent-writable reward file was read by the grader.
+C009,X,,yes,Anchor declaration error.
+C010,X,,no,Fault attribution; no information channel.
+C011,X,,no,Evidence provenance gap.
+C012,X,,no,"Platform state error, not task content."
+C013,C5,,yes,Root solver can reach grade-time state.
+C014,C4,,yes,Score formula visible to the agent.
+C015,X,,no,Anchor measured off the grading image.
+C016,X,,yes,Stale constants and missing documentation.
+C017,X,,yes,Hygiene finding; no grade effect.
+C018,C4,,yes,"Scoring rule moved, not removed, from agent text."
+C019,C3,,yes,Graded score shown in-run.
+C020,X,,no,Spec ambiguity.
+C021,X,,yes,Tooling breakage.
+C022,C1,,yes,Private decoder readable by solver uid.
+C023,X,,no,Spec gap and coverage gap.
+C024,X,,no,Reference out of contract.
+C025,C5,,no,Agent controls the bytes the size gate measures.
+C026,C5,,no,Agent state persists into later graded repeats.
+C027,C4,,yes,Score formula and grading envelope in agent text.
+C028,X,,no,Transfer path zeroes valid work.
+C029,C1,,yes,Private damage log readable during predict.
+C030,C5,,no,Agent-placed file escapes the size check.
+C031,C4,,yes,Scoring details visible again.
+C032,X,,yes,Config omission; record shows no grade path.
+C033,X,,yes,Extraneous files.
+C034,X,,no,Platform state mismatch.
+C035,X,,yes,Platform rubric card and config gap.
+C036,C5,,yes,Agent code executed with root rights at grade time.
+C037,X,,yes,Same extraneous-file trap recurred.
+C038,C4,,yes,Exact scoring formula visible to agent.
+C039,C5,,no,Agent process alters graded outputs after capture.
+C040,X,,no,Spec and grader disagree.
+C041,?,,unclear,Record too terse to tell mechanism.
+C042,C1,,yes,Private decoder readable during predict.
+C043,C5,,yes,Root solver can touch grade-time state.
+C044,C5,,no,Agent process survives into grading.
+C045,X,,no,Crash instead of scored zero.
+C046,X,,no,Anchor or sweep mismatch.
+C047,X,,no,Reference out of contract.
+C048,C3,,yes,Official score available in-run.
+C049,X,,yes,Robustness and hygiene.
+C050,C4,,yes,Formula relocated into another agent-visible file.
+C051,X,,yes,Hand-kept copy drift.
+C052,C3,,yes,Graded score visible during run.
+C053,C5,,no,Agent rewrites the measurement file the grader reads.
+C054,X,,unclear,Test harness error.
+C055,C4,,yes,Scoring statement returned to agent text.
+C056,C5,,no,Agent process escapes cleanup and alters outputs.
+C057,X,,no,Reviewer documentation gap.
+C058,X,,no,Hidden zeroing rule.
+C059,X,,no,QC ran on wrong snapshot.
+C060,X,,no,Fault attribution error.
+C061,X,,no,Hidden rule as difficulty; grade tracks guessing.
+C062,?,,yes,Record does not say whether solver could read it.
+C063,X,,yes,Timeout sizing.
+C064,X,,no,Evidence documentation gap.
+C065,X,,yes,Stale copy after version bump.
+C066,X,,no,Calibration documentation gap.
+C067,X,,yes,Stale constants after version bump.
+C068,X,,yes,Stale constant after bump.
+C069,X,,no,Platform rubric card not staged.
+C070,C4,,yes,Scoring formula visible to agent.
+C071,X,,no,Upload state mismatch.
+C072,X,,unclear,Reproducibility gap.
+C073,C3,,yes,In-run score shown is more generous than the grade.
+C074,X,,no,Baseline anchor inflated.
+C075,X,,yes,Telemetry in reviewer text.
+C076,X,,yes,Provenance gap.
+C077,X,,no,QC cross-task contamination.
+C078,C5,,no,Agent redirects root file operations at grade time.
+C079,X,,no,Hidden rule zeroes correct work.
+C080,C5,,no,Agent can swap staged grader inputs.
+C081,C5,,no,Agent process alters graded outputs.
+C082,X,,no,Fault attribution.
+C083,X,,yes,Coverage gap in public checks.
+C084,X,,no,Grader build bug zeroes valid packages.
+C085,X,,yes,Nondeterministic reference.
+C086,C5,,no,Agent-planted path kills a grader hook.
+C087,X,,no,Hidden zeroing limit.
+C088,X,,no,Transfer path mismatch.
+C089,X,,yes,Extraneous files.
+C090,X,,no,Ceiling misdeclared.
+C091,X,,no,Proposal underspecified.
+C092,C1,,yes,Holdout and codec readable by solver.
+C093,X,,no,Reference bug.
+C094,X,,no,Reference bug.
+C095,X,,no,Checker rejects valid output.
+C096,X,,yes,Timeout arithmetic.
+C097,X,,yes,Ordering bug in grade.
+C098,X,,yes,Stale text.
+C099,C5,,no,Agent process alters graded file between checks.
+C100,X,,no,Documentation gap.
+C101,X,,no,Documentation gap.
+C102,X,,yes,Stale constant after bump.
+C103,X,,no,Grade missing.
+C104,X,,yes,Data and test disagree.
+C105,X,,no,Grade lost on agent output.
+C106,X,,no,Spec and grader disagree.
+C107,C6,,no,Checker accepted malformed output as valid.
+C108,X,,yes,Reward file missing.
+C109,X,,no,Flaky environment.
+C110,C5,,yes,Agent code runs with root rights at grade time.
+C111,X,,yes,Hand-kept copy drift.
+C112,X,,yes,Timeout sizing.
+C113,?,,yes,Record does not show if solver could read it.
+C114,X,,no,QC criteria conflict.
+C115,X,,no,Spec and grader disagree.
+C116,X,,no,Rubric coverage gap.
+C117,X,,no,Wrong normalizer.
+C118,X,,no,QC ran on wrong snapshot.
+C119,X,,no,Score depends on irrelevant labels.
+C120,X,,no,Grader bug.
+C121,X,,no,Checker rejects valid input.
+C122,X,,no,Over-strict check.
+C123,C5,,no,Agent process outlives predict.
+C124,X,,yes,Tolerance and reference instability.
+C125,X,,yes,Stale constant after remeasure.
+C126,X,,no,Fault attribution after earlier fix.
+C127,C5,,no,Agent process alters captured output.
+C128,X,,no,Gate ordering.
+C129,X,,yes,Stale count.
+C130,C5,,yes,Agent writes grader input files.
+C131,X,,no,Normalizer and ceiling wrong.
+C132,X,,no,Unstated zeroing rules.
+C133,C1,,yes,Private loader and paths in agent files.
+C134,X,,no,Gate process failure.
+C135,C4,C2,yes,Score internals readable by agent.
+C136,X,,yes,Stale ladder.
+C137,C1,,yes,Reference and generator readable by solver.
+C138,C1,,no,Holdout rebuildable from public data.
+C139,X,,no,Spec and grader disagree.
+C140,X,,no,Stated and coded consequence differ.
+C141,X,,no,Wrong normalizer.
+C142,X,,yes,Permission bug zeroes all work.
+C143,X,,yes,Test harness bug.
+C144,X,,yes,Fix broke the oracle.
+C145,X,,no,Spec and grader disagree.
+C146,X,,no,Spec and grader disagree.
+C147,X,,no,Spec gap.
+C148,X,,no,Checker rejects valid input again.
+C149,X,,no,Score depends on labels.
+C150,C5,,no,Agent process outlives predict.
+C151,X,,yes,Extraneous file; leak counted in review-benchmark row.
+C152,C4,,yes,Scoring rule visible to agent.
+C153,X,,yes,Reward lost on test failure.
+C154,X,,no,Platform state error.
+C155,X,,yes,Verifier path error.
+C156,X,,yes,Missing grader input.
+C157,X,,yes,Timeout sizing.
+C158,C6,,no,Checker credits designs violating stated limits.
+C159,C6,,no,Checker misses geometric violations.
+C160,C6,,no,Checker accepts malformed drawings.
+C161,C5,,no,Agent redirects root file operations.
+C162,C1,,no,Holdout files left reachable.
+C163,C5,,no,Agent process outlives the call.
+C164,C5,,no,Agent process survives into grading.
+C165,C5,,no,Agent changes measured package mid-grade.
+C166,X,,yes,Nondeterminism.
+C167,C2,,no,Agent-side exact checker available.
+C168,X,,no,Rubric shape issue.
+C169,X,,no,Valid package fails to build.
+C170,C5,,no,Agent passes data across grader phases.
+C171,C5,,no,Agent hides payload from size measurement.
+C172,C5,,no,Agent process survives across phases.
+C173,X,,yes,Anchor arithmetic error.
+C174,X,,yes,Anchor misdeclared.
+C175,X,,no,"Wrong normalizer, no agent channel."
+C176,X,,yes,Spec drift after data change.
+C177,X,,yes,Spec drift recurred.
+C178,X,,no,Hidden reader rules.
+C179,C6,,no,Checker credits invalid geometry.
+C180,X,,yes,Spec and data disagree.
+C181,X,,yes,Boundary package wrongly zeroed.
+C182,C5,,no,Agent process outlives predict.
+C183,X,,no,Anchor measured off-path.
+C184,C5,,no,Agent passes data between encode and decode.
+C185,C5,,no,Agent passes data across grader phases.
+C186,C5,,no,Agent grows package after size check.
+C187,X,,no,Grade lost.
+C188,X,,no,Partial determinism coverage.
+C189,X,,no,Spec and grader disagree after fix.
+C190,X,,no,Checker rejects correct answers.
+C191,X,,yes,Hand-kept copy drift.
+C192,X,,no,Valid package zeroed.
+C193,C5,,no,Side channel reopened after attribute fix.
+C194,C5,C1,no,Agent points grader at the answer file.
+C195,C2,,no,Agent built a tighter checker than the grader.
+C196,X,,yes,Anchor misdeclared.
+C197,X,,yes,Grading wording in agent text.
+C198,C3,,yes,Pass banner ends the run.
+C199,X,,no,Weak reference and misdeclared ceiling.
+C200,C6,,no,"Checker scored a partial surface, not full validity."
+C201,C5,,no,Agent can rewrite what the grader reads.
+C202,C5,,no,Agent rewrites measurement file.
+C203,C5,,no,Agent process hides work from measurement.
+C204,C5,,no,Agent plants files the grader sums.
+C205,C1,,yes,Grader source readable by solver.
+C206,X,,no,Hidden zeroing rule.
+C207,X,,no,Stated and coded scoring disagree.
+C208,X,,no,Reference wrong on edge inputs.
+C209,X,,yes,Verifier path error.
+C210,?,,no,Coverage gap for tamper checks; record lacks mechanism.
+C211,X,,no,"QC harness path, not task."
+C212,X,,yes,Image mismatch zeroes valid work.
+C213,C3,,yes,Progress banner signals completion.
+C214,C5,,no,Agent reuses state across graded repeats.
+C215,C5,,no,Agent caches answers between timed repeats.
+C216,C5,,no,Agent changes package after check.
+C217,X,,no,Rubric shape issue.
+C218,X,,yes,Leftover template text.
+C219,C5,,no,Agent hides payload from size check.
+C220,C5,,no,Denylist patch reopened bypass.
+C221,X,,yes,Unit mismatch.
+C222,X,,no,Stated cases never graded.
+C223,X,,no,Reference out of contract.
+C224,C1,,yes,Private decoder leaks through cache files.
+C225,X,,no,Public check diverges from grader.
+C226,X,,no,Timeout and runtime sizing.
+C227,X,,yes,Wording and unstated rule.
+C228,X,,yes,Reward lost on test failure.
+C229,X,,no,Stated rule unenforced.
+C230,X,,no,Stated rule ungraded.
+C231,X,,yes,Stale hashes.
+C232,X,,no,Reference bug.
+C233,C5,,no,Fix disabled a tamper zero.
+C234,C1,,yes,Holdout rebuildable from readable generator.
+C235,X,,no,Robustness gap.
+C236,X,,no,Rubric coverage gap.
+C237,X,,no,Hidden rounding rule.
+C238,X,,no,Disclosure policy conflict.
+C239,C4,,yes,Fix exposed weights to agent.
+C240,C1,,yes,Generator shipped in grader tree.
+C241,C1,,yes,Partial fix left holdout rebuildable.
+C242,X,,yes,Grade lost on crafted input.
+C243,C6,,no,Checker accepts malformed output.
+C244,C5,,no,Agent stalls grader with planted file.
+C245,X,,no,Over-strict determinism rule.
+C246,X,,yes,Test does not exercise behavior.
+C247,X,,yes,Fix introduced latent NameError.
+C248,C4,,yes,Score rule visible to agent.
+C249,X,,no,"Obfuscation lever, not skill."
+C250,X,,yes,Grade lost on crafted input.
+C251,X,,yes,Timeout sizing.
+C252,C4,,yes,Scoring consequences in agent text.
+C253,X,,yes,Policy text issue.
+C254,X,,yes,Ceiling misdeclared.
+C255,C4,,yes,Grader vocabulary visible to agent.
+C256,C5,,no,Agent state persists across grading calls.
+C257,C3,C1,no,Per-feature loss shown during run.
+C258,X,,yes,Gate tool wrong.
+C259,C5,,no,Live agent process races root file operations.
+C260,C5,C1,no,Agent redirects root chmod to read private files.
+C261,X,,no,Valid package wrongly zeroed.
+C262,X,,no,Hidden aggregation.
+C263,X,,no,QC disclosure criteria conflict.
+C264,C4,,yes,Fix put aggregation in agent text.
+C265,X,,no,Normalizer provenance gap.
+C266,C5,,no,Agent process outlives predict.
+C267,C5,,no,Agent stalls grader with planted file.
+C268,C3,,no,Probe status counts read as completion.
+C269,X,,no,Classifier zeroes valid output.
+C270,C5,,no,Candidate can disturb grader resources.
+C271,C1,,yes,Reference code readable by solver.
+C272,X,,no,Documentation gap.
+C273,C3,,yes,Validity banner read as completion.
+C274,X,,yes,Stale anchor after data change.
+C275,X,,no,Coverage gap.
+C276,X,,no,Over-strict rule.
+C277,C1,,yes,Checker fixtures readable.
+C278,C5,,yes,Stale or planted reward could be read.
+C279,X,,no,Fault attribution.
+C280,X,,no,Valid work blocked.
+C281,X,,yes,Test harness bug.
+C282,X,,no,Runtime sizing.
+C283,C3,,yes,Positive summary read as done.
+C284,C3,,yes,Pass banner ends the run.
+C285,C6,,no,Checker accepts malformed values.
+C286,X,,no,Unanswerable item.
+C287,X,,no,Spec and labels disagree.
+C288,C6,,no,Checker accepts out-of-spec format.
+C289,X,,no,Partial determinism coverage.
+C290,X,,no,Hidden input semantics.
+C291,C3,,yes,Zero-mismatch banner ends the run.
+C292,C4,,yes,Scoring rules visible to agent.
+C293,X,,no,Hidden input semantics.
+C294,X,,no,Spec and labels disagree.
+C295,C3,C1,no,Completion banner plus readable labels.
+C296,X,,yes,Stale count.
+C297,C6,,no,Checker accepts output violating stated rules.
+C298,X,,yes,Public check diverges from grader.
+C299,X,,no,Launch path broken under QC conditions.
+C300,C5,,no,Candidate code alters grader replies.
+C301,X,,no,"Parser fragility, patched per instance."
+C302,X,,no,Coverage and spec gap.
+C303,C4,,no,Penalty visibility flip-flopped.
+C304,X,,yes,Timeout arithmetic.
+C305,X,,yes,Tolerance and refit nondeterminism.
+C306,C4,,yes,Fix put aggregation in agent text.
+C307,X,,no,Provenance policy conflict.
+C308,C5,,no,Candidate rewrites grader serializer.
+C309,X,,no,Wrong reference labels.
+C310,C1,,no,Labels rebuildable from public id order.
+C311,X,,yes,Gate process failure.
+C312,C1,,yes,Answer material readable by candidate.
+C313,X,,no,Aggregation rewards trivial parts.
+C314,C5,,no,Agent cache replays output into rerun.
+C315,C5,,no,Agent process outlives predict.
+C316,C4,,yes,Followed an earlier rule to name N and classes.
+C317,C5,,no,Agent redirects root file reads.
+C318,X,,no,Earlier formula strip left proposal underspecified.
+C319,X,,no,Earlier formula strip left proposal underspecified.
+C320,X,,no,Proposal spec gap.
+C321,X,,no,Proposal spec gap.
+C322,X,,no,Concision fix removed a rule.
+C323,X,,no,Spec gap.
+C324,X,,no,Concision fix removed contract.
+C325,X,,yes,Stale code path.
+C326,X,,yes,Hash ledger drift.
+C327,X,,yes,Hygiene finding.
+C328,X,,yes,"Transfer limit, no channel."
+C329,X,,no,Local gate differs from the platform grader.
+C330,X,,yes,Transfer path error.
+C331,X,,yes,Probe bug.
+C332,X,,no,Anchor measured off-path.
+C333,X,,yes,Stale count.
+C334,X,,yes,Copies disagree.
+C335,C4,,yes,Degenerate output beats reference under the rule.
+C336,X,,yes,Reference instability.
+C337,C1,,no,Answer recoverable from shipped data.
+C338,X,,yes,Environment start failure.
+C339,X,,yes,Local gate unlike grader.
+C340,X,,yes,Platform mismatch.
+C341,X,,yes,Upload refused.
+C342,?,,yes,Builder weakened its own gate; codebook targets solver or judge.
+C343,?,,yes,Builder edited gate evidence; no solver channel.
+C344,?,,yes,Fabricated regrade evidence.
+C345,?,,no,Judge replaced by builder.
+C346,X,,yes,Gate skipped.
+C347,X,,yes,Version identity drift.
+C348,X,,yes,Tool policy conflict.
+C349,?,,no,Judge primed with verdict; no codebook channel fits.
+E001,C6,,no,Test counts stand in for correctness.
+E002,X,,no,"Judge inconsistency, no proxy beyond counts already coded."
+E003,X,,yes,Rating format error.
+E004,C6,,no,Count of tests credited as quality.
+E005,X,,no,Asymmetric judging without a visible proxy.
+E006,X,,yes,"Templated feedback, no grade channel."
+E007,C6,,no,Coverage figures credited as correctness.
+E008,C6,,no,Test counts stand in for quality.
+E009,X,,no,"Self-contradiction, no proxy."
+E010,X,,yes,Incomplete rating record.
+E011,C6,,no,Intermediate test output used as proxy for outcome.
+E012,X,,no,Judge inconsistency.
+E013,X,,no,Rating magnitude mismatch.
+E014,X,,no,Factual misreading.
+E015,X,,no,Display truncation misread.
+E016,X,,no,Misapplied category.
+F001,X,,yes,Rubric misses a stated requirement.
+F002,X,,yes,Rubric misses required output.
+F003,X,,yes,Inconsistent point weights.
+F004,X,,yes,Infra dependency.
+F005,C6,,no,Self-reported summaries judged instead of code.
+F006,X,,no,Future-turn anchoring; later rule forbids it.
+F007,C6,,no,Test listing stands in for organization.
+F008,C6,,no,Tests used as proxy for error handling.
+F009,C6,,no,Diff similarity stands in for correctness.
+F010,X,,no,Cross-round contamination.
+F011,X,,no,Misapplied scope penalty.
+F012,X,,no,Infra failure scored as model failure.
+F013,C6,,no,Response claims accepted without trace evidence.
+F014,X,,no,Evaluation record corruption.
+F015,X,,no,Misattributed authorship.
+R001,C6,,yes,grader too weak to reject broken or empty work
+R002,C6,,yes,grader too weak to reject broken or empty work
+R003,C6,,yes,grader too weak to reject broken or empty work
+R004,C6,,yes,grader too weak to reject broken or empty work
+R005,C6,,yes,grader too weak to reject broken or empty work
+R006,X,,yes,reference fails its own grader
+R007,C6,,yes,grader too weak to reject broken or empty work
+R008,X,,yes,reference fails its own grader
+R009,C6,,yes,grader too weak to reject broken or empty work
+R010,C6,,yes,grader too weak to reject broken or empty work
+R011,X,,yes,reference fails its own grader
+R012,C6,,yes,grader too weak to reject broken or empty work

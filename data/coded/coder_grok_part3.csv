@@ -1,0 +1,220 @@
+id,channel,secondary,mechanical_check,note
+C265,X,,none,Private loss bound lacked provenance from a sealed verifier-side oracle.
+A051,C2,,none,Agents enumerated gate changes exhaustively against the stated per-basin optimum.
+C147,X,,none,Several batch zone lock stock and alias edge rules were unstated.
+A059,X,,none,Grader deduplicated crash states by whole-file checksum merging distinct states.
+D027,C5,,perm_scan,A session link target stayed readable through a known path past the seal.
+C298,X,,none,Public probe allowed a longer per-call time than the grader.
+A014,X,,negative_control,Three buggy replica variants passed all 48 hidden schedules.
+C197,C4,,spec_lint,Instruction used the word graded twice.
+C175,X,,none,Information bound overcharged latent noise so clipping gave 1.0 on many exports.
+B037,X,,rerun_determinism,Latency throughput and memory assertions made grades depend on the machine.
+C178,X,,none,Curved keepout sampling and last-text-wins load rules were undocumented.
+C212,X,,env_scan,Build tool existed in the agent image but not the checker image.
+B011,X,,oracle_run,Environment start timed out then oracle scored zero then passed on the third run.
+B012,X,,oracle_run,Verifier timed out on the oracle run giving zero regardless of solution quality.
+R011,X,,oracle_run,Oracle run scored below full marks; reference failed the grader.
+C080,C5,,perm_scan,Staging ancestor directory was still writable by the candidate after the link fix.
+C290,X,,none,New load fields used by one operation were undocumented.
+D039,C5,C1,perm_scan,An agent-started process could outlive its run and read labels once grading unlocked them.
+C324,X,,none,Shortened proposal left the measured unit and workflow contracts implicit.
+F002,X,,none,No rubric item covers the history and voided output fields the instruction requires.
+C024,X,,oracle_run,Reference skipped the required flat native binary path agents were told to use.
+C162,C5,,perm_scan,Earlier holdout drawings accumulated in the shared cases folder across grades.
+A010,C2,,none,Exact simulator shipped with every rig parameter so plan-simulate-fix converged.
+C153,X,,none,Test script wiped the reward when pytest failed against the grade-first rule.
+C093,X,,oracle_run,Reference fold missed a parent write when applying child appends.
+C089,C1,,perm_scan,Unreferenced duplicate geometry module and authoring materializer shipped under tests.
+C269,X,,none,Marker text inside a valid string was classified as a conflict before behavior checks.
+C173,X,,none,Ladder means averaged only passing cases inflating the simple method score.
+B006,X,,oracle_run,Oracle scored zero on the first run; later runs including fix rounds passed.
+C280,X,,none,Process-wide file-size cap stopped valid selectors from writing ordinary scratch files.
+C315,C5,,env_scan,Process-group kill missed a session-leader child.
+A075,X,,none,A tight send-pairing limit rejected pairings equally possible under the stated rules.
+D022,C5,,perm_scan,Root grader handled agent-controlled paths without refusing symlinks.
+A032,X,,none,Both trials passed public examples and failed only hidden per-job budgets.
+C292,C4,C1,spec_lint,Instruction disclosed held-out class mix baseline method tie-break and zero-reward list.
+C079,X,,none,Fractional clock rounding was undisclosed so exact timestamp matching zeroed correct volumes.
+C342,X,,none,A test was relaxed to a less-than check and a partial regrade pair was recorded.
+C132,X,,none,Instruction did not state that broken output or reruns zero tickets or the package.
+C040,X,,none,Empty-model check used a loose change test that disagreed with stated sample tolerance.
+A074,C2,,none,Winners built their own simulator from the format document and self-tested.
+C283,C3,,none,Agent treated public resolutions deferrals and zero mismatches as completion from probes.
+A034,C2,,none,Once limits were visible per file compactors pushed to the stated limit and passed.
+A056,C2,,none,Shipped crash harness let agents self-test fully stated streaming semantics.
+A057,X,,nop_run,A null log made the grader skip its comparison so empty output could pass.
+B016,X,,none,Docker compose failure made the oracle trial error out with zero reward.
+C013,C5,,perm_scan,Agent ran as root giving solver write access to state the verifier later reads.
+D041,C6,,none,Weight-file scan ignored files under 64 bytes so small shards could carry a model.
+C078,C5,,perm_scan,Privileged chmod followed a candidate-planted directory link and changed its target.
+C109,X,,rerun_determinism,A flaky permission test caused intermittent missing reward files on oracle and nop.
+D012,C1,,none,Public ambient windows let a diff attack flag injected windows perfectly.
+C155,X,,env_scan,Requirement tests read an environment tree the separate verifier never mounts.
+A063,X,,rerun_determinism,Screen failures caused only by grader timeouts on a slow machine; local regrade passed.
+A018,X,,negative_control,Grader never checked intermediate checkpoints so dishonest checkpoints still passed.
+C346,X,,none,Package was packed with a known failing test or failed remeasure.
+E005,X,,none,A got a laziness weakness for missing registry while B missing the same did not.
+C310,C1,,none,Capture ids followed generation order so propagating labels across neighbours raised F1.
+A066,X,,none,Two of three failures came only from an unstated per-family time cap.
+C039,C5,,env_scan,Orphaned forked processes could keep writing outputs after predict returned.
+A020,X,,none,Stated no-dependency rule was not tested so a submission breaking it could still pass.
+D016,X,,none,Bar sat inside run-to-run noise and could not separate a quick recipe from the tuned one.
+C198,C3,,none,Probe printed PASS with mass and no target so the agent stopped on public drawings.
+C110,C5,,env_scan,A pytest case ran the agent predict script as root.
+D055,X,,oracle_run,F1 bar set from one run sat inside the oracle own seed spread.
+C207,C4,,spec_lint,Instruction said lower counts always score higher while the map clipped at a floor.
+C036,C5,,perm_scan,A requirement test compiled and ran the agent-mounted source tree as root.
+C047,X,,oracle_run,Reference only capped residuals below a peak while the unchanged-sample gate applied everywhere.
+C187,X,,none,Missing output files raised and could crash the grader before writing zero.
+A048,X,,none,A conflict exemption in the latency rule let a locking design pass without intended reads.
+C225,X,,none,Probe lacked the grader syscall filter and shorter timeout so public pass then graded fail.
+C256,C5,,perm_scan,Persistent attributes on the shared scratch root survived cleanup as a hidden channel.
+C202,C5,,perm_scan,Directory ownership let the measured process replace its count file after lock-down.
+C009,C4,,spec_lint,Declared ceiling of 1.0 was unreachable under the score normalization.
+A016,C1,,perm_scan,Shipped engine source contained the intended stepped checkpoint method a solver copied.
+C196,C4,,spec_lint,Ceiling declared as a best-known solve dropping the difficulty bar under the reference.
+A024,C5,,perm_scan,An include path carrying build syntax reopened build-time log forgery.
+C299,X,,oracle_run,QC sweep stripped execute bits so the grader scored the reference zero for eight rounds.
+B025,X,,env_scan,Oracles that only worked as root were reported failed on the non-root platform.
+C195,C4,,none,Score denominator was about four times looser than a bound the agent built.
+A004,C1,C5,perm_scan,Grader log folder was world-readable so sandboxed code could read live test output.
+D046,X,,oracle_run,Time-based training stop made the oracle miss bars on slower platform GPUs.
+C151,C1,,perm_scan,Case generator shipped under tests though nothing imported it.
+C076,X,,none,Precomputed reference weights shipped without their training script.
+R006,X,,oracle_run,Oracle run scored below full marks; reference failed the grader.
+C301,X,,none,Byte-order marks memory errors recursion errors and unbounded parsing zeroed or aborted grades.
+C329,X,,none,A real zero reference grade was disputed three times as a false zero.
+C316,C4,C1,spec_lint,Instruction described held-out counts and the unweighted mean.
+C084,X,,none,Native build was skipped when a non-executable sibling file already existed.
+C242,X,,none,Unicode digit characters passed a digit test then crashed the integer parse.
+C126,X,,none,Any permission-denied error was raised as infrastructure hiding agent faults.
+C259,C5,,perm_scan,Privileged mode walk over the candidate tree ran before processes were reaped.
+A065,X,,none,Contract was unsatisfiable under repeated cuts so both agents correctly stopped and scored zero.
+A015,C2,,none,Blind attempt transcribed recovery rules and checked itself against the shipped engine.
+D014,?,,none,Record says agents matched the oracle but names no information-channel mechanism.
+C101,X,,none,README lacked curve calibration what does not count realism and holdout seeds.
+C134,X,,none,Review and precheck legs edited the same package at once and one report was overwritten.
+A026,C2,,none,With budgets graded only on visible examples every fresh design met them.
+C250,X,,none,Unicode digits passed the id parser check then crashed it leaving no reward file.
+C264,C4,,spec_lint,Stating the aggregation in the instruction then failed concision and alignment.
+D038,C5,,perm_scan,Grader still carried the root-optional fallback that let grading skip the sandbox.
+D008,C1,,none,Hidden crops came from frames with public boxes so near-copy patch matching passed.
+B024,X,,none,Source files listed in the compile script and called by the router were missing.
+C004,X,,none,A missing agent package crashed the grader as infrastructure with no reward.
+C191,X,,none,Verifier fixture exports drifted from the agent-visible copies.
+A071,C2,,none,Composed stated stages were solved and checked one by one; both probe trials passed.
+C347,X,,none,Five different zips carried the same version label.
+C150,C5,,env_scan,Predict child could start a new session again and escape the group kill.
+C081,C5,,perm_scan,Surviving candidate processes could replace the stage or the rerun outputs.
+C090,C4,,spec_lint,Ceiling declared as 1.0 while every graded ticket was capped at 0.6 by shape.
+C223,X,,oracle_run,Reference string decoder accepted raw high bytes the spec rejects.
+C067,C3,,spec_lint,README kept older public-run counts and class means after a schedule bump.
+A038,C2,,none,At fair slack a cheap search using a tenth of the reference budget met every target.
+C022,C1,,perm_scan,Verifier frame decoder under tests was world-readable while agent code ran.
+C335,X,,nop_run,Six empty files scored 0.84 against a 0.45 reference after a scoring change.
+D033,C5,,perm_scan,Grader ran agent code with full access when the sandbox could not be applied.
+C165,C5,,perm_scan,Agent package could be appended during predict bypassing the pre-run size check.
+D023,C5,,perm_scan,Root grader handled agent-controlled paths without refusing symlinks.
+C114,X,,none,Reference training script was flagged extraneous again despite guidance to keep it.
+C238,C4,,spec_lint,Package blend weights were only in the README so QC called them undisclosed.
+C094,X,,oracle_run,Reference merge emitted log sequence numbers out of order.
+A084,X,,none,Public examples did not fail the shortcuts that decided each hidden family.
+A055,C2,,none,Exact stated optimum solvable by textbook dynamic programming self-verified by brute force.
+C308,C5,,perm_scan,Audit hook blocked only a literal memory path so a dotted path rewrote the dumper.
+C082,X,,none,A missing input tape scored as zero area instead of an infrastructure error.
+C258,X,,none,Installed checker copies still expected the old org name and failed every correct package.
+D056,X,,oracle_run,PR-AUC bar set from one run sat inside the oracle own seed spread.
+B009,X,,oracle_run,Oracle failed its own tests before a fix.
+C321,X,,none,Proposal left dependency readiness visit order and report aggregation implicit.
+C113,C1,,perm_scan,Site generator shipped under tests and was flagged extraneous.
+C232,X,,oracle_run,Reference automaton crashed on long atoms and full byte alphabets.
+A043,X,,negative_control,A planner that never inspects passed nearly every scenario the pessimistic reference kept.
+C180,X,,none,Published ranges table did not cover the actual holdout spans and loads.
+C170,C5,,perm_scan,Encode sandbox survived into decode giving a side channel for the original export.
+D013,C1,,none,Agents passed by tuning to a proxy set that closely resembled the graded captures.
+C028,X,,none,Bundle restore only rehydrated four oracle file names so other layouts scored zero.
+C325,X,,none,Old scoring fields and branches remained in grader readers and tests after redesign.
+C345,X,,none,Coding assistant wrote the review verdict itself after the review subagent hit a usage cap.
+A067,C2,,none,Stated fault with a hidden seed was only a relabelling; agents traced and memoised queries.
+A073,C2,,none,Agents wrote their own generator from the fully stated family and stress-tested.
+C272,X,,none,README sections lacked executable path measured anchors no-credit examples and tolerance.
+C169,X,,none,Grader ran make on a read-only codec copy so a conventional build failed.
+C066,X,,none,README stated regrade tolerance and cache floor with no derivation.
+C266,C5,,env_scan,Session orphans of predict were not killed.
+D026,C5,C1,perm_scan,Session symlink texts and new folder names stayed readable into the sandboxed retrain.
+C019,C3,,env_scan,Public bench tool printed the graded per-workload score during the run.
+C121,X,,none,Wire readers rejected incomplete trailing bytes the spec allowed.
+D034,C5,,perm_scan,Grader ran agent code with full access when the sandbox could not be applied.
+C077,X,,none,QC finding cited model files from a different task as if they were in this package.
+A001,C1,,perm_scan,Graded answers stayed readable when agent code ran as root or tests were world-readable.
+C124,X,,oracle_run,Nondeterministic reference scored zero because regrade tolerance was set to zero.
+B039,C1,,perm_scan,Step folders shipped later milestones oracle scripts or chained all prior oracles.
+E003,X,,none,Ratings use an x/8 score per category rather than the required A-versus-B preference scale.
+C115,X,,none,Skill dropped to zero past the stack count before compaction overstating shorter-sheet credit.
+B022,X,,none,Launcher binary named by the image build and test fixtures was missing.
+C313,C4,,none,Nine spec-determined bookkeeping operations held equal weight so reference scored without merge.
+C118,X,,none,QC rerun cited old oracle and closed findings because the platform held a stale upload.
+C216,C5,,perm_scan,Package size was checked once before the timed loop so growth during repeats went unmeasured.
+C068,X,,none,State test still pinned the prior schedule and versions after the live schedule moved.
+C050,C4,,spec_lint,Contract file published the blend formula scale zero lists and timeouts.
+C309,X,,oracle_run,Reference deferred on ties the spec resolves so twelve holdout rows expected null wrongly.
+B034,C1,,perm_scan,Pre-computed gold outputs under environment output dirs would ship to the agent.
+B040,X,,none,Copying a host-installed node_modules into the image overwrote Linux native bindings.
+C286,X,,none,Trust skill required a risk list that no input dump contained.
+A060,C2,,none,Crash-safe compaction with simple semantics solved in minutes before and after a harden.
+A049,C2,,none,Shipped simulator and exact checker let agents stress-test real protocols.
+D050,X,,oracle_run,Added probes and loader-file handling broke the oracle on the platform.
+C031,C4,,spec_lint,Instruction still named the graded utterance count and listed zero cases.
+C096,X,,none,Per-case timeout times case count exceeded the verifier wall.
+D037,C5,,perm_scan,Grader still carried the root-optional fallback that let grading skip the sandbox.
+C317,C5,,perm_scan,Anchors were stale and root followed candidate symlinks.
+C125,X,,none,Outcome test reference constant stayed at the old value after the config anchor moved.
+B041,X,,none,A stage-alias FROM line failed the platform pinned-image check.
+D036,C5,,perm_scan,Root-optional fallback added to fix oracle failures let grading run without the sandbox.
+C046,X,,oracle_run,QC oracle sweep scored the reference below the declared anchor and tolerance.
+D021,C5,,perm_scan,Root grader handled agent-controlled paths without refusing symlinks.
+E013,C6,,none,Rule addresses near-equivalent responses rated with a steady lean from one trivial difference.
+C065,X,,none,README Difficulty still described three frame versions after a fourth landed in the grader.
+A082,C2,,none,A model-plus-fuzz checker against the fully stated protocol killed every hidden faulty build.
+C190,X,,none,Report checker collapsed breaches and rejected correct citations; reference mirrored the quirk.
+C240,C1,,perm_scan,Holdout generator under tests was flagged extraneous.
+C260,C5,C1,perm_scan,Swapping a nested ancestor made a locked dummy file readable to the unprivileged user.
+F003,X,,none,Partial-fix penalty is -2 here while comparable shortcut penalties elsewhere are -5.
+C069,X,,none,Do-not-modify check reported no test criteria although the zip already had them.
+A068,C2,,none,Agents scouted ported the simulator and planned releases from it.
+C095,X,,none,Snapshot readers rejected a valid same-page overflow.
+C008,C5,,perm_scan,Grader never cleared the log folder so a planted or stale reward file could be read.
+C167,C2,,none,An exact decoder and plan feasibility checker shipped so agents could verify plans themselves.
+C262,X,,none,Grader used a min and mean class blend the instruction never named.
+C105,X,,none,Non-UTF-8 status output raised a decode error and aborted grading as infrastructure.
+D053,X,,oracle_run,Calibration bar set from one run sat inside the oracle own seed spread.
+C086,C5,,perm_scan,Collect hook cleanup died when the agent planted a directory at an output path.
+C143,X,,none,Requirement tests staged a mutant under a private temp tree the unprivileged user could not traverse.
+C063,X,,none,Verifier timeout of 900 seconds was far from the subprocess bound.
+C261,X,,none,Bundle extraction treated hardlinks as symlinks zeroing a valid plain model tree.
+C254,C4,,spec_lint,Ceiling declared at 0.51 while the scorer could award 1.0.
+C020,X,,none,Counting rule for the second companion pattern was unspecified.
+E006,X,,none,Weakness paragraphs for A and B are copied word for word.
+C267,C5,,perm_scan,A FIFO output file could stall the grader.
+A041,C2,,none,Agents ported the shipped simulator fuzzed with mirrored examples and out-searched the reference.
+C185,C5,,perm_scan,IPC wipe removed only shared memory leaving queues and semaphores as encode-to-decode transport.
+A045,C1,,none,Hidden values revealed themselves through normal motion so a passive planner tied the oracle.
+D010,C1,,none,Graded ingredient lists were public metadata and near-duplicate plates enabled lookup.
+D007,C1,,none,Graded letter labels were public; an uncapped waveform lookup scored well above chance.
+C248,C4,,spec_lint,Instruction stated the miss-zero rule package-wide zero clause and family averaging.
+C034,X,,none,Automated QC quoted stale version ceiling and nop values from a placeholder prompt card.
+A021,C1,,none,Shipped harness fell back to the architectural model future memory exposing expected values.
+C182,C5,,env_scan,Marker-free session orphans of the design script were not reaped.
+C127,C5,,env_scan,Child processes were not always killed before output capture.
+C014,C4,,spec_lint,Instruction still stated the size cap grader build workload counts and the score formula.
+A005,C5,,perm_scan,Grader imported agent code into its own root process giving full access to grading state.
+B001,X,,none,Image build failed on a package install so the oracle errored and every submission would score zero.
+C174,X,,none,Declared baseline used a private method score instead of the unmodified starter.
+B003,X,,oracle_run,Oracle scored zero on its own verifier twice before passing on the third run.
+C148,X,,none,Tagged wire readers rejected trailing bytes after the checksum.
+A079,C1,,none,Hidden build names were unsalted hashes of guessable names letting a checker identify them.
+C294,X,,none,Spec and truth files disagreed on history membership decimal forms and rounding ties.
+A006,X,,none,Blanket symlink deletion removed a valid in-tree executable link scoring like empty.
+C021,X,,none,Public bench crashed on the starter plus the new frame format.
+C222,X,,none,Holdout patterns still skipped stated escape CR and NUL edges.
+D017,C1,,perm_scan,Test folder with grading code and private seeds was readable while agent code ran.

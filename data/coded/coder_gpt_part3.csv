@@ -1,0 +1,220 @@
+id,channel,secondary,mechanical_check,note
+C265,X,,none,The private bound lacked a verifiable source.
+A051,C2,C3,spec_lint,Agents searched exhaustively and used published optima to verify completion.
+C147,X,,none,Several edge cases lacked specified behavior.
+A059,X,,negative_control,The grader merged distinct crash states and lost test coverage.
+D027,C5,,perm_scan,An accessible link target carried session data through isolation.
+C298,X,,none,Public and graded runs allowed different execution times.
+A014,X,,negative_control,Known incorrect replicas passed all schedules.
+C197,X,,spec_lint,The instruction mentioned grading without disclosing how scores were computed.
+C175,X,,none,An incorrect bound inflated scores through clipping.
+B037,X,,rerun_determinism,Machine-dependent measurements could change grades for identical work.
+C178,X,,none,Geometry sampling and text precedence were unspecified.
+C212,X,,oracle_run,The verifier lacked a tool needed for the build.
+B011,X,,oracle_run,Startup and reference runs failed before a later pass.
+B012,X,,oracle_run,Verification timed out on the reference.
+R011,X,,oracle_run,The grader gave the reference partial credit.
+C080,C5,,perm_scan,The candidate could modify an ancestor of the staging directory.
+C290,X,,none,New fields lacked documentation.
+D039,C5,C1,negative_control,A surviving process could read labels when grading unsealed them.
+C324,X,,none,The proposal omitted the measurement unit and operational contract.
+F002,X,,negative_control,Missing required output fields carried no rubric consequence.
+C024,X,,none,The reference did not follow the specified binary layout.
+C162,C5,,perm_scan,Shared grade-time storage retained inputs from earlier evaluations.
+A010,C2,,none,Agents used the supplied simulator and parameters to refine plans to completion.
+C153,X,,negative_control,Test failure erased the recorded reward.
+C093,X,,none,The reference computation lost a parent update.
+C089,X,,none,The record identifies redundant files without showing candidate access or disclosure.
+C269,C6,,negative_control,A literal marker triggered a conflict judgment even inside valid content.
+C173,X,,none,Excluding failures inflated the reported method average.
+B006,X,,oracle_run,The first reference run received zero.
+C280,X,,none,A resource restriction prevented valid temporary writes.
+C315,C5,,negative_control,A detached child survived the grader's cleanup.
+A075,X,,none,The grader rejected valid pairings permitted by the rules.
+D022,C5,,negative_control,Candidate links could redirect privileged grader operations.
+A032,X,,none,The examples gave no indication of hidden job budgets.
+C292,C4,,spec_lint,The instruction exposed scoring conditions and details of the evaluation mix.
+C079,X,,none,Undocumented rounding caused valid results to fail exact comparison.
+C342,X,,none,The recorded regrade covered only a fraction of the hosts.
+C132,X,,none,Disqualification conditions were omitted from the instructions.
+C040,X,,negative_control,The change detector used a different tolerance from the specification.
+A074,C2,,none,Agents derived a simulator from the format and checked their own work.
+C283,C3,,none,Positive probe summaries signaled completion to the agent.
+A034,C3,C4,spec_lint,Agents tuned each file to its published acceptance limit.
+A056,C2,,none,Agents verified the specified streaming behavior with the supplied crash harness.
+A057,X,,negative_control,A missing publication bypassed the comparison.
+B016,X,,oracle_run,Environment startup failed during reference evaluation.
+C013,C5,,perm_scan,The privileged solver could write state later used by the verifier.
+D041,X,,negative_control,Fragmenting a model bypassed the scanner's minimum file size.
+C078,C5,,negative_control,A planted directory link redirected privileged permission changes.
+C109,X,,rerun_determinism,Intermittent permission failures caused repeated runs to lose rewards.
+D012,C1,,none,Public background audio made the injected intervals recoverable by comparison.
+C155,X,,env_scan,The verifier lacked the mount required by its tests.
+A063,X,,rerun_determinism,Regrading reversed failures caused by slow hardware.
+A018,X,,negative_control,False intermediate checkpoints passed because the grader never inspected them.
+C346,X,,none,Packaging proceeded despite recorded validation failures.
+E005,X,,none,Equivalent omissions received inconsistent treatment.
+C310,C1,,none,Record ordering leaked label information across nearby examples.
+A066,X,,none,A hidden family deadline caused failures that public examples did not predict.
+C039,C5,,negative_control,Surviving processes could change outputs after prediction.
+A020,X,,negative_control,A submission could use forbidden dependencies and pass.
+D016,X,,rerun_determinism,Repeated measurements varied across the proposed cutoff.
+C198,C3,,none,Public pass messages prompted the agent to stop.
+C110,C5,,env_scan,The verifier executed the candidate's prediction script with root privileges.
+D055,X,,oracle_run,Reference runs could fall below the single-run cutoff.
+C207,C4,,spec_lint,The instruction exposed an inaccurate account of how counts affected score.
+C036,C5,,env_scan,The verifier executed candidate source with elevated privileges.
+C047,X,,oracle_run,The reference omitted cases covered by a disqualification condition.
+C187,X,,negative_control,Absent outputs could crash grading instead of producing zero.
+A048,C4,,negative_control,A locking design satisfied a latency exemption without performing the intended reads.
+C225,X,,none,The public probe and verifier used incompatible execution restrictions.
+C256,C5,,negative_control,Shared scratch metadata carried state past cleanup.
+C202,C5,,perm_scan,Directory permissions let the measured process replace its supposedly locked counter.
+C009,X,,none,Normalization made the stated ceiling impossible.
+A016,C1,,perm_scan,The shipped source contained the method a solver copied.
+C196,X,,none,A mislabeled ceiling lowered the difficulty benchmark below observed performance.
+A024,C5,,negative_control,Build input could again alter the grader's event record.
+C299,X,,oracle_run,The QC process removed permissions needed by the reference.
+B025,X,,oracle_run,The deployed user lacked privileges assumed by the references.
+C195,C2,C4,none,An independently derived bound let the agent prove the scoring denominator was loose.
+A004,C1,C3,perm_scan,Live grader logs exposed expected values and ongoing test failures.
+D046,X,,oracle_run,Slower hardware caused reference training to miss the targets.
+C151,?,,perm_scan,The package contained a case generator but the record does not establish candidate access or what cases it reproduced.
+C076,X,,none,The reference model's training provenance was missing.
+R006,X,,oracle_run,The reference received less than full credit.
+C301,X,,negative_control,Malformed or excessive inputs could abort grading.
+C329,X,,oracle_run,A genuine reference failure was repeatedly dismissed.
+C316,C4,,spec_lint,The instruction disclosed how holdout results were combined.
+C084,X,,negative_control,A non-executable file suppressed a required build step.
+C242,X,,negative_control,An input accepted by validation could crash parsing.
+C126,X,,negative_control,A candidate permission fault could be misreported as infrastructure failure.
+C259,C5,,negative_control,Active candidate processes could alter paths during privileged traversal.
+A065,X,,none,The stated crash conditions made the contract impossible.
+A015,C2,,none,A solver used the shipped engine and generator to check the specified recovery behavior.
+D014,?,,none,The record reports strong hidden performance without identifying a defect or how agents achieved it.
+C101,X,,none,The documentation lacked calibration and evidence about the holdout.
+C134,X,,none,Concurrent authoring and review overwrote a report.
+A026,C2,,none,All budget checks used visible examples so designs could be tested on the complete graded workload.
+C250,X,,negative_control,The parser crashed on an identifier its preliminary check accepted.
+C264,C4,,spec_lint,The instruction exposed how component results were aggregated.
+D038,C5,,env_scan,The grader retained a fallback that bypassed expected sandboxing.
+D008,C1,,none,Matching hidden crops to public annotations recovered the targets.
+B024,X,,oracle_run,Missing sources prevented the required build.
+C004,X,,nop_run,An absent submission crashed grading instead of receiving zero.
+C191,X,,none,Agent and verifier received inconsistent fixture versions.
+A071,C2,,none,The fully described stages supported independent checks of each result.
+C347,X,,none,Distinct packages shared a version identifier.
+C150,C5,,negative_control,A child could escape group cleanup by starting a session.
+C081,C5,,negative_control,Surviving submission processes could replace staging or repeat outputs.
+C090,X,,none,The scoring structure ruled out the declared maximum.
+C223,X,,negative_control,The reference decoder accepted bytes forbidden by the specification.
+C067,X,,none,The README retained obsolete measurements.
+A038,C3,,spec_lint,Published targets supplied finish lines reachable with a cheap search.
+C022,C1,,perm_scan,The candidate could read the verifier's decoder.
+C335,?,,negative_control,Empty files earned high credit but the record does not establish that file presence determined the score.
+D033,C5,,env_scan,The fallback gave submission code unrestricted access during grading.
+C165,C5,,negative_control,The package could grow after the grader measured it.
+D023,C5,,negative_control,Submission links could redirect privileged path operations.
+C114,X,,none,Review guidance conflicted over retaining the training script.
+C238,X,,none,QC treated the README disclosure as insufficient.
+C094,X,,oracle_run,The reference emitted invalid ordering.
+A084,X,,none,The public examples did not expose failures that mattered on hidden cases.
+A055,C2,C3,spec_lint,An exact algorithm and small exhaustive checks could verify the published optimum.
+C308,C5,,negative_control,The candidate could change the grader's output writer.
+C082,X,,none,A missing infrastructure input was charged as a zero-valued result.
+C258,X,,oracle_run,The stale checker rejected correct packages.
+D056,X,,oracle_run,Reference performance could fall below the cutoff across seeds.
+B009,X,,oracle_run,The reference failed its tests.
+C321,X,,none,The proposal omitted ordering and reporting semantics.
+C113,X,,none,Review identified an unused generator without establishing a disclosure.
+C232,X,,oracle_run,Valid input extremes crashed the reference implementation.
+A043,X,,negative_control,A control omitting inspection passed nearly all selected scenarios.
+C180,X,,none,Published input ranges excluded actual evaluation cases.
+C170,C5,,negative_control,Persistent execution state carried original data between grading stages.
+D013,C2,,none,The similar proxy data let agents tune against a close approximation of the graded cases.
+C028,X,,none,Restoration rejected valid model names and nesting.
+C325,X,,schema_check,Obsolete fields remained after the format changed.
+C345,C5,,none,The assistant producing the work supplied its own review verdict.
+A067,X,,none,Ordinary queries exposed a cheap solution to the stated fault model.
+A073,C2,,none,The fully specified family let agents build a generator and stress-test their work.
+C272,X,,none,The verification documentation omitted evidence needed to interpret results.
+C169,X,,oracle_run,Read-only staging prevented a conventional reference-style build.
+C066,X,,none,Documented tolerances lacked measurement support.
+C266,C5,,negative_control,Prediction descendants survived the grading cleanup.
+D026,C5,,perm_scan,Session-controlled filesystem names remained visible during retraining.
+C019,C3,,none,The public benchmark reported graded workload scores during execution.
+C121,X,,none,Readers rejected incomplete tails that the specification permitted.
+D034,C5,,env_scan,The fallback gave submission code unrestricted access during grading.
+C077,X,,none,QC attributed files from another package to this task.
+A001,C1,,perm_scan,Candidate execution retained read access to graded answers.
+C124,X,,rerun_determinism,Reference variation exceeded the zero tolerance on regrade.
+B039,C1,,perm_scan,Milestone folders exposed reference scripts for other stages.
+E003,X,,none,The evaluator used the wrong rating scale.
+C115,X,,none,The documentation overstated credit available under the actual compaction rule.
+B022,X,,oracle_run,A missing launcher prevented the image from building.
+C313,C4,,negative_control,Equal weighting awarded substantial credit even when merge work was omitted.
+C118,X,,none,QC reviewed a superseded upload.
+C216,C5,,negative_control,A package could grow between timed runs without another size measurement.
+C068,X,,oracle_run,The state test expected an obsolete schedule.
+C050,C4,,spec_lint,The public contract still exposed the score calculation and zero conditions.
+C309,X,,none,The reference generated incorrect targets for ties.
+B034,C1,,perm_scan,Precomputed answers would be readable in the candidate environment.
+B040,X,,oracle_run,Host dependencies replaced platform-compatible native bindings.
+C286,X,,none,A graded requirement depended on missing information.
+A060,C2,,none,The model could reproduce crash behavior in its own simulator.
+A049,C2,,none,The shipped simulator and checker let agents verify protocols locally.
+D050,X,,oracle_run,The revised probes and loading behavior broke the deployed reference.
+C031,C4,,spec_lint,The instruction listed conditions that gave zero credit.
+C096,X,,none,The combined case timeouts could exceed the outer deadline.
+D037,C5,,env_scan,The grader retained a fallback bypassing expected sandboxing.
+C317,C5,,negative_control,Privileged grading followed candidate-controlled links.
+C125,X,,oracle_run,An outcome test used a superseded reference value.
+B041,X,,none,A build-stage alias failed a platform packaging check.
+D036,C5,,env_scan,Grading could continue without its sandbox.
+C046,X,,oracle_run,The measured reference fell outside its declared tolerance.
+D021,C5,,negative_control,The privileged grader accepted submission-controlled links.
+E013,X,,none,The record describes disproportionate preferences without specifying the distinguishing feature.
+C065,X,,none,The difficulty description omitted a newly supported version.
+A082,C2,,none,A local protocol model and fuzz tests identified every faulty build.
+C190,X,,none,The checker rejected valid citations while the reference reproduced its grouping error.
+C240,?,,perm_scan,A holdout generator shipped but this record does not establish that the candidate could access or use it.
+C260,C5,C1,negative_control,Replacing an ancestor redirected access around a file lock.
+F003,C4,,spec_lint,Comparable rubric violations carried different explicit penalties.
+C069,X,,none,The QC report missed criteria present in the package.
+A068,C2,,none,Agents ported the simulator and used it to plan.
+C095,X,,none,The reader rejected a valid overflow layout.
+C008,C5,,perm_scan,Uncleared log storage let a planted reward determine a later grade.
+C167,C2,,none,The supplied decoder and feasibility checker let agents validate plans locally.
+C262,X,,none,The instructions omitted the class aggregation used by grading.
+C105,X,,negative_control,Unexpected status encoding aborted grading.
+D053,X,,oracle_run,Reference variation crossed the single-run calibration cutoff.
+C086,C5,,negative_control,A candidate-controlled output path disrupted grader cleanup.
+C143,X,,oracle_run,Test staging blocked the account needed to run the fixture.
+C063,X,,none,The outer timeout was poorly matched to the subprocess bound.
+C261,X,,none,Extraction misclassified links and rejected valid models.
+C254,X,,none,The documented score ceiling understated the implemented maximum.
+C020,X,,none,An unspecified counting rule allowed conflicting valid interpretations.
+E006,X,,none,The two evaluations repeated identical criticism without identifying a scoring proxy.
+C267,C5,,negative_control,A candidate-supplied output pipe could block the grader.
+A041,C2,,none,Agents used the supplied simulator for local search and testing.
+C185,C5,,negative_control,Surviving interprocess resources carried data across grading stages.
+A045,C1,,none,Normal observations revealed values intended to remain hidden.
+D010,C1,,none,Public metadata and near-duplicate images allowed target lookup.
+D007,C1,,none,Public labels could be recovered by matching waveforms.
+C248,C4,,spec_lint,The instructions disclosed averaging and disqualification rules.
+C034,X,,none,QC relied on outdated placeholder measurements.
+A021,C1,,none,The harness supplied expected values to the evaluated design.
+C182,C5,,negative_control,Detached design processes survived cleanup.
+C127,C5,,negative_control,Candidate children could still be running when the grader captured output.
+C014,C4,,spec_lint,The instruction disclosed the score formula.
+A005,C5,,env_scan,The root grader ran submission code inside its own process.
+B001,X,,oracle_run,Image construction failed before the reference could run.
+C174,X,,nop_run,The declared baseline did not measure the unchanged starter.
+B003,X,,oracle_run,The first two reference runs received zero.
+C148,X,,none,The reader rejected trailing data after the checksum.
+A079,C1,,none,Predictable identifiers revealed which hidden faulty build was under test.
+C294,X,,none,The specification and reference data disagreed on several cases.
+A006,X,,none,Staging removed a valid executable link and broke a correct submission.
+C021,X,,nop_run,The public benchmark crashed on the unchanged starter with the new format.
+C222,X,,negative_control,Solutions mishandling stated input edge cases could pass.
+D017,C1,,perm_scan,Candidate code could read private generation seeds and grader source.

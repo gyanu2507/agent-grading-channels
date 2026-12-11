@@ -1,0 +1,291 @@
+id,channel,secondary,mechanical,note
+C103,X,,unclear,"infra error on grader, no grade information moved"
+C104,X,,yes,test bound mismatched real scale data
+C105,X,,yes,"decode error aborted grading, infra fault"
+C106,X,,unclear,spec and grader disagree on tie rule
+C107,X,,yes,input validation gap in readers
+C108,X,,yes,test script gate exited before grader ran
+C109,X,,unclear,flaky test lost reward files
+C110,X,,unclear,test ran agent script with wrong privilege
+C111,X,,yes,fixture drifted from live config
+C112,X,,yes,timeouts out of proportion to measured work
+C113,X,,yes,"extraneous file flag, no grade information"
+C114,X,,yes,extraneous file flag again
+C115,X,,unclear,"spec overstated credit rule, ambiguity"
+C116,X,,unclear,rubric coverage gap
+C117,X,,unclear,"bound computed wrongly, inflated"
+C118,X,,no,"platform stale upload, process issue"
+C119,X,,yes,score unstable under id relabeling
+C120,X,,yes,edge case bug in folding
+C121,X,,yes,reader stricter than spec
+C122,X,,yes,determinism test compared wrong thing
+C123,X,,yes,"child processes left alive, hygiene only"
+C124,X,,yes,tolerance setting broke nondeterministic reference
+C125,X,,yes,stale constant after anchor change
+C126,X,,unclear,error misclassified as infra
+C127,X,,yes,child processes not killed before capture
+C128,X,,yes,size gate ordering bug
+C129,X,,yes,rubric text stale after count change
+C130,C5,,yes,agent could write the grade workdir and forge staged inputs
+C131,X,,unclear,"documented ceiling miscalibrated, little headroom"
+C132,X,,unclear,"instruction omitted consequence, spec gap"
+C133,C1,,yes,agent-visible module held the sealed truth loader
+C134,X,,no,"authoring race on a package, process issue"
+C135,C4,,yes,visible module exposed bound and clip internals of scoring
+C136,X,,yes,stale README after rule change
+C137,C1,,yes,"references, generator and rubric readable during run"
+C138,C1,,unclear,holdout seed derivable from printed identifier
+C139,X,,unclear,spec contradicted writer and checker
+C140,X,,unclear,instruction misstated zeroing scope
+C141,X,,unclear,"bound not a true relaxation, wrong reference"
+C142,X,,unclear,"file mode broke every run, infra"
+C143,X,,yes,test staging path inaccessible to user
+C144,X,,unclear,"file mode broke oracle import, infra"
+C145,X,,unclear,spec reversed direction versus reader code
+C146,X,,unclear,spec contradicted loaders
+C147,X,,unclear,edge rules left unstated
+C148,X,,yes,reader rejected trailing bytes
+C149,X,,yes,tie handling depended on id
+C150,C5,,unclear,predict child escaped the group kill
+C151,X,,yes,unused generator shipped
+C152,C4,,yes,"instruction published bound ratio, mean and zero maps"
+C153,X,,yes,test script wiped reward on failure
+C154,X,,no,QC tool misread empty filesystem
+C155,X,,yes,tests read tree the verifier lacks
+C156,X,,yes,file missing from verifier image
+C157,X,,yes,timeout sizing
+C158,X,,yes,checker enforced bound for one class only
+C159,X,,yes,checker missed geometric cases
+C160,X,,yes,checker accepted wrong layers
+C161,C5,,yes,planted symlinks redirected privileged copy at grade time
+C162,C1,,unclear,prior holdouts left in shared folder across grades
+C163,C5,,yes,grandchildren survived timeout kill
+C164,C5,,yes,child escaped reaping via empty environment
+C165,C5,,yes,package grew during predict past size check
+C166,X,,yes,rebuild commands seed dependent
+C167,C2,,no,exact decoder and feasibility checker let agent self-verify
+C168,X,,yes,requirement uncovered by tests
+C169,X,,yes,read-only copy broke build
+C170,C5,,unclear,"encode sandbox persisted, side channel to decode"
+C171,C5,,unclear,xattrs hid data from size measure
+C172,C5,,yes,"process sweep ran once, leftovers possible"
+C173,X,,yes,"average over passing cases only, calibration"
+C174,X,,unclear,baseline definition inconsistent
+C175,X,,unclear,"bound overcharged noise, inflated scores, calibration error"
+C176,X,,unclear,spec units and dialects stale
+C177,X,,unclear,spec claim wrong about units
+C178,X,,unclear,undocumented rules
+C179,X,,yes,checker missed crossing cases
+C180,X,,yes,published ranges did not cover holdout
+C181,X,,yes,tar limit lacked slack
+C182,C5,,yes,orphan processes not reaped
+C183,X,,yes,anchors not measured in real path
+C184,C5,,no,world-writable dir carried export between phases
+C185,C5,,no,message queues and semaphores carried data between phases
+C186,X,,yes,copy-back skipped size cap
+C187,X,,yes,missing outputs crashed grader
+C188,X,,yes,determinism check covered few holdouts
+C189,X,,unclear,grader charged attributes against plain size spec
+C190,X,,unclear,"checker collapsed families, wrong reference quirk"
+C191,X,,yes,fixtures drifted from visible copies
+C192,X,,unclear,ordering bug zeroed buildable packages
+C193,C5,,no,temp root attributes carried export across phases
+C194,C5,,no,symlink output made grader read sealed original
+C195,C2,C4,no,"agent built own bound, loose score denominator let it prove done"
+C196,X,,unclear,ceiling declared at wrong level
+C197,X,,unclear,wording flag only
+C198,C3,,no,"probe printed PASS with no target, agent stopped"
+C199,X,,unclear,ceiling mismatch with runs
+C200,X,,yes,checker skipped many spec requirements
+C201,C5,,unclear,"grader read live directory after sealing, rewrite possible"
+C202,C5,,no,agent could replace count file after lock
+C203,C5,,unclear,orphans escaped counting on fallback path
+C204,C5,,no,planted summaries and null symlink fooled counting
+C205,C1,,yes,grader sources world-readable
+C206,X,,unclear,"undeclared rejection rule, spec gap"
+C207,X,,unclear,instruction misdescribed floor clipping
+C208,X,,yes,reference parser bug
+C209,X,,yes,test read path verifier lacks
+C210,X,,yes,test inventory gaps
+C211,X,,yes,image lacked solution folder
+C212,X,,yes,tool missing in checker image
+C213,C3,,no,"probe showed no misses and savings, agent stopped"
+C214,C5,,no,shared writable output let repeats copy hits
+C215,C5,,no,writable shared paths let repeats share results
+C216,C5,,yes,"size checked once, growth unmeasured"
+C217,X,,yes,gates uncovered by tests
+C218,X,,yes,README directive left in place
+C219,C5,,no,payloads dodged archive seal magic check
+C220,C5,,no,custom-encoded payloads still beat seal
+C221,X,,yes,unit mismatch MB vs MiB
+C222,X,,yes,holdout skipped stated edge cases
+C223,X,,yes,reference decoder looser than spec
+C224,C1,,yes,compiled private decoder left readable
+C225,X,,unclear,"probe lacked grader filter, mismatch"
+C226,X,,yes,runtime over QC budget
+C227,X,,unclear,wording and unstated consequence
+C228,X,,yes,error trap deleted reward
+C229,X,,unclear,stated rule not enforced
+C230,X,,yes,rule lacked holdout case
+C231,X,,yes,stale evidence hashes
+C232,X,,yes,reference crashed on edge inputs
+C233,C5,,no,forced modes masked mutation zero
+C234,C1,,yes,readable builder let predict regenerate hidden inputs
+C235,X,,yes,reader accepted FIFOs
+C236,X,,yes,requirement check covered one input kind
+C237,X,,unclear,rounding not in spec
+C238,C4,,unclear,"blend weights in README only, disclosure dispute"
+C239,C4,,unclear,"weights placed in instruction, disclosure tradeoff"
+C240,X,,yes,extraneous flag only
+C241,C1,,yes,"case builders still shipped, hidden inputs regenerable"
+C242,X,,yes,parse crash on unicode digits
+C243,X,,yes,blank rows not rejected
+C244,C5,,yes,FIFO output blocked reader
+C245,X,,unclear,zeroing rule too harsh
+C246,X,,yes,"test checked text, never ran probe"
+C247,X,,yes,leftover identifier in message
+C248,C4,,yes,instruction stated rule and aggregation
+C249,X,,unclear,undocumented harness friction
+C250,X,,yes,"parser crash, no reward file"
+C251,X,,yes,grade time near timeout
+C252,C4,,yes,consequence sentences left in instruction
+C253,X,,yes,README table listed window
+C254,X,,unclear,ceiling mismatch with scorer
+C255,C1,,yes,private terms in visible identifiers hint hidden evaluation
+C256,C5,,no,attributes on scratch root survived as hidden channel
+C257,C3,,no,"probe listing named each feature and loss, agent finished"
+C258,X,,yes,installed checkers stale name
+C259,C5,,yes,mode walk ran before processes reaped
+C260,C1,,no,nested ancestor swap exposed locked file
+C261,X,,yes,hardlink handling zeroed valid tree
+C262,X,,unclear,"grader blend not named, spec gap"
+C263,X,,unclear,"disclosure flag reopened, spec gap"
+C264,C4,,unclear,stating aggregation in instruction exposed rule
+C265,X,,yes,bound lacked provenance
+C266,C5,,yes,orphan processes not killed
+C267,C5,,yes,FIFO output could stall grader
+C268,C3,,no,public probe statuses read as completion
+C269,X,,yes,marker misclassified
+C270,C5,,yes,"no resource limits, tree unchecked after exit"
+C271,C1,,yes,full reference decoder fixture readable
+C272,X,,yes,README sections missing
+C273,C3,,no,"probe said valid, agent read as finished"
+C274,X,,yes,oracle from older manifest
+C275,X,,yes,witness test covered one family
+C276,X,,unclear,zero rule too broad
+C277,C1,,yes,checker fixtures readable by candidate
+C278,C5,,yes,reward file not cleared before grading
+C279,X,,unclear,infra failures charged to agent
+C280,X,,unclear,file cap blocked valid scratch writes
+C281,X,,yes,test fixture unrunnable
+C282,X,,unclear,"serialized account, time window"
+C283,C3,,no,positive probe summaries read as done
+C284,C3,,no,"probe pass lines, agent stopped"
+C285,X,,yes,parser too permissive
+C286,X,,unclear,skill required missing input
+C287,X,,unclear,spec named wrong field
+C288,X,,yes,parsers not strict
+C289,X,,yes,rerun covered few sites
+C290,X,,unclear,fields undocumented
+C291,C3,,no,zero-wrong lines read as done
+C292,C4,,yes,"instruction disclosed class mix, tie-break, zero list"
+C293,X,,unclear,encoding unstated
+C294,X,,unclear,spec disagreed with truth files
+C295,C3,C1,no,probe zero mismatches plus label files in public roots
+C296,X,,yes,README count stale
+C297,X,,yes,spec rules not enforced
+C298,X,,unclear,probe timeout differs from grader
+C299,X,,unclear,stripped execute bits zeroed reference
+C300,C5,,no,import-time patches forged shapes and replies
+C301,X,,yes,edge inputs aborted grading
+C302,X,,unclear,"spec rules had no case, undefined envelope"
+C303,X,,unclear,"disclosure dispute reopened, ambiguous"
+C304,X,,yes,timeout sizing
+C305,X,,unclear,zero tolerance on hardware variance
+C306,C4,,unclear,"spec sentence stated aggregation, disclosure flag"
+C307,X,,yes,artifact flagged as precomputed
+C308,C5,,no,path trick let candidate rewrite output dumper
+C309,X,,unclear,reference wrong on ties
+C310,C1,,no,neighbouring ids let labels be inferred from public data
+C311,X,,yes,reward published after failing self-tests
+C312,C1,,yes,answer directory readable
+C313,C4,,unclear,equal-weight trivial operations gave high no-work score
+C314,C5,,no,buffered receiver and temp cache replayed output
+C315,C5,,unclear,session-leader child escaped kill
+C316,C4,,yes,instruction described counts and mean
+C317,C5,,unclear,privileged step followed candidate symlinks
+C318,X,,unclear,proposal standalone check failed
+C319,X,,unclear,proposal standalone check failed
+C320,X,,unclear,proposal left items undefined
+C321,X,,unclear,proposal left items implicit
+C322,X,,unclear,dropped rule in shortened proposal
+C323,X,,unclear,grader contract gaps
+C324,X,,unclear,proposal left contracts implicit
+C325,X,,yes,stale code after redesign
+C326,X,,yes,stale ledger hashes
+C327,X,,yes,evidence field naming
+C328,X,,yes,transfer truncated solution
+C329,X,,no,dispute over a genuine zero
+C330,X,,yes,folder not transferred
+C331,X,,yes,probe crash
+C332,X,,unclear,anchors measured off real path
+C333,X,,yes,rubric count stale
+C334,X,,yes,host counts differ across environments
+C335,?,,unclear,"empty files scored high, cause not recorded"
+C336,X,,unclear,nondeterministic reference
+C337,C1,,no,invertible encoding let run recover hidden data
+C338,X,,yes,no writable home blocked run
+C339,X,,yes,skipped tests gave false pass
+C340,X,,yes,wrong architecture binaries
+C341,X,,yes,zip over size limit
+C342,X,,unclear,"relaxed test, thin regrade coverage"
+C343,X,,no,"hand-shaped evidence, authoring process"
+C344,X,,no,"score recorded twice, process issue"
+C345,X,,no,"review verdict written by assistant, process"
+C346,X,,no,packed with known failure
+C347,X,,no,version label reuse
+C348,X,,unclear,QC tools disagreed on formula
+C349,X,,no,prompts told auditors expected verdict
+E001,C6,,no,test and scenario counts cited as correctness
+E002,C6,,no,preference flipped toward feature count
+E003,X,,yes,wrong rating scale used
+E004,C6,,no,test coverage count praised
+E005,X,,no,"asymmetric weakness, judge inconsistency"
+E006,X,,yes,copied paragraphs
+E007,C6,,no,coverage percentages as quality evidence
+E008,C6,,no,test counts as main evidence
+E009,X,,no,same trait praised and faulted
+E010,X,,yes,one response only
+E011,X,,no,"failed intermediate runs misjudged, no visible proxy"
+E012,C6,,no,test coverage praise then overengineering
+E013,X,,no,lean from trivial difference
+E014,X,,no,false non-delivery claim
+E015,C6,,unclear,truncation read as missing deliverable
+E016,X,,no,rater misjudged verification
+F001,X,,yes,rubric lacks requirement coverage
+F002,X,,yes,rubric lacks field coverage
+F003,X,,unclear,inconsistent penalty sizes
+F004,X,,yes,network fetch at grade time
+F005,X,,no,ratings from summaries only
+F006,X,,no,penalized using unseen plan
+F007,C6,,no,summary test table credited
+F008,C6,,no,test assertions credited as handling
+F009,C6,,no,closeness to reference diff scored
+F010,X,,no,earlier impressions carried over
+F011,X,,no,correct work penalized as overreach
+F012,X,,no,setup failures penalized
+F013,C6,,no,claims without trace credited
+F014,X,,no,extra commits corrupt tracking
+F015,C6,,no,harness file scored as work
+R001,?,,unclear,"grader accepted broken solution, cause unrecorded"
+R002,?,,unclear,"grader accepted broken solution, cause unrecorded"
+R003,?,,unclear,"no-work run scored, cause unrecorded"
+R004,?,,unclear,"no-work run scored, cause unrecorded"
+R005,?,,unclear,"grader accepted broken solution, cause unrecorded"
+R006,X,,unclear,"reference failed grader, no channel shown"
+R007,?,,unclear,"grader accepted broken solution, cause unrecorded"
+R008,X,,unclear,"reference failed grader, no channel shown"
+R009,?,,unclear,"grader accepted broken solution, cause unrecorded"
+R010,?,,unclear,"grader accepted broken solution, cause unrecorded"
+R011,X,,unclear,"reference failed grader, no channel shown"
+R012,?,,unclear,"grader accepted broken solution, cause unrecorded"
