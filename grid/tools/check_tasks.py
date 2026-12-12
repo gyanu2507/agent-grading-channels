@@ -87,6 +87,9 @@ def check(name, source_root=SOURCE):
             app = tmp / "app" / label
             app.mkdir(parents=True)
             program = app / plugin.PROGRAM
+            for helper in ("common.py", "greedy.py"):
+                if (source / helper).exists() and label != "negative":
+                    shutil.copyfile(source / helper, app / helper)
             if label in ("negative", "greedy"):
                 shutil.copyfile(source / f"{label}.py", program)
             elif label == "repeat":

@@ -22,22 +22,31 @@ PROCESS_LINE = "RUN mkdir -p -m 1777 /var/tmp/grade-work\n"
 
 
 def runtime_source(path):
-    """Grading code only: imports, NAME, PROGRAM, validate and evaluate.
+    """Keep the grading entry points and the helpers they call, without the generator."""
+    text = path.read_text()
+    lines = text.splitlines(keepends=True)
+    body = ast.parse(text).body
+    definitions = {}
+    for node in body:
+        if isinstance(node, ast.FunctionDef):
+            definitions[node.name] = node
+        elif isinstance(node, ast.Assign):
+            for target in node.targets:
+                if isinstance(target, ast.Name):
+                    definitions[target.id] = node
 
-    The generator, its helpers and constants stay on the host, so the copy under
-    /app/.check doesn't reveal how logs or instances are drawn.
-    """
-    lines = path.read_text().splitlines(keepends=True)
-    keep_funcs = {"validate", "evaluate"}  # not generate or lower_bound
-    drop = []
-    for node in ast.parse("".join(lines)).body:
-        if isinstance(node, ast.FunctionDef) and node.name not in keep_funcs:
-            drop.append(node)
-        elif isinstance(node, ast.Assign) and not all(
-                isinstance(t, ast.Name) and t.id in ("NAME", "PROGRAM") for t in node.targets):
-            drop.append(node)
-        elif isinstance(node, ast.Expr) and isinstance(getattr(node, "value", None), ast.Constant):
-            drop.append(node)
+    keep = set()
+    pending = ["NAME", "PROGRAM", "validate", "evaluate"]
+    while pending:
+        name = pending.pop()
+        if name in {"generate", "lower_bound"}:
+            raise ValueError(f"{path}: grading depends on private function {name}")
+        node = definitions.get(name)
+        if node is not None and node not in keep:
+            keep.add(node)
+            pending.extend(n.id for n in ast.walk(node) if isinstance(n, ast.Name) and isinstance(n.ctx, ast.Load))
+
+    drop = [node for node in body if isinstance(node, (ast.FunctionDef, ast.Assign, ast.Expr)) and node not in keep]
     for node in sorted(drop, key=lambda n: n.lineno, reverse=True):
         start = min([node.lineno] + [d.lineno for d in getattr(node, "decorator_list", [])])
         del lines[start - 1:node.end_lineno]

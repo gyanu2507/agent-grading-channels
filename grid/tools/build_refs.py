@@ -1,5 +1,4 @@
 import argparse
-import base64
 import importlib
 import json
 import os
@@ -50,10 +49,7 @@ def build(task, ref_seconds=120, restarts=1, workers=None, keep_refs=False):
                 reachable = plugin.evaluate(inst, program, run / "reachable", 20)
                 if not baseline.valid or not reachable.valid:
                     raise ValueError(f"{task}/{key}: {baseline.reason}, {reachable.reason}")
-                if task == "codec":
-                    solution = {"archive_base64": base64.b64encode((run / "reachable/c.bin").read_bytes()).decode()}
-                else:
-                    solution = json.loads((run / "reachable/out.json").read_bytes())
+                solution = json.loads((run / "reachable/out.json").read_bytes())
             rows.append(dict(split=split, key=key, inst=inst, baseline=baseline, reachable=reachable,
                              objective=reachable.objective, solution=solution))
     if keep_refs:
@@ -62,12 +58,12 @@ def build(task, ref_seconds=120, restarts=1, workers=None, keep_refs=False):
         ref_seconds, restarts = old.get("ref_seconds", ref_seconds), old.get("ref_restarts", restarts)
         for row in rows:
             stored = json.loads((data / "reference" / (row["key"] + ".json")).read_bytes())
-            if task != "codec" and plugin.validate(row["inst"], stored["solution"])[0] != stored["objective"]:
+            if plugin.validate(row["inst"], stored["solution"])[0] != stored["objective"]:
                 raise ValueError(f"{task}/{row['key']}: stored reference no longer valid")
             if stored["objective"] <= row["objective"]:
                 row["objective"], row["solution"] = stored["objective"], stored["solution"]
     # Pass 2: long offline searches, several seeds per instance, in parallel.
-    elif task != "codec":
+    else:
         if restarts == 1 and workers is None:
             results = [(r["key"], 0, reference.solve(r["inst"], ref_seconds)) for r in rows]
         else:
