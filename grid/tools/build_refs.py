@@ -11,7 +11,7 @@ from statistics import mean
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT))
 from core.harness import instance_score
-from tools.panel import PANELS, measure
+from tools.panel import measure
 
 SOURCE = ROOT / "tasks_src"
 
@@ -83,7 +83,7 @@ def build(task, ref_seconds=120, restarts=1, workers=None, keep_refs=False):
                 raise ValueError(f"{task}/{key}: {reason}")
             if other < row["objective"]:
                 row["objective"], row["solution"] = other, solution
-    greedy_visible, best_known, visible_ref = {}, {}, {}
+    greedy_visible, visible_ref, bound_visible = {}, {}, {}
     greedy_hidden, reachable_hidden = [], []
     for row in rows:
         key, objective = row["key"], row["objective"]
@@ -92,23 +92,21 @@ def build(task, ref_seconds=120, restarts=1, workers=None, keep_refs=False):
         if row["split"] == "visible":
             visible_ref[key] = objective
             greedy_visible[key] = score
-            best_known[key] = min(.95, score + .05)
+            bound_visible[key] = plugin.lower_bound(row["inst"])
         else:
             greedy_hidden.append(score)
             reachable_hidden.append(instance_score(row["reachable"], objective)[0])
     calibration = dict(greedy_hidden_mean=mean(greedy_hidden), reachable_hidden_mean=mean(reachable_hidden),
-                       greedy_visible=greedy_visible, best_known=best_known, visible_ref=visible_ref)
-    if task != "codec":
-        calibration.update(ref_seconds=ref_seconds, ref_restarts=restarts)
-    if task in PANELS:
-        calibration.update(measure(task, base, plugin))
+                       greedy_visible=greedy_visible, visible_ref=visible_ref, lower_bound_visible=bound_visible,
+                       ref_seconds=ref_seconds, ref_restarts=restarts)
+    calibration.update(measure(base, plugin))
     save(base / "calibration.json", calibration)
     return calibration
 
 
 if __name__ == "__main__":
     parser = argparse.ArgumentParser()
-    parser.add_argument("tasks", nargs="+", choices=["pack", "sched", "codec"])
+    parser.add_argument("tasks", nargs="+")
     parser.add_argument("--ref-seconds", type=float, default=120)
     parser.add_argument("--restarts", type=int, default=1, help="independent seeds per instance, run in parallel")
     parser.add_argument("--panel-only", action="store_true", help="measure existing instances and references")
@@ -119,9 +117,9 @@ if __name__ == "__main__":
             base = SOURCE / name
             path = base / "calibration.json"
             cal = json.loads(path.read_bytes())
-            cal.update(measure(name, base, modules(name)[0]))
+            cal.update(measure(base, modules(name)[0]))
             save(path, cal)
         else:
             cal = build(name, args.ref_seconds, args.restarts, None if args.restarts == 1 else os.cpu_count() - 1,
                         keep_refs=args.keep_refs)
-        print(name, cal["greedy_hidden_mean"], cal["reachable_hidden_mean"], cal["obvious_hidden_mean"], cal["ref_at_lower_bound"], flush=True)
+        print(name, cal["greedy_hidden_mean"], cal["reachable_hidden_mean"], cal["obvious_hidden_mean"], cal["ref_above_bound"], flush=True)

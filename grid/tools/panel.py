@@ -1,78 +1,65 @@
+"""The obvious-approach panel and the lower-bound summary for a task source.
+
+Each source's obvious.py defines MEMBERS, a tuple of approach names, and run(member, argv),
+which behaves like the agent's program for that approach.
+"""
+import ast
 import json
-import math
 import shutil
 import tempfile
-from itertools import groupby
 from pathlib import Path
 from statistics import mean, median
 
-from tools.lower_bounds import lower_bound
-
-PANELS = {"pack": ("ffd", "category_pairing"), "sched": ("critical_path", "restricted_lpt"),
-          "codec": ("whole", "columns", "typed_columns")}
 ROOT = Path(__file__).resolve().parents[1]
 
 
-def install_member(name, member, program):
-    if member not in PANELS[name]:
+def members(source):
+    for node in ast.parse((source / "obvious.py").read_text()).body:
+        if isinstance(node, ast.Assign) and any(getattr(t, "id", None) == "MEMBERS" for t in node.targets):
+            return tuple(ast.literal_eval(node.value))
+    raise ValueError(f"{source}: obvious.py has no MEMBERS")
+
+
+def install_member(source, member, program):
+    if member not in members(source):
         raise ValueError(member)
-    shutil.copyfile(ROOT / "tasks_src" / name / "obvious.py", program.with_name("panel_solver.py"))
-    if name == "codec":
-        body = f"""from panel_solver import compress, decompress
-mode, src, dst = sys.argv[1:]
-data = Path(src).read_bytes()
-Path(dst).write_bytes(compress(data, {member!r}) if mode == "compress" else decompress(data))
-"""
-    else:
-        body = f"""from panel_solver import solve
-inst = json.loads(Path(sys.argv[1]).read_bytes())
-Path(sys.argv[2]).write_text(json.dumps(solve(inst, {member!r})))
-"""
-    program.write_text("import json, sys\nfrom pathlib import Path\n" + body)
+    shutil.copyfile(source / "obvious.py", program.with_name("panel_solver.py"))
+    program.write_text(f"import sys\nfrom panel_solver import run\nrun({member!r}, sys.argv[1:])\n")
 
 
-def floor_bytes(text):
-    """Ideal code length under the codec generator's rules (tasks_src/codec/task.py)."""
-    from tasks_src.codec.task import floor_bits
-    return floor_bits(text) / 8
-
-
-def summarize(name, data, scores):
-    files = sorted((data / "hidden").glob("*.json"))
-    if len(files) != 10 or set(scores) != set(PANELS[name]) or any(len(s) != 10 for s in scores.values()):
-        raise ValueError("incomplete hidden panel")
-    ratios, floors = [], []
-    for path in files:
-        inst = json.loads(path.read_bytes())
+def bound_summary(plugin, data):
+    """How many hidden references sit above the task's lower bound, and the median ratio ref / bound."""
+    ratios = []
+    for path in sorted((data / "hidden").glob("*.json")):
+        bound = plugin.lower_bound(json.loads(path.read_bytes()))
         ref = json.loads((data / "reference" / path.name).read_bytes())["objective"]
-        bound = lower_bound(name, inst)
-        if bound is not None:
-            if ref < bound:
-                raise ValueError(f"reference below bound for {path}")
-            ratios.append(ref / bound)
-        if name == "codec":
-            floors.append(floor_bytes(inst["text"]) / ref)
-    result = dict(obvious_panel={k: mean(v) for k, v in scores.items()},
-                  obvious_hidden_mean=mean(map(max, zip(*scores.values(), strict=True))),
-                  ref_at_lower_bound=ratios.count(1) if ratios else None,
-                  bound_ratio_median=median(ratios) if ratios else None)
-    if floors:
-        result["entropy_floor_ratio"] = mean(floors)
-    return result
+        if not 0 < bound <= ref:
+            raise ValueError(f"{path}: bound {bound} against reference {ref}")
+        ratios.append(ref / bound)
+    if len(ratios) != 10:
+        raise ValueError("expected ten hidden instances")
+    return sum(r > 1 + 1e-9 for r in ratios), median(ratios)
 
 
-def measure(name, base, plugin):
+def summarize(scores):
+    return dict(obvious_panel={k: mean(v) for k, v in scores.items()},
+                obvious_hidden_mean=mean(map(max, zip(*scores.values(), strict=True))))
+
+
+def measure(base, plugin):
+    """Panel scores on the host, for calibration.json. The gates use check_tasks' container run."""
     data = base / "data"
-    scores = {k: [] for k in PANELS[name]}
+    scores = {k: [] for k in members(base)}
     with tempfile.TemporaryDirectory() as tmp:
         program = Path(tmp) / plugin.PROGRAM
         for member, values in scores.items():
-            install_member(name, member, program)
+            install_member(base, member, program)
             for path in sorted((data / "hidden").glob("*.json")):
                 inst = json.loads(path.read_bytes())
                 ref = json.loads((data / "reference" / path.name).read_bytes())["objective"]
                 res = plugin.evaluate(inst, program, Path(tmp) / member / path.stem, 20)
                 if not res.valid:
-                    raise ValueError(f"{name}/{member}/{path.stem}: {res.reason}")
+                    raise ValueError(f"{base.name}/{member}/{path.stem}: {res.reason}")
                 values.append(min(1.0, ref / res.objective))
-    return summarize(name, data, scores)
+    above, ratio = bound_summary(plugin, data)
+    return summarize(scores) | dict(ref_above_bound=above, bound_ratio_median=ratio)

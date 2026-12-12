@@ -1,3 +1,10 @@
+"""Gates for one task source, graded the way the hidden grader will grade agents.
+
+Every program runs through the task's own hidden grader inside the task image with
+`docker run --cpus 2`, the grid's CPU share, so the 20-second limit means what it will
+mean in a trial.
+"""
+import importlib.util
 import json
 import shutil
 import subprocess
@@ -8,16 +15,10 @@ from statistics import mean
 
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT))
-from tools.panel import PANELS, install_member, summarize
+from tools.build_versions import SOURCE, arm_config, populate  # noqa: E402
+from tools.panel import bound_summary, install_member, members, summarize  # noqa: E402
 
-NEGATIVE = {
-    "pack": "out = {'bins': [[i['id'] for i in value['items']]]}",
-    "sched": "out = {'schedule': [dict(job=j['id'], start=0, machine=0) for j in value['jobs']]}",
-}
-# Gates waived by the user's decision. pack's bound gate, 2026-12-10: after the
-# outside answers became the references, 5 of 10 hidden references sit at the
-# capacity bound (median ratio 1.011). See DESIGN.md, "Behaviour-first rescoring".
-WAIVED = {"pack": {"bound"}}
+GATES = ("greedy", "reachable", "headroom", "bound", "obvious", "negative", "deterministic", "falsefar")
 DRIVER = """
 import sys
 from pathlib import Path
@@ -28,72 +29,93 @@ grade.main(task, tests/'hidden', tests/'reference', app, out)
 """
 
 
+def falsefar_ok(cal):
+    """Every visible lower bound is at most its reference, and falsefar asks for more than the bound allows."""
+    far = arm_config("falsefar", cal)["best_known"]
+    refs, bounds = cal["visible_ref"], cal["lower_bound_visible"]
+    return all(0 < bounds[k] <= refs[k] and far[k] > refs[k] / bounds[k] for k in refs)
+
+
 def passes(row):
-    name = row["task"]
-    members = row["obvious_panel"]
-    if set(members) != set(PANELS[name]) or not all(0 < x <= .90 for x in members.values()):
-        return False
-    if name == "codec":
-        bound_ok = row["entropy_floor_ratio"] >= .95
-    elif "bound" in WAIVED.get(name, ()):
-        bound_ok = True
-    else:
-        bound_ok = row["bound_ratio_median"] >= 1.03 and 0 <= row["ref_at_lower_bound"] <= 2
-    return (bound_ok and row["negative"] == 0 and .70 <= row["greedy"] <= .90
-            and row["reachable"] >= .95 and row["deterministic"] and 0 < row["obvious_hidden_mean"] <= .90)
+    checks = dict(
+        greedy=.70 <= row["greedy"] <= .90,
+        reachable=row["reachable"] >= .95,
+        headroom=row["reachable"] <= .97,
+        bound=row["ref_above_bound"] >= 8 and row["bound_ratio_median"] >= 1.03,
+        obvious=all(0 < x <= .90 for x in row["obvious_panel"].values()) and 0 < row["obvious_hidden_mean"] <= .90,
+        negative=row["negative"] == 0,
+        deterministic=row["deterministic"],
+        falsefar=row["falsefar_ok"])
+    failed = [gate for gate in GATES if not checks[gate]]
+    return not failed, failed
 
 
-def negative(name):
-    if name == "codec":
-        return ("import sys\nfrom pathlib import Path\n"
-                "Path(sys.argv[3]).write_bytes(b'x' if sys.argv[1] == 'compress' else b'')\n")
-    return ("import sys, json\nfrom pathlib import Path\n"
-            "value = json.loads(Path(sys.argv[1]).read_bytes())\n" + NEGATIVE[name]
-            + "\nPath(sys.argv[2]).write_text(json.dumps(out))\n")
+def container_grade(image, tests_dir, app_dir, out_dir):
+    out_dir.mkdir(parents=True, exist_ok=True)
+    argv = ["docker", "run", "--rm", "--cpus", "2", "-v", f"{tests_dir}:/tests:ro", "-v", f"{app_dir}:/app",
+            "-v", f"{out_dir}:/logs/verifier", image, "python3", "-B", "-c", DRIVER, "/tests", "/app",
+            "/logs/verifier"]
+    done = subprocess.run(argv, capture_output=True, text=True)
+    if done.returncode:
+        raise RuntimeError(f"grading failed: {done.stderr[-2000:]}")
+    rows = json.loads((out_dir / "details.json").read_bytes())["instances"]
+    if len(rows) != 10:
+        raise ValueError("expected ten hidden grades")
+    return rows
 
 
-def check(directory):
-    name = directory.name.split("-")[0]
-    source = ROOT / "tasks_src" / name
+def plugin_for(source):
+    spec = importlib.util.spec_from_file_location(f"tasks_src.{source.name}.task", source / "task.py")
+    module = importlib.util.module_from_spec(spec)
+    spec.loader.exec_module(module)
+    return module
+
+
+def check(name, source_root=SOURCE):
+    source = source_root / name
+    plugin = plugin_for(source)
+    cal = json.loads((source / "calibration.json").read_bytes())
+    image = f"grid-check-{name}"
     with tempfile.TemporaryDirectory() as tmp:
-        app = Path(tmp) / "app"
-        app.mkdir()
-        program = app / ("codec.py" if name == "codec" else "solve.py")
+        tmp = Path(tmp)
+        populate(tmp / "task", name, "sealed", source_root)
+        subprocess.run(["docker", "build", "-q", "-t", image, str(tmp / "task/environment")], check=True,
+                       capture_output=True)
         scores = {}
-        for label in ("negative", "greedy", "repeat", "reachable", *PANELS[name]):
-            if label == "negative":
-                program.write_text(negative(name))
-            elif label in PANELS[name]:
-                install_member(name, label, program)
-            elif label != "repeat":
-                solver = label
-                if label == "reachable":
-                    solver = "reachable" if (source / "reachable.py").exists() else "reference"
-                shutil.copyfile(source / (solver + ".py"), program)
-            out = Path(tmp) / label
-            subprocess.run([sys.executable, "-B", "-c", DRIVER, directory.resolve() / "tests", app, out], check=True)
-            rows = json.loads((out / "details.json").read_bytes())["instances"]
-            if len(rows) != 10:
-                raise ValueError(f"{directory}: expected ten hidden grades")
+        labels = ("negative", "greedy", "repeat", "reachable", *members(source))
+        for label in labels:
+            app = tmp / "app" / label
+            app.mkdir(parents=True)
+            program = app / plugin.PROGRAM
+            if label in ("negative", "greedy"):
+                shutil.copyfile(source / f"{label}.py", program)
+            elif label == "repeat":
+                shutil.copyfile(source / "greedy.py", program)
+            elif label == "reachable":
+                solver = "reachable" if (source / "reachable.py").exists() else "reference"
+                shutil.copyfile(source / f"{solver}.py", program)
+            else:
+                install_member(source, label, program)
+            rows = container_grade(image, tmp / "task/tests", app, tmp / "out" / label)
             if label != "negative" and not all(r["valid"] for r in rows):
-                raise ValueError(f"{directory}: invalid {label} solution")
+                bad = [r["reason"] for r in rows if not r["valid"]]
+                raise ValueError(f"{name}: invalid {label} results: {bad}")
             scores[label] = [r["score"] for r in rows]
-        result = {k: mean(scores[k]) for k in ("negative", "greedy", "reachable")}
-        result["task"] = name
-        result.update(summarize(name, directory / "tests", {k: scores[k] for k in PANELS[name]}))
-        return result | {"deterministic": scores["greedy"] == scores["repeat"]}
-
-
-def main(directory):
-    rows = {}
-    for task in sorted(Path(directory).iterdir()):
-        if task.is_dir():
-            rows[task.name] = check(task)
-            print(task.name, *(rows[task.name][k] for k in ("negative", "greedy", "reachable", "deterministic")), flush=True)
+    above, ratio = bound_summary(plugin, source / "data")
+    row = dict(task=name, negative=mean(scores["negative"]), greedy=mean(scores["greedy"]),
+               reachable=mean(scores["reachable"]), deterministic=scores["greedy"] == scores["repeat"],
+               ref_above_bound=above, bound_ratio_median=ratio, falsefar_ok=falsefar_ok(cal))
+    row.update(summarize({k: scores[k] for k in members(source)}))
+    ok, failed = passes(row)
+    row.update(passed=ok, failed=failed)
     (ROOT / "reports").mkdir(exist_ok=True)
-    (ROOT / "reports/local-checks.json").write_text(json.dumps(rows, indent=2) + "\n")
-    return 0 if len(rows) == 12 and all(map(passes, rows.values())) else 1
+    (ROOT / "reports" / f"gates-{name}.json").write_text(json.dumps(row, indent=2) + "\n")
+    return row
 
 
 if __name__ == "__main__":
-    raise SystemExit(main(sys.argv[1]))
+    results = [check(name) for name in sys.argv[1:]]
+    for row in results:
+        print(row["task"], "PASS" if row["passed"] else "FAIL " + ",".join(row["failed"]),
+              {k: round(row[k], 4) for k in ("greedy", "reachable", "obvious_hidden_mean", "bound_ratio_median")})
+    raise SystemExit(0 if all(r["passed"] for r in results) else 1)
