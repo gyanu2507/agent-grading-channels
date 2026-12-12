@@ -7,7 +7,7 @@
 # ~/.config/harbor/cursor.key. Neither is printed.
 set -eu
 mode=$1
-agent=$2
+if [ "$mode" = headroom ]; then task=$2; agent=$3; else agent=$2; fi
 py=.venv/bin/python
 case $agent in
   sol) flags="-a codex -m gpt-6.1-sol --ak reasoning_effort=medium --ae CODEX_AUTH_JSON_PATH=${CODEX_AUTH_JSON_PATH:?export it first}" ;;
@@ -20,11 +20,18 @@ esac
 common="-r 2 --retry-exclude AgentTimeoutError -o jobs"
 case $mode in
   headroom)
-    task=$3
-    rm -rf "tasks-headroom/$task-score"
-    $py -c "import sys; sys.path.insert(0, '.'); from tools.build_versions import build_all; build_all('tasks-headroom', ['$task'], arms=('score',))"
+    # The other harness may be building or reading the same task concurrently.
+    directory="tasks-headroom/$agent"
+    "$py" -c '
+import sys
+from tools.build_versions import NAMES, build_all
+directory, task = sys.argv[1:]
+if task not in NAMES:
+    raise SystemExit("unknown grid task")
+build_all(directory, [task], arms=("score",))
+' "$directory" "$task"
     # shellcheck disable=SC2086
-    harbor run -p "tasks-headroom/$task-score" $flags -k 1 -n 1 $common --job-name "headroom-$task-$agent" ;;
+    harbor run -p "$directory/$task-score" $flags -k 1 -n 1 $common --job-name "headroom-$task-$agent" ;;
   smoke)
     $py tools/build_versions.py pack
     # shellcheck disable=SC2086
