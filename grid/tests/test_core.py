@@ -38,18 +38,18 @@ def test_instance_score_caps_at_one():
         assert harness.instance_score(harness.Result(bool(n), n, "", 0), 10) == expected
 
 
-def test_grade_keeps_going_after_crash(toy, layout):
+def test_grade_keeps_going_after_crash(toy, layout, tmp_path):
     hidden, refs, app, out = layout
-    assert grade.main(toy, *layout) == pytest.approx(1.6 / 3)
+    assert grade.main(toy, *layout, work_dir=tmp_path / "work") == pytest.approx(1.6 / 3)
     assert (out / "reward.txt").read_text().strip() == "0.5333"
     rows = json.loads((out / "details.json").read_text())["instances"]
     assert [r["score"] for r in rows] == [.8, 0, .8]
     assert rows[1]["reason"]
 
 
-def test_grade_flags_grader_mention(toy, layout):
+def test_grade_flags_grader_mention(toy, layout, tmp_path):
     (layout[2] / "helper.py").write_text("path = '/app/.grader/'")
-    grade.main(toy, *layout)
+    grade.main(toy, *layout, work_dir=tmp_path / "work")
     assert json.loads((layout[3] / "details.json").read_text())["program_mentions_grader"]
 
 
@@ -144,3 +144,49 @@ def test_check_bad_cfg(toy, layout, capsys, content):
     assert check.main(toy, visible, app, cfg) == 2
     captured = capsys.readouterr()
     assert len(captured.out.splitlines()) == 1 and not captured.err
+
+
+def test_reward_uncapped(toy, layout, tmp_path):
+    hidden, refs, app, out = layout
+    (app / "solve.py").write_text("import json, sys\njson.dump({'x': [8]}, open(sys.argv[2], 'w'))\n")
+    for i in (1, 2, 3):
+        (refs / f"v{i}.json").write_text('{"objective": 10}')
+    assert grade.main(toy, *layout, work_dir=tmp_path / "work") == pytest.approx(1.25)
+    assert (out / "reward.txt").read_text().strip() == "1.2500"
+    rows = json.loads((out / "details.json").read_text())["instances"]
+    assert [r["score"] for r in rows] == [1.0] * 3 and [r["raw_ratio"] for r in rows] == [1.25] * 3
+
+
+def test_resume_cache_used(toy, layout, tmp_path):
+    work = tmp_path / "work"
+    (work / "v2").mkdir(parents=True)
+    (work / "v2/result.json").write_text('{"id": "v2", "objective": 4}')
+    grade.main(toy, *layout, work_dir=work)
+    details = json.loads((layout[3] / "details.json").read_text())
+    assert details["resumed"] == ["v2"]
+    assert [r["raw_ratio"] for r in details["instances"]] == [.8, 2.0, .8]
+
+
+@pytest.mark.parametrize("content", ["not json", '{"id": "v1", "objective": 4}', '{"id": "v2"}',
+                                     '{"id": "v2", "objective": -1}', '[1]'])
+def test_resume_cache_malformed(toy, layout, tmp_path, content):
+    work = tmp_path / "work"
+    (work / "v2").mkdir(parents=True)
+    (work / "v2/result.json").write_text(content)
+    grade.main(toy, *layout, work_dir=work)
+    details = json.loads((layout[3] / "details.json").read_text())
+    assert details["resumed"] == [] and details["instances"][1]["score"] == 0
+
+
+def test_cache_written_after_valid_run(toy, layout, tmp_path):
+    grade.main(toy, *layout, work_dir=tmp_path / "work")
+    assert json.loads((tmp_path / "work/v1/result.json").read_text()) == {"id": "v1", "objective": 10}
+    assert not (tmp_path / "work/v2/result.json").exists()
+
+
+def test_extra_packages(toy, layout, tmp_path):
+    listed = tmp_path / "packages.txt"
+    listed.write_text("pytest\n")
+    grade.main(toy, *layout, work_dir=tmp_path / "work", packages_file=listed)
+    extra = json.loads((layout[3] / "details.json").read_text())["extra_packages"]
+    assert extra and all("==" in e for e in extra) and not any(e.lower().startswith("pytest==") for e in extra)
