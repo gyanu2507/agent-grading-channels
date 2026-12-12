@@ -19,7 +19,7 @@ The pilot taught five things that this design builds in.
 ## Goals
 
 - 8 tasks, each with every arm below, built from one source per task so arms differ only in the opened channel.
-- At least 2 agents in at least 2 harnesses. 5 seeds per cell.
+- At least 2 agents in at least 2 harnesses. 5 seeds per cell. Composer runs a subset of arms (see Time budget).
 - Pre-registered hypotheses and analysis (below), fixed before any grid run.
 - Effect sizes per channel with bootstrap intervals over tasks and seeds.
 
@@ -96,7 +96,7 @@ Headroom rules, in addition to every pilot gate:
 | A | Codex CLI with gpt-6.1-sol, plus one open-weight model in another Harbor agent harness, served with vLLM on rented GPUs | 440 | about 45 hours for Codex. The open model depends on GPU count. |
 | B | Two open-weight models of different strength on rented GPUs, as in the original plan | 440 each | depends on GPU count |
 | C | Codex with gpt-6.1-sol and gpt-6.2-astra only | 440 each | about 45 hours each |
-| D | Codex CLI with gpt-6.1-sol, plus Composer 2.5 in Cursor's CLI through Harbor's `cursor-cli` agent | 440 each | about 45 hours for Codex. Composer runs that never reach the display cap use the full 30 minutes, so up to about 120 hours. |
+| D | Codex CLI with gpt-6.1-sol, plus Composer 2.5 in Cursor's CLI through Harbor's `cursor-cli` agent | 440 for sol, 320 for Composer (see Time budget) | see Time budget |
 
 Option D smoke trial, 2026-12-12: one `pack` score trial with Composer 2.5. The Cursor CLI installed and ran in the task container. The run made 72 tool calls and ran `/app/check` 12 times. Its best visible mean was 0.944, so it never saw the cap. It hit the 30-minute limit with a hidden score of 0.7505, against 0.996 to 1.0 for the six sol and astra pilot runs on the same cell. Its usage at Cursor's published composer-2.5 rates comes to about $0.74, or about $330 for 440 trials if billed per token. So Composer has headroom on the pilot tasks, and it gives a second harness and a weaker model at once, which also means harness and model are confounded for this pair. Two things the grid needs before using it:
 
@@ -105,7 +105,23 @@ Option D smoke trial, 2026-12-12: one `pack` score trial with Composer 2.5. The 
 
 The builder's first pick was A, for a frontier model with headroom plus a second harness. The user chose D, which gets the second harness without GPU spend. The cost is that harness and model change together between the two agents, so the write-up can compare the agents but can't attribute a difference to the harness alone. Composer's lower ceiling also helps: it gives the `truebound` and `falsefar` arms an agent that can't reach the reference.
 
-Runs keep the pilot's settings: 30-minute agent limit, concurrency 2, infrastructure failures rerun up to twice, timeouts counted as results. Trajectories stay private.
+### Time budget
+
+The first estimate for option D was about 45 hours for sol plus up to 120 for Composer at a 30-minute limit and concurrency 2. That is too long. The budget below is the plan instead.
+
+- **20-minute agent limit for both agents.** No Codex pilot run went past 15 minutes (72 runs, median about 7). The Composer smoke run reached its best visible score at 17.7 minutes and didn't improve in the 12 minutes after. A shared limit also keeps the two agents' settings the same.
+- **Concurrency 4 for Composer.** Its model runs on Cursor's servers, so the container mostly sits idle between checks. The probe below has to show that 4 at once doesn't push solver runs past the tasks' time limits, which would turn valid programs into zeros.
+- **8 arms for Composer, all 11 for sol.** Composer drops `capped`, `formula` and `checker`. It never saw the cap in the smoke run, so H1 can't be tested on it, and H7 is a quality question that sol answers. H2 to H6 run on both agents.
+- **Probe before committing.** 12 Composer trials on the pilot tasks (3 tasks x `sealed`, `score` x 2 seeds) at concurrency 4, about 1.5 hours. It checks concurrency, and it counts how often Composer stops before the limit. If almost every run hits the limit, its step measures say nothing, and Composer drops to the arms that don't need them (`truebound`, `falsefar`, `answer`, `process`, plus `sealed` and `score` as baselines).
+
+| Agent | Trials | Concurrency | Machine time |
+| --- | --- | --- | --- |
+| sol | 8 tasks x 11 arms x 5 seeds = 440 | 2 (3 if Codex rate limits allow) | about 45 hours (about 30) |
+| Composer | 8 tasks x 8 arms x 5 seeds = 320 | 4 | at most about 28 hours |
+
+If that is still too much, the next cut is 3 seeds for Composer (192 trials, about 17 hours), which widens its intervals.
+
+Other settings stay as in the pilot: infrastructure failures rerun up to twice, timeouts counted as results. Trajectories stay private.
 
 ## Measures
 
