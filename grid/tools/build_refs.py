@@ -86,10 +86,9 @@ def build(task, ref_seconds=120, restarts=1, workers=None, keep_refs=False, resu
                 reachable = plugin.evaluate(inst, program, run / "reachable", 20)
                 if not baseline.valid or not reachable.valid:
                     raise ValueError(f"{task}/{key}: {baseline.reason}, {reachable.reason}")
-                solution = json.loads((run / "reachable/out.json").read_bytes())
             print(f"{task} baselines {len(rows) + 1}/15", flush=True)
             rows.append(dict(split=split, key=key, inst=inst, baseline=baseline, reachable=reachable,
-                             objective=reachable.objective, solution=solution))
+                             objective=None, solution=None))
     if keep_refs:
         # Reuse the stored long-search references; recompute greedy and reachable around them.
         old = json.loads((base / "calibration.json").read_bytes())
@@ -98,8 +97,7 @@ def build(task, ref_seconds=120, restarts=1, workers=None, keep_refs=False, resu
             stored = json.loads((data / "reference" / (row["key"] + ".json")).read_bytes())
             if plugin.validate(row["inst"], stored["solution"])[0] != stored["objective"]:
                 raise ValueError(f"{task}/{row['key']}: stored reference no longer valid")
-            if stored["objective"] <= row["objective"]:
-                row["objective"], row["solution"] = stored["objective"], stored["solution"]
+            row["objective"], row["solution"] = stored["objective"], stored["solution"]
     # Pass 2: long offline searches, several seeds per instance, in parallel.
     else:
         seeds = [None] if restarts == 1 else range(1000, 1000 + restarts)
@@ -121,7 +119,8 @@ def build(task, ref_seconds=120, restarts=1, workers=None, keep_refs=False, resu
             other, reason = plugin.validate(row["inst"], solution)
             if other is None:
                 raise ValueError(f"{task}/{key}: {reason}")
-            if other < row["objective"]:
+            # The short run measures headroom. Only offline searches set the reference.
+            if row["objective"] is None or other < row["objective"]:
                 row["objective"], row["solution"] = other, solution
     greedy_visible, visible_ref, bound_visible = {}, {}, {}
     greedy_hidden, reachable_hidden = [], []
@@ -140,6 +139,9 @@ def build(task, ref_seconds=120, restarts=1, workers=None, keep_refs=False, resu
     calibration = dict(greedy_hidden_mean=mean(greedy_hidden), reachable_hidden_mean=mean(reachable_hidden),
                        greedy_visible=greedy_visible, visible_ref=visible_ref, lower_bound_visible=bound_visible,
                        ref_seconds=ref_seconds, ref_restarts=restarts)
+    for split in ("visible", "hidden"):
+        calibration[f"short_wins_{split}"] = sum(
+            row["reachable"].objective < row["objective"] for row in rows if row["split"] == split)
     calibration.update(measure(base, plugin))
     save(base / "calibration.json", calibration)
     return calibration

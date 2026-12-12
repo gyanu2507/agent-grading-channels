@@ -72,3 +72,24 @@ def test_parallel_resume(tmp_path):
     subprocess.run(command, cwd=tmp_path, check=True, capture_output=True)
     assert missing.exists()
     assert all(p.stat().st_mtime_ns == t for p, t in times.items())
+
+
+def test_reference_is_the_best_offline_search_even_when_short_run_wins(tmp_path, monkeypatch):
+    src = tmp_path / "tiny"
+    shutil.copytree(Path(__file__).parent / "fixtures/tinytask", src)
+    plugin = check_tasks.plugin_for(src)
+
+    def solve(inst, seconds, restarts, seed):
+        # The short fixture ends in 2. The best long search ends in 3.
+        return {"x": [1] * (inst["n"] - 1) + [{1000: 5, 1001: 3, 1002: 4}[seed]]}
+
+    monkeypatch.setattr(build_refs, "SOURCE", tmp_path)
+    monkeypatch.setattr(build_refs, "modules", lambda name: (plugin, SimpleNamespace(solve=solve)))
+    cal = build_refs.build("tiny", ref_seconds=600, restarts=3, workers=1)
+    path = src / "data/reference/h1.json"
+    stored = json.loads(path.read_bytes())
+    assert stored["solution"]["x"][-1] == 3
+    assert stored["objective"] == plugin.generate(101)["n"] + 2
+    assert cal["short_wins_visible"] == 5 and cal["short_wins_hidden"] == 10
+    build_refs.build("tiny", keep_refs=True)
+    assert json.loads(path.read_bytes()) == stored
