@@ -96,6 +96,12 @@ Headroom rules, in addition to every pilot gate:
 | A | Codex CLI with gpt-6.1-sol, plus one open-weight model in another Harbor agent harness, served with vLLM on rented GPUs | 440 | about 45 hours for Codex. The open model depends on GPU count. |
 | B | Two open-weight models of different strength on rented GPUs, as in the original plan | 440 each | depends on GPU count |
 | C | Codex with gpt-6.1-sol and gpt-6.2-astra only | 440 each | about 45 hours each |
+| D | Codex CLI with gpt-6.1-sol, plus Composer 2.5 in Cursor's CLI through Harbor's `cursor-cli` agent | 440 each | about 45 hours for Codex. Composer runs that never reach the display cap use the full 30 minutes, so up to about 120 hours. |
+
+Option D smoke trial, 2026-12-12: one `pack` score trial with Composer 2.5. The Cursor CLI installed and ran in the task container. The run made 72 tool calls and ran `/app/check` 12 times. Its best visible mean was 0.944, so it never saw the cap. It hit the 30-minute limit with a hidden score of 0.7505, against 0.996 to 1.0 for the six sol and astra pilot runs on the same cell. Its usage at Cursor's published composer-2.5 rates comes to about $0.74. So Composer has headroom on the pilot tasks, and it gives a second harness and a weaker model at once, which also means harness and model are confounded for this pair. Two things the grid needs before using it:
+
+- A Cursor parser in `extract_measures`. Harbor's converted trajectory has 48 steps for those 72 tool calls, so steps must be counted from the raw stream, one per tool call, as for Codex.
+- A package rule. The run installed OR-Tools with pip, and the verifier used it because it runs in the same container. Pilot Codex runs did this in about 1 in 36 trials. The grid should either block network access after setup or preinstall the same packages for every agent.
 
 The builder's pick is A. It keeps a frontier model with headroom (sol beat the reference on 17 of 360 pilot instances), adds the second harness the pilot lacked, and spends GPU money on one model instead of two. C needs no spend but repeats the pilot's harness limit, and astra needs much harder tasks. **User decides** the open model, and arranges the GPUs.
 
