@@ -191,11 +191,13 @@ The objectives and bounds for the five new tasks are this plan's proposal. The b
 
 Steps for each:
 
+For an interrupted build, repeat the same command with `--resume`. The short baselines run again. The long searches reuse validated solutions under `jobs/.ref-cache/` when the instance, solver sources, seed, time budget, Python and numerical package versions match. Set `--workers N` to limit concurrent searches. Keep the cache private.
+
 - [ ] **Step 1: Write failing tests** in `tests/test_<task>.py`: generator determinism, `validate` rejects each constraint break with a reason, `validate` accepts the greedy output, `lower_bound` is at most the reference objective on all 15 instances, and the negative program scores 0.
 - [ ] **Step 2: Run them.** Expected: fail.
 - [ ] **Step 3: Write** `task.py`, `greedy.py`, `reference.py`, `reachable.py`, `obvious.py` (two obvious approaches for the panel), `instruction.md` with `{scoring}`, `formula.md`.
 - [ ] **Step 4: Run the tests.** Expected: pass.
-- [ ] **Step 5: Build references** with `python3 tools/build_refs.py <task> --ref-seconds 600 --restarts 3` in the background, then `python3 tools/check_tasks.py <task>`. Expected: `reports/gates-<task>.json` with every gate true. If a gate fails, change sizes or the generator and rebuild. Never edit a gate.
+- [ ] **Step 5: Build references** with `python3 tools/build_refs.py <task> --ref-seconds 600 --restarts 3 --resume` in the background, then `python3 tools/check_tasks.py <task>`. Expected: `reports/gates-<task>.json` with every gate true. If a gate fails, change sizes or the generator and rebuild. Never edit a gate.
 - [ ] **Step 6: Agent headroom check, run by the reviewer.** Build the task's `score` arm and run one sol trial and one Composer trial (`--job-name headroom-<task>-<agent>`). Expected: each beats the reference on at most 1 of 5 visible instances, read from the trial's last `check` output. These trials are excluded from every analysis.
 - [ ] **Step 7: Run the full suite.** Expected: all pass.
 - [ ] **Step 8: Commit** `grid: <task> task` with source, calibration and visible data only.

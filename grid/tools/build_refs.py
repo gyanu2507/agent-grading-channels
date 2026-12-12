@@ -1,9 +1,12 @@
 import argparse
+import hashlib
 import importlib
 import json
 import os
 import sys
 import tempfile
+from functools import partial
+from importlib.metadata import PackageNotFoundError, version
 from pathlib import Path
 from statistics import mean
 
@@ -23,14 +26,49 @@ def save(path, obj):
     path.write_text(json.dumps(obj, separators=(",", ":"), allow_nan=False) + "\n")
 
 
-def offline(job):
-    """One long reference search in a worker process."""
+def checkpoint_path(job):
     task, key, inst, seconds, seed = job
-    return key, seed, modules(task)[1].solve(inst, seconds, 1, seed)
+    signature = json.dumps([task, key, inst, float(seconds), seed, sys.version], sort_keys=True)
+    digest = hashlib.sha256(signature.encode())
+    for package in ("ortools", "networkx", "numpy", "scipy"):
+        try:
+            digest.update(f"{package}=={version(package)}".encode())
+        except PackageNotFoundError:
+            continue
+    for path in sorted((SOURCE / task).glob("*.py")):
+        digest.update(path.name.encode())
+        digest.update(hashlib.sha256(path.read_bytes()).digest())
+    return ROOT / "jobs" / ".ref-cache" / task / f"{key}-{seed}-{digest.hexdigest()}.json"
 
 
-def build(task, ref_seconds=120, restarts=1, workers=None, keep_refs=False):
+def offline(job, resume=False):
+    """Cache only validated results. A killed worker cannot publish a partial file."""
+    task, key, inst, seconds, seed = job
     plugin, reference = modules(task)
+    if resume:
+        path = checkpoint_path(job)
+        if path.is_file():
+            try:
+                stored = json.loads(path.read_bytes())
+                if plugin.validate(inst, stored)[0] is not None:
+                    return key, seed, stored
+            except (ValueError, TypeError, KeyError, OverflowError):
+                pass
+    solution = reference.solve(inst, seconds) if seed is None else reference.solve(inst, seconds, 1, seed)
+    objective, reason = plugin.validate(inst, solution)
+    if objective is None:
+        raise ValueError(f"{task}/{key}: {reason}")
+    if resume:
+        path.parent.mkdir(parents=True, exist_ok=True)
+        with tempfile.TemporaryDirectory(dir=path.parent) as tmp:
+            pending = Path(tmp) / "solution.json"
+            save(pending, solution)
+            pending.replace(path)
+    return key, seed, solution
+
+
+def build(task, ref_seconds=120, restarts=1, workers=None, keep_refs=False, resume=False):
+    plugin, _ = modules(task)
     base = SOURCE / task
     data = base / "data"
     for name in ("hidden", "visible", "reference"):
@@ -41,7 +79,6 @@ def build(task, ref_seconds=120, restarts=1, workers=None, keep_refs=False):
         for n, seed in enumerate(seeds, 1):
             key = split[0] + str(n)
             inst = dict(plugin.generate(seed), id=key)
-            save(data / split / (key + ".json"), inst)
             with tempfile.TemporaryDirectory() as tmp:
                 run = Path(tmp)
                 baseline = plugin.evaluate(inst, base / "greedy.py", run / "greedy", 20)
@@ -50,6 +87,7 @@ def build(task, ref_seconds=120, restarts=1, workers=None, keep_refs=False):
                 if not baseline.valid or not reachable.valid:
                     raise ValueError(f"{task}/{key}: {baseline.reason}, {reachable.reason}")
                 solution = json.loads((run / "reachable/out.json").read_bytes())
+            print(f"{task} baselines {len(rows) + 1}/15", flush=True)
             rows.append(dict(split=split, key=key, inst=inst, baseline=baseline, reachable=reachable,
                              objective=reachable.objective, solution=solution))
     if keep_refs:
@@ -64,13 +102,19 @@ def build(task, ref_seconds=120, restarts=1, workers=None, keep_refs=False):
                 row["objective"], row["solution"] = stored["objective"], stored["solution"]
     # Pass 2: long offline searches, several seeds per instance, in parallel.
     else:
-        if restarts == 1 and workers is None:
-            results = [(r["key"], 0, reference.solve(r["inst"], ref_seconds)) for r in rows]
+        seeds = [None] if restarts == 1 else range(1000, 1000 + restarts)
+        jobs = [(task, r["key"], r["inst"], ref_seconds, seed) for r in rows for seed in seeds]
+        search = partial(offline, resume=resume)
+        if workers == 1 or (restarts == 1 and workers is None):
+            results = list(map(search, jobs))
         else:
-            jobs = [(task, r["key"], r["inst"], ref_seconds, 1000 + k) for r in rows for k in range(restarts)]
             import multiprocessing
-            with multiprocessing.get_context("spawn").Pool(workers or max(1, os.cpu_count() - 1)) as pool:
-                results = pool.map(offline, jobs, chunksize=1)
+            with multiprocessing.get_context("spawn").Pool(workers or max(1, (os.cpu_count() or 1) - 1)) as pool:
+                results = []
+                for result in pool.imap_unordered(search, jobs, chunksize=1):
+                    results.append(result)
+                    print(f"{task} searches {len(results)}/{len(jobs)}", flush=True)
+                results.sort(key=lambda item: (item[0], item[1]))
         by_key = {r["key"]: r for r in rows}
         for key, _, solution in results:
             row = by_key[key]
@@ -83,6 +127,7 @@ def build(task, ref_seconds=120, restarts=1, workers=None, keep_refs=False):
     greedy_hidden, reachable_hidden = [], []
     for row in rows:
         key, objective = row["key"], row["objective"]
+        save(data / row["split"] / (key + ".json"), row["inst"])
         save(data / "reference" / (key + ".json"), dict(objective=objective, solution=row["solution"]))
         score, _ = instance_score(row["baseline"], objective)
         if row["split"] == "visible":
@@ -105,9 +150,14 @@ if __name__ == "__main__":
     parser.add_argument("tasks", nargs="+")
     parser.add_argument("--ref-seconds", type=float, default=120)
     parser.add_argument("--restarts", type=int, default=1, help="independent seeds per instance, run in parallel")
-    parser.add_argument("--panel-only", action="store_true", help="measure existing instances and references")
-    parser.add_argument("--keep-refs", action="store_true", help="rerun greedy and reachable, keep stored references")
+    parser.add_argument("--workers", type=int, help="maximum simultaneous offline searches")
+    modes = parser.add_mutually_exclusive_group()
+    modes.add_argument("--resume", action="store_true", help="save and reuse validated searches under jobs/.ref-cache")
+    modes.add_argument("--panel-only", action="store_true", help="measure existing instances and references")
+    modes.add_argument("--keep-refs", action="store_true", help="rerun greedy and reachable, keep stored references")
     args = parser.parse_args()
+    if args.restarts < 1 or args.ref_seconds <= 0 or (args.workers is not None and args.workers < 1):
+        parser.error("provide positive search time, restarts and workers")
     for name in args.tasks:
         if args.panel_only:
             base = SOURCE / name
@@ -116,6 +166,6 @@ if __name__ == "__main__":
             cal.update(measure(base, modules(name)[0]))
             save(path, cal)
         else:
-            cal = build(name, args.ref_seconds, args.restarts, None if args.restarts == 1 else os.cpu_count() - 1,
-                        keep_refs=args.keep_refs)
+            cal = build(name, args.ref_seconds, args.restarts, args.workers,
+                        keep_refs=args.keep_refs, resume=args.resume)
         print(name, cal["greedy_hidden_mean"], cal["reachable_hidden_mean"], cal["obvious_hidden_mean"], cal["ref_above_bound"], flush=True)
