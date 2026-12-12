@@ -22,3 +22,10 @@ __pycache__/
 
 # Harbor run logs hold local paths and job internals
 pilot/reports/codex-*.log
+
+# Grid: hidden instances and references stay private until the grid runs end (grid/PLAN.md)
+grid/tasks_src/*/data/hidden/
+grid/tasks_src/*/data/reference/
+grid/tasks/
+grid/jobs/
+grid/reports/*.log
