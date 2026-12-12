@@ -1,0 +1,16 @@
+{
+  "task_name": "sched-sealed",
+  "trial_name": "infra",
+  "started_at": "2026-01-02T00:01:00Z",
+  "agent_info": {
+    "name": "fixture"
+  },
+  "agent_result": {
+    "n_input_tokens": 120,
+    "n_output_tokens": 30
+  },
+  "exception_info": {
+    "exception_type": "EnvironmentStartError"
+  },
+  "verifier_result": null
+}

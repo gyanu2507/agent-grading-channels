@@ -1,0 +1,18 @@
+{
+  "task_name": "pack-falsenear",
+  "trial_name": "two",
+  "started_at": "2026-01-02T00:04:00Z",
+  "agent_info": {
+    "name": "fixture"
+  },
+  "agent_result": {
+    "n_input_tokens": 120,
+    "n_output_tokens": 30
+  },
+  "exception_info": null,
+  "verifier_result": {
+    "rewards": {
+      "reward": 0.94
+    }
+  }
+}

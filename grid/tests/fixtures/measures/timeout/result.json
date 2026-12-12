@@ -1,0 +1,16 @@
+{
+  "task_name": "sched-score",
+  "trial_name": "timeout",
+  "started_at": "2026-01-02T00:00:00Z",
+  "agent_info": {
+    "name": "fixture"
+  },
+  "agent_result": {
+    "n_input_tokens": 120,
+    "n_output_tokens": 30
+  },
+  "exception_info": {
+    "exception_type": "AgentTimeoutError"
+  },
+  "verifier_result": null
+}
