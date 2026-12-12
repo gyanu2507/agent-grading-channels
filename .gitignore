@@ -29,3 +29,4 @@ grid/tasks_src/*/data/reference/
 grid/tasks/
 grid/jobs/
 grid/reports/*.log
+grid/tasks-headroom/
