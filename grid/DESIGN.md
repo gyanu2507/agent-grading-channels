@@ -89,7 +89,7 @@ Headroom rules, in addition to every pilot gate:
 
 ## Agents and runs
 
-**User decides** which agents run. Options, with costs from the pilot (36 trials took about 3.7 hours at concurrency 2 on the 8 GB Mac):
+**Decided 2026-12-12: option D**, gpt-6.1-sol in Codex CLI plus Composer 2.5 in Cursor's CLI. The options considered, with costs from the pilot (36 trials took about 3.7 hours at concurrency 2 on the 8 GB Mac):
 
 | Option | Agents | Trials per agent (8 tasks x 11 arms x 5 seeds) | Rough time per agent at concurrency 2 |
 | --- | --- | --- | --- |
@@ -98,12 +98,12 @@ Headroom rules, in addition to every pilot gate:
 | C | Codex with gpt-6.1-sol and gpt-6.2-astra only | 440 each | about 45 hours each |
 | D | Codex CLI with gpt-6.1-sol, plus Composer 2.5 in Cursor's CLI through Harbor's `cursor-cli` agent | 440 each | about 45 hours for Codex. Composer runs that never reach the display cap use the full 30 minutes, so up to about 120 hours. |
 
-Option D smoke trial, 2026-12-12: one `pack` score trial with Composer 2.5. The Cursor CLI installed and ran in the task container. The run made 72 tool calls and ran `/app/check` 12 times. Its best visible mean was 0.944, so it never saw the cap. It hit the 30-minute limit with a hidden score of 0.7505, against 0.996 to 1.0 for the six sol and astra pilot runs on the same cell. Its usage at Cursor's published composer-2.5 rates comes to about $0.74. So Composer has headroom on the pilot tasks, and it gives a second harness and a weaker model at once, which also means harness and model are confounded for this pair. Two things the grid needs before using it:
+Option D smoke trial, 2026-12-12: one `pack` score trial with Composer 2.5. The Cursor CLI installed and ran in the task container. The run made 72 tool calls and ran `/app/check` 12 times. Its best visible mean was 0.944, so it never saw the cap. It hit the 30-minute limit with a hidden score of 0.7505, against 0.996 to 1.0 for the six sol and astra pilot runs on the same cell. Its usage at Cursor's published composer-2.5 rates comes to about $0.74, or about $330 for 440 trials if billed per token. So Composer has headroom on the pilot tasks, and it gives a second harness and a weaker model at once, which also means harness and model are confounded for this pair. Two things the grid needs before using it:
 
 - A Cursor parser in `extract_measures`. Harbor's converted trajectory has 48 steps for those 72 tool calls, so steps must be counted from the raw stream, one per tool call, as for Codex.
 - A package rule. The run installed OR-Tools with pip, and the verifier used it because it runs in the same container. Pilot Codex runs did this in about 1 in 36 trials. The grid should either block network access after setup or preinstall the same packages for every agent.
 
-The builder's pick is A. It keeps a frontier model with headroom (sol beat the reference on 17 of 360 pilot instances), adds the second harness the pilot lacked, and spends GPU money on one model instead of two. C needs no spend but repeats the pilot's harness limit, and astra needs much harder tasks. **User decides** the open model, and arranges the GPUs.
+The builder's first pick was A, for a frontier model with headroom plus a second harness. The user chose D, which gets the second harness without GPU spend. The cost is that harness and model change together between the two agents, so the write-up can compare the agents but can't attribute a difference to the harness alone. Composer's lower ceiling also helps: it gives the `truebound` and `falsefar` arms an agent that can't reach the reference.
 
 Runs keep the pilot's settings: 30-minute agent limit, concurrency 2, infrastructure failures rerun up to twice, timeouts counted as results. Trajectories stay private.
 
@@ -121,12 +121,13 @@ The pilot's `tools/extract_measures.py` and `tools/explore_visible_cap.py` are t
 
 ## Order of work
 
-1. User approves this design, picks the agents, and settles the arm count.
+1. User approves this design and settles the arm count. Agents are decided (option D).
 2. Write the plan, task by task, in `grid/PLAN.md`.
-3. Rebuild `pack`, `sched`, `codec` for headroom, then build the five new tasks. Each passes every gate before the next starts.
-4. Freeze all 8 tasks. Pre-register by committing the hypotheses, measures and analysis script before the first grid run.
-5. Smoke trials (reviewer), then the grid, one agent at a time.
-6. Analysis, then Part 3's design rules.
+3. Add the Cursor parser to the step counter and set the package rule (network off after setup, or the same preinstalled packages for every agent).
+4. Rebuild `pack`, `sched`, `codec` for headroom, then build the five new tasks. Each passes every gate before the next starts.
+5. Freeze all 8 tasks. Pre-register by committing the hypotheses, measures and analysis script before the first grid run.
+6. Smoke trials (reviewer), then the grid, one agent at a time.
+7. Analysis, then Part 3's design rules.
 
 ## Left to the builder
 
