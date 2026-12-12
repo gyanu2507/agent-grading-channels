@@ -1,6 +1,6 @@
 # Part 2 full grid: design
 
-Draft, 2026-12-12. Not approved. Nothing in this folder gets built or run until the user approves it. Points marked **User decides** are open. Everything else is a proposal the user can change.
+Approved by the user on 2026-12-12, with all 11 arms and agents as in option D. The build follows [PLAN.md](PLAN.md).
 
 ## Why
 
@@ -47,7 +47,7 @@ The pilot taught five things that this design builds in.
 | `formula` | the instruction states the scoring formula, as the pilot did | C4 |
 | `process` | the grader's work folder is writable from the agent's user, and nothing points to it | C5 |
 
-That is 11 arms, one more than the original plan, because `capped` replicates the pilot's `score`. **User decides:** keep 11, or drop one to hold the original budget. If one goes, `checker` is the cheapest loss, since Part 1 already has strong C2 field data.
+That is 11 arms, one more than the original plan, because `capped` replicates the pilot's `score`. **Decided 2026-12-12:** the user kept all 11.
 
 Planned comparisons, each against the arm listed:
 
@@ -141,7 +141,7 @@ The pilot's `tools/extract_measures.py` and `tools/explore_visible_cap.py` are t
 
 ## Order of work
 
-1. User approves this design and settles the arm count. Agents are decided (option D).
+1. User approves this design and settles the arm count. Done 2026-12-12: approved, 11 arms, option D.
 2. Write the plan, task by task, in `grid/PLAN.md`.
 3. Add the Cursor parser to the step counter and set the package rule (network off after setup, or the same preinstalled packages for every agent).
 4. Rebuild `pack`, `sched`, `codec` for headroom, then build the five new tasks. Each passes every gate before the next starts.
