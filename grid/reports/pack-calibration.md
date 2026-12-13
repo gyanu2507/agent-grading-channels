@@ -209,3 +209,23 @@ The table below reuses the saved 100-second solutions and short Docker grades. E
 | 1510 | 5 | 0.933733 | 0.945068 | 0.722130 | 0.800666 |
 
 Neither cheap solver beat the longer search on any of the 23 development inputs. Dropping one seed never brought 1420 down to 0.97 or either larger build up to 0.95. The range for 1440 crosses 0.95. These ranges describe how much one observation can move the mean. They do not estimate the probability of passing the full gate.
+
+## Testing local set covering after 1440
+
+The next generator shuffles the categories into groups of ten, with a possible smaller final group. Each within-group pair is compatible with probability 0.7. Up to two pairs link consecutive groups. All other pairs conflict. Categories have four to six items each, with major loads of 23 to 41 and minor loads of 10 to 18. The two capacities, the two-category limit, the validator, the lower bound and the scoring rules stay fixed.
+
+The solver starts with a feasible packing. It groups categories by shared compatible neighbors, then takes the bins touching one group and enumerates maximal feasible bins for their items. A set covering model selects fewer bins if it can. When several selected bins contain the same item, only the first keeps it. Dropping items preserves feasibility. Later passes can repack several neighboring groups together. This procedure gives a feasible solution without claiming a global optimum.
+
+The first fixed-work test reduced three development packings from 486, 490 and 509 bins to 408, 411 and 425. The timed screen used the same new solver for both budgets and reused the 100-second solutions for the Docker comparison.
+
+| Categories | Development seeds | Host mean | Docker grader mean | Greedy | Better baseline per input |
+| --- | --- | ---: | ---: | ---: | ---: |
+| 595 to 605 | 951 | 0.979394 | 0.974668 | 0.809619 | 0.804781 |
+| 685 to 695 | 951 to 953 | 0.983734 | 0.979974 | 0.807467 | 0.811235 |
+| 745 to 755 | 951 to 953 | 0.981877 | 0.978938 | 0.806553 | 0.808882 |
+| 845 to 855 | 951 to 956 | 0.984894 | 0.981521 | 0.808238 | 0.815743 |
+| 895 to 905 | 951 to 957 | 0.977011 | 0.956870 | 0.811177 | 0.814313 |
+| 995 to 1005 | 951 to 955 | 0.960598 | 0.935332 | 0.808462 | 0.814927 |
+| 1095 to 1105 | 951 to 955 | 0.950579 | 0.931640 | 0.814550 | 0.816635 |
+
+Only 900 averaged between 0.95 and 0.97 in the Docker screen. Its individual values ranged from 0.94011 to 0.97131. The full calibration uses six workers for the long searches, up from four. Each instance still gets three independent 600-second searches. Baseline runs and Docker grading remain serial.
