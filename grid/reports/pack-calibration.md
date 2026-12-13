@@ -2,9 +2,32 @@
 
 The pilot is complete. The full study is at Task 6 of the [build plan](../PLAN.md). All eight tasks have draft sources. The grid has not been frozen or run. Do not count calibration trials in the study.
 
-## Current status
+## Why 555 failed
 
-The second build is complete. Both local checks put the short solver above the 0.97 ceiling. Docker denied access to its API before the image build, so the two-CPU check and new agent trials are pending. The first build's agent results do not apply to the second.
+Sol beat the reference on all five visible examples. The limit is one. That rules out 555 even though it passed the two-CPU Docker checks. Composer reached the 1,200-second agent limit without a complete visible check. Its win count is unknown. The paired analyzer returned exit code 2 for incomplete evidence. Each agent ran once. Neither trial enters the main analysis.
+
+| Visible example | Reference bins | Sol bins | Final displayed ratio |
+| --- | ---: | ---: | ---: |
+| v1 | 795 | 780 | 1.0192 |
+| v2 | 802 | 788 | 1.0178 |
+| v3 | 783 | 769 | 1.0182 |
+| v4 | 806 | 791 | 1.0190 |
+| v5 | 796 | 778 | 1.0231 |
+
+Each displayed ratio determines a unique integer bin count given its reference. Both trials used the same score task, with two CPUs and 20 seconds per instance. Only the final visible check counts for headroom.
+
+## Two-CPU Docker checks
+
+| Build | Categories | Greedy | Reachable | FFD | Category pairing | Median reference / bound | Verdict |
+| --- | --- | ---: | ---: | ---: | ---: | ---: | --- |
+| 335 | 325 to 345 | 0.758206 | 0.994031 | 0.759141 | 0.814834 | 1.080009 | Above 0.97 |
+| 555 | 545 to 565 | 0.755025 | 0.958859 | 0.759553 | 0.817714 | 1.083848 | Passed all eight checks |
+
+For both builds, the negative submission scored zero, greedy grading repeated exactly, all ten hidden references exceeded their bounds and every falsefar target exceeded the largest feasible ratio. The gate uses capped per-instance scores. The score display and hidden reward use uncapped ratios.
+
+For 555, all 15 inputs regenerated exactly. All 45 checkpoints matched their search settings and validated. Each reference matched the minimum from its three 600-second searches. All 11 arms passed the layout check and host controls. The separate host reachable means were 0.957976 and 0.963415. The Harbor oracle and empty controls on the score task returned 1.0 and 0.0.
+
+## Rejected second build (335)
 
 | Second build check | Result |
 | --- | --- |
@@ -30,7 +53,7 @@ The 100 to 120 category build failed two requirements. The two-CPU container mea
 
 These are the last complete visible checks from the two score trials. The hidden scores play no part in the agent gate. All 15 stored solutions validated and the 11 arm layouts passed the difference check. The rejected build and its reports are archived locally under `jobs/pack-rejected-v1/`.
 
-## Sizing the next build
+## Sizing the second build
 
 The exploratory runs below used development seeds outside the study. Each ratio is the number of bins found by one longer search divided by the number found by the short solver. Host load, different seeds and unequal search budgets make these rough estimates. Only the container and fresh agent trials can decide whether the task passes.
 
@@ -41,30 +64,28 @@ The exploratory runs below used development seeds outside the study. Each ratio 
 
 The first row uses serial short reruns against the saved longer searches. The second row uses serial search pairs. The second build uses 325 to 345 categories, minor loads of 7 to 16 and a conflict probability of 0.45 across category types. The bin capacities, objective, validation rules and all study thresholds stay fixed.
 
-## Continue from the grid directory
+## Selecting 555
 
-Run the container check against the corrected data already on disk. It grades all baselines under the same two-CPU limit as the agent trials.
+Development seeds 921 to 923 compared an 18-second search with a 100-second search. Of the four category ranges tested, only 545 to 565 fell inside the target band on average.
 
-```sh
-.venv/bin/python tools/check_tasks.py pack
-```
+| Categories | Mean ratio |
+| --- | ---: |
+| 365 to 385 | 0.996248 |
+| 425 to 445 | 0.986088 |
+| 485 to 505 | 0.977218 |
+| 545 to 565 | 0.956794 |
 
-If the short score is outside 0.95 to 0.97 in the container, revise the candidate and rebuild. Keep the study thresholds fixed. The command below reuses matching searches and invalidates stale checkpoints when the source or instance changes.
+## Testing group moves after 555
 
-```sh
-.venv/bin/python tools/build_refs.py pack --ref-seconds 600 --restarts 3 --workers 4 --resume
-.venv/bin/python -m pytest -q tests/test_pack.py
-.venv/bin/python tools/build_versions.py pack
-.venv/bin/python tools/diff_versions.py tasks pack
-.venv/bin/python tools/check_tasks.py pack
-```
+Every bin in the five visible references used both category slots. A move that inserts one item from a third category must first displace a whole category. The new search selects categories that could fit into fewer bins, redistributes their items and swaps groups to repair weight or volume violations. It reduced three saved development packings from 464, 463 and 452 bins to 436, 440 and 427 within 5,000 moves. All three validated, but the median reference-to-bound ratio was only 1.019. That motivated testing denser conflicts.
 
-Only after the container gate passes, run fresh score trials with the configured agent credentials. Keep earlier job directories separate. The analysis command exits with code 1 for a failed gate and 2 for incomplete evidence.
+The next screen compared 18-second and 100-second searches again. The Docker column uses a two-CPU short run against the 100-second host result. The smaller item dimension ranges from the listed minimum to 16.
 
-```sh
-tools/run_grid.sh headroom pack sol
-tools/run_grid.sh headroom pack composer
-.venv/bin/python tools/headroom.py pack
-```
+| Categories | Conflict probability | Minimum | Seeds | Host mean | Docker short-run mean |
+| --- | ---: | ---: | --- | ---: | ---: |
+| 545 to 565 | 0.94 | 7 | 931 | 0.995056 | untested |
+| 865 to 885 | 0.80 | 9 | 931 | 0.992331 | untested |
+| 1220 to 1240 | 0.66 | 10 | 931 to 933 | 0.967048 | 0.958823 |
+| 1150 to 1170 | 0.66 | 10 | 931 to 933 | 0.969835 | 0.966045 |
 
-If both gates pass, rerun the suite and record the task with visible data only. Then start sched. Keep hidden instances, reference solutions, trial logs and checkpoints private.
+The first two settings exceeded 0.97 on the first seed. Of the two tested across all three seeds, 1160 left more room for the ratio to fall when the reference gets three 600-second searches. Its Docker comparisons ranged from 0.964484 to 0.966891. These are development estimates. The full build still needs the official Docker checks and fresh headroom trials before promotion.
