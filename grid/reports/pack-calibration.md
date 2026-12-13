@@ -238,3 +238,17 @@ The first fixed-work test reduced three development packings from 486, 490 and 5
 | 1095 to 1105 | 951 to 955 | 0.950579 | 0.931640 | 0.814550 | 0.816635 |
 
 Only 900 averaged between 0.95 and 0.97 in the Docker screen. Its individual values ranged from 0.94011 to 0.97131. The full calibration uses six workers for the long searches, up from four. Each instance still gets three independent 600-second searches. Baseline runs and Docker grading remain serial.
+
+## Reducing input size after 900
+
+The next generator uses five to seven items per category, up from four to six. This gives each pair of compatible categories more ways to fill a bin, so the covering solver has more combinations to search even with fewer categories. The solver, capacities and rules stay the same.
+
+| Categories | Development seeds | Host mean | Docker grader mean | Greedy | Better baseline per input |
+| --- | --- | ---: | ---: | ---: | ---: |
+| 295 to 305 | 961 to 964 | 0.974998 | 0.973984 | 0.812828 | 0.821846 |
+| 345 to 355 | 961 to 963 | 0.976924 | 0.971218 | 0.818247 | 0.816243 |
+| 395 to 405 | 961 to 963 | 0.970025 | 0.966568 | 0.818580 | 0.819341 |
+
+The first development case for 350 had 2,106 items and 61,324 conflict pairs. For comparison, the first case for 900 had 4,512 items and 399,758 pairs. A smaller input might help with the program timeouts, though these runs cannot identify their cause.
+
+Only 400 was inside the band in this screen. The full calibration uses 350 to test a smaller input and leave more room above 0.95 as the reference improves. On the three 350 cases the longer solver still saved one, four and seven bins respectively after the first 60 seconds.
