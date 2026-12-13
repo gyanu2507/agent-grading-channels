@@ -144,3 +144,17 @@ The next screen used the same solver for the short and long searches, with 18 an
 | 1190 to 1210 | 0.82 | 11 | 931 to 933 | 0.984730 | 0.925873 | 0.942284 |
 
 Of the three settings tested on all three seeds, only 1110 fell inside the target band in the grader. Its three ratios were 0.975405, 0.919147 and 0.963443. All three solutions validated. The spread makes the choice uncertain, especially since the full reference gets three 600-second searches. The development comparisons do not establish a pass.
+
+## Increasing the scale after 1110
+
+The next comparison held the split moves, conflict probability of 0.82 and smaller dimension of 11 to 16 fixed. The Docker grader ran ten development cases in one batch. Each short solution validated and finished within the per-instance limit.
+
+| Categories | Development seeds | Host mean | Docker grader mean |
+| --- | --- | ---: | ---: |
+| 1270 to 1290 | 932 to 935 | 0.980960 | 0.980576 |
+| 1340 to 1360 | 931 to 933 | 0.972250 | 0.973023 |
+| 1410 to 1430 | 931 to 933 | 0.973279 | 0.972374 |
+
+The host entered maintenance sleep twice during the first comparison at 1280, seed 931. That run took over 20 minutes for a nominal 118-second pair. Its host ratio of 0.842152 stays out of the means. The other ten pairs ran without that interruption.
+
+Both larger settings still averaged above 0.97 against one 100-second search. The difference between their Docker means was under 0.001. The larger setting, 1420, went forward because all three longer searches still improved after 85 seconds. The full gate uses the best of three 600-second searches on separate inputs.
