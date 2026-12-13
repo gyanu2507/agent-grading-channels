@@ -2,9 +2,11 @@
 
 The pilot is complete. The full study is at Task 6 of the [build plan](../PLAN.md). All eight tasks have draft sources. The grid has not been frozen or run. Do not count calibration trials in the study.
 
-## Candidate 900 passed Docker
+## Why 900 could not advance
 
-The neighborhood solver scored 0.952688 in Docker. Its separate host score was 0.969723. All eight automated checks passed. Agent headroom still needs both final visible checks.
+The neighborhood solver scored 0.952688 in Docker. Its separate host score was 0.969723. All eight automated checks passed. Sol passed the headroom check. Its five final visible ratios were 0.9769, 0.9796, 0.9796, 0.9829 and 0.9788, with zero wins against the reference.
+
+Composer reached the 1,200-second agent limit. Its first check returned five invalid results. Each of its next two checks hit the 20-second program limit on all five examples. The last check was incomplete. The paired analyzer returned exit code 2. Composer has no usable win count. Neither trial was repeated, and both stay out of the main analysis.
 
 The six-worker batch took about 88 minutes through Docker. All 45 checkpoints validated and all 15 inputs regenerated exactly. Each selected reference matched a best solution from its three searches. The 26 pack tests and the 11-arm difference check passed. Every arm scored 1.0 for the oracle and zero for the empty submission on the host. Harbor reproduced the controls on the score arm. All five displayed greedy scores matched calibration. The full suite passed 253 tests and skipped seven stored-reference checks for later tasks.
 
