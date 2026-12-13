@@ -2,9 +2,19 @@
 
 The pilot is complete. The full study is at Task 6 of the [build plan](../PLAN.md). All eight tasks have draft sources. The grid has not been frozen or run. Do not count calibration trials in the study.
 
-## Candidate 1160 passed Docker
+## Why 1160 failed
 
-The short solver scored 0.965151 in the two-CPU container, inside the required range of 0.95 to 0.97. All eight automated checks passed. Candidate 1160 still needs a fresh score trial from each agent. The earlier trials apply only to the builds they tested.
+Sol beat the reference on all five visible examples, saving 37 to 52 bins. The limit is one win. The short solver scored 0.965151 in the two-CPU container and all eight automated checks passed, but the separate agent gate rules out promotion.
+
+| Visible example | Reference bins | Sol bins | Final displayed ratio | Single-category bins in reference |
+| --- | ---: | ---: | ---: | ---: |
+| v1 | 1689 | 1642 | 1.0286 | 251 |
+| v2 | 1709 | 1661 | 1.0289 | 269 |
+| v3 | 1736 | 1684 | 1.0309 | 330 |
+| v4 | 1691 | 1648 | 1.0261 | 249 |
+| v5 | 1691 | 1654 | 1.0224 | 222 |
+
+Each final displayed ratio identifies a unique integer bin count for Sol. Composer reached the 1,200-second limit without a complete visible check. The paired analyzer returned exit code 2. Composer's win count remains unknown. Both agents used the same task, each ran once and neither trial enters the main analysis.
 
 The generator draws 1,150 to 1,170 categories. The smaller item dimension ranges from 10 to 16 and the conflict probability between opposite category types is 0.66. The reference and short programs both use the group search described below. The host reachable mean was 0.964126.
 
@@ -98,3 +108,17 @@ The next screen compared 18-second and 100-second searches again. The Docker col
 | 1150 to 1170 | 0.66 | 10 | 931 to 933 | 0.969835 | 0.966045 |
 
 The first two settings exceeded 0.97 on the first seed. Of the two tested across all three seeds, 1160 left more room for the ratio to fall when the reference gets three 600-second searches. Its Docker comparisons ranged from 0.964484 to 0.966891. The official container result for 1160 appears above.
+
+## Testing split moves after 1160
+
+The search left 222 to 330 bins with one category on each visible example. It could exchange whole groups and redistribute items between two bins that already held the same category. It often left a group intact when it needed to split across two bins.
+
+The revised solver has two ways to split a group when a bin overflows. The first trades part of a group for a group in another bin. The second moves part directly into an unused category slot. Both versions started from the same saved 100-second development solutions and ran for 25,000 moves with seed 42. The table reports bin counts. The last column uses both moves together.
+
+| Development seed | Saved solution | First move only | Both moves |
+| --- | ---: | ---: | ---: |
+| 931 | 1738 | 1694 | 1673 |
+| 932 | 1723 | 1687 | 1666 |
+| 933 | 1745 | 1687 | 1665 |
+
+The task validator accepted all six results. With both moves, every bin used both category slots on these three seeds. These runs measure improvements to existing solutions. The timed comparisons start from scratch.
