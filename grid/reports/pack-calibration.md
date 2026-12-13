@@ -1,4 +1,4 @@
-# Pack calibration, 13 December 2026
+# Pack calibration, 13 and 14 December 2026
 
 The pilot is complete. The full study is at Task 6 of the [build plan](../PLAN.md). All eight tasks have draft sources. The grid has not been frozen or run. Do not count calibration trials in the study.
 
@@ -177,3 +177,16 @@ The solver and all generator parameters except the category range stayed fixed. 
 | 1430 to 1450 | 931 to 940 | 0.965172 | 0.949533 | 1.046069 |
 
 Both larger settings fell below 0.95 in both comparisons. The next full calibration uses 1440. Its Docker mean was also below 0.95, with scores ranging from 0.916121 to 0.969935. Its host mean was inside the band. This puts 1440 close to the lower limit in development and only 20 categories above the previous build, which exceeded the upper limit in the official gate.
+
+## Sensitivity to development seeds
+
+The table below reuses the saved 100-second solutions and short Docker grades. Each endpoint drops one development seed and averages the remaining scores. The last two columns score the cheap solvers independently on the same inputs.
+
+| Build | Seeds | Lowest mean | Highest mean | FFD | Category pairing |
+| --- | ---: | ---: | ---: | ---: | ---: |
+| 1420 | 3 | 0.970489 | 0.976146 | 0.722999 | 0.797026 |
+| 1440 | 10 | 0.947266 | 0.953245 | 0.723488 | 0.798634 |
+| 1480 | 5 | 0.930852 | 0.941035 | 0.721621 | 0.798336 |
+| 1510 | 5 | 0.933733 | 0.945068 | 0.722130 | 0.800666 |
+
+Neither cheap solver beat the longer search on any of the 23 development inputs. Dropping one seed never brought 1420 down to 0.97 or either larger build up to 0.95. The range for 1440 crosses 0.95. These ranges describe how much one observation can move the mean. They do not estimate the probability of passing the full gate.
