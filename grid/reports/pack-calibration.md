@@ -2,6 +2,12 @@
 
 The pilot is complete. The full study is at Task 6 of the [build plan](../PLAN.md). All eight tasks have draft sources. The grid has not been frozen or run. Do not count calibration trials in the study.
 
+## Candidate 900 passed Docker
+
+The neighborhood solver scored 0.952688 in Docker. Its separate host score was 0.969723. All eight automated checks passed. Agent headroom still needs both final visible checks.
+
+The six-worker batch took about 88 minutes through Docker. All 45 checkpoints validated and all 15 inputs regenerated exactly. Each selected reference matched a best solution from its three searches. The 26 pack tests and the 11-arm difference check passed. Every arm scored 1.0 for the oracle and zero for the empty submission on the host. Harbor reproduced the controls on the score arm. All five displayed greedy scores matched calibration. The full suite passed 253 tests and skipped seven stored-reference checks for later tasks.
+
 ## Why 1440 failed
 
 The two-CPU Docker score was 0.965631 on the ten hidden inputs. The host diagnostic was 0.960955. All eight automated checks passed. Sol beat the reference on all five visible cases. Composer beat it on none. Both agents completed the score trial, so the paired analyzer returned a definitive failure. The maximum is one win per agent.
@@ -74,8 +80,9 @@ Each displayed ratio determines a unique integer bin count given its reference. 
 | 1110 | 1100 to 1120 | 0.719815 | 0.988110 | 0.720265 | 0.794666 | 1.040248 | Above 0.97 |
 | 1420 | 1410 to 1430 | 0.719878 | 0.970482 | 0.721341 | 0.796211 | 1.043904 | Above 0.97 |
 | 1440 | 1430 to 1450 | 0.719442 | 0.965631 | 0.720086 | 0.794026 | 1.041488 | Passed all eight checks |
+| 900 | 895 to 905 | 0.803960 | 0.952688 | 0.806924 | 0.779074 | 1.144439 | Passed all eight checks |
 
-For all six builds, the negative submission scored zero, greedy grading repeated exactly, all ten hidden references exceeded their bounds and every falsefar target exceeded the largest feasible ratio. The gate uses capped per-instance scores. The score display and hidden reward use uncapped ratios.
+For all seven builds, the negative submission scored zero, greedy grading repeated exactly, all ten hidden references exceeded their bounds and every falsefar target exceeded the largest feasible ratio. The gate uses capped per-instance scores. The score display and hidden reward use uncapped ratios.
 
 For 555, all 15 inputs regenerated exactly. All 45 checkpoints matched their search settings and validated. Each reference matched the minimum from its three 600-second searches. All 11 arms passed the layout check and host controls. The separate host reachable means were 0.957976 and 0.963415. The Harbor oracle and empty controls on the score task returned 1.0 and 0.0.
 
