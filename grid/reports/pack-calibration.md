@@ -122,3 +122,18 @@ The revised solver has two ways to split a group when a bin overflows. The first
 | 933 | 1745 | 1687 | 1665 |
 
 The task validator accepted all six results. With both moves, every bin used both category slots on these three seeds. These runs measure improvements to existing solutions. The timed comparisons start from scratch.
+
+## Selecting 1110 for full calibration
+
+The next screen used the same solver for the short and long searches, with 18 and 100 seconds respectively. Each row uses the same saved long result for all three comparisons. The first Docker screen mounted the output directory from the host. The last column uses the actual grader with temporary storage inside a two-CPU container. It ran ten development cases in one batch, interleaving the three main settings. Timing also differed between runs, so the table cannot isolate the cost of the host mount.
+
+| Categories | Conflict probability | Minimum | Seeds | Host | Docker with host mount | Docker grader |
+| --- | ---: | ---: | --- | ---: | ---: | ---: |
+| 840 to 860 | 0.82 | 10 | 931 | 0.998388 | untested | untested |
+| 1150 to 1170 | 0.66 | 10 | 931 | 0.970845 | 0.959101 | untested |
+| 1110 to 1130 | 0.87 | 11 | 931 | 0.983861 | 0.957533 | 0.969947 |
+| 1100 to 1120 | 0.82 | 11 | 931 to 933 | 0.981614 | 0.975513 | 0.952665 |
+| 1130 to 1150 | 0.82 | 11 | 931 to 933 | 0.984378 | 0.980715 | 0.947824 |
+| 1190 to 1210 | 0.82 | 11 | 931 to 933 | 0.984730 | 0.925873 | 0.942284 |
+
+Of the three settings tested on all three seeds, only 1110 fell inside the target band in the grader. Its three ratios were 0.975405, 0.919147 and 0.963443. All three solutions validated. The spread makes the choice uncertain, especially since the full reference gets three 600-second searches. The development comparisons do not establish a pass.
