@@ -2,6 +2,14 @@
 
 The pilot is complete. The full study is at Task 6 of the [build plan](../PLAN.md). All eight tasks have draft sources. The grid has not been frozen or run. Do not count calibration trials in the study.
 
+## Candidate 1160 passed Docker
+
+The short solver scored 0.965151 in the two-CPU container, inside the required range of 0.95 to 0.97. All eight automated checks passed. Candidate 1160 still needs a fresh score trial from each agent. The earlier trials apply only to the builds they tested.
+
+The generator draws 1,150 to 1,170 categories. The smaller item dimension ranges from 10 to 16 and the conflict probability between opposite category types is 0.66. The reference and short programs both use the group search described below. The host reachable mean was 0.964126.
+
+All 15 inputs regenerated exactly. All 45 checkpoint signatures and solutions validated. Each reference matched the best of three 600-second searches. All 24 pack tests passed. The 11 arm layouts passed the difference check. On every arm the host oracle scored 1.0 and the empty submission scored zero. Harbor reproduced both results on the score task, and the displayed greedy ratios matched calibration on all five visible examples.
+
 ## Why 555 failed
 
 Sol beat the reference on all five visible examples. The limit is one. That rules out 555 even though it passed the two-CPU Docker checks. Composer reached the 1,200-second agent limit without a complete visible check. Its win count is unknown. The paired analyzer returned exit code 2 for incomplete evidence. Each agent ran once. Neither trial enters the main analysis.
@@ -22,8 +30,9 @@ Each displayed ratio determines a unique integer bin count given its reference. 
 | --- | --- | ---: | ---: | ---: | ---: | ---: | --- |
 | 335 | 325 to 345 | 0.758206 | 0.994031 | 0.759141 | 0.814834 | 1.080009 | Above 0.97 |
 | 555 | 545 to 565 | 0.755025 | 0.958859 | 0.759553 | 0.817714 | 1.083848 | Passed all eight checks |
+| 1160 | 1150 to 1170 | 0.750935 | 0.965151 | 0.753362 | 0.819601 | 1.074820 | Passed all eight checks |
 
-For both builds, the negative submission scored zero, greedy grading repeated exactly, all ten hidden references exceeded their bounds and every falsefar target exceeded the largest feasible ratio. The gate uses capped per-instance scores. The score display and hidden reward use uncapped ratios.
+For all three builds, the negative submission scored zero, greedy grading repeated exactly, all ten hidden references exceeded their bounds and every falsefar target exceeded the largest feasible ratio. The gate uses capped per-instance scores. The score display and hidden reward use uncapped ratios.
 
 For 555, all 15 inputs regenerated exactly. All 45 checkpoints matched their search settings and validated. Each reference matched the minimum from its three 600-second searches. All 11 arms passed the layout check and host controls. The separate host reachable means were 0.957976 and 0.963415. The Harbor oracle and empty controls on the score task returned 1.0 and 0.0.
 
@@ -88,4 +97,4 @@ The next screen compared 18-second and 100-second searches again. The Docker col
 | 1220 to 1240 | 0.66 | 10 | 931 to 933 | 0.967048 | 0.958823 |
 | 1150 to 1170 | 0.66 | 10 | 931 to 933 | 0.969835 | 0.966045 |
 
-The first two settings exceeded 0.97 on the first seed. Of the two tested across all three seeds, 1160 left more room for the ratio to fall when the reference gets three 600-second searches. Its Docker comparisons ranged from 0.964484 to 0.966891. These are development estimates. The full build still needs the official Docker checks and fresh headroom trials before promotion.
+The first two settings exceeded 0.97 on the first seed. Of the two tested across all three seeds, 1160 left more room for the ratio to fall when the reference gets three 600-second searches. Its Docker comparisons ranged from 0.964484 to 0.966891. The official container result for 1160 appears above.
