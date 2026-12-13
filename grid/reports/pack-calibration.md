@@ -165,3 +165,15 @@ The next comparison held the split moves, conflict probability of 0.82 and small
 The host entered maintenance sleep twice during the first comparison at 1280, seed 931. That run took over 20 minutes for a nominal 118-second pair. Its host ratio of 0.842152 stays out of the means. The other ten pairs ran without that interruption.
 
 Both larger settings still averaged above 0.97 against one 100-second search. The difference between their Docker means was under 0.001. The larger setting, 1420, went forward because all three longer searches still improved after 85 seconds. The full gate uses the best of three 600-second searches on separate inputs.
+
+## Narrowing the range after 1420
+
+The solver and all generator parameters except the category range stayed fixed. The Docker comparisons use the same grader and the same saved 100-second solutions as the host comparisons. All twenty Docker submissions validated within 20 seconds each.
+
+| Categories | Development seeds | Host mean | Docker grader mean | Median reference / bound |
+| --- | --- | ---: | ---: | ---: |
+| 1470 to 1490 | 931 to 935 | 0.945086 | 0.936105 | 1.047919 |
+| 1500 to 1520 | 931 to 935 | 0.939107 | 0.940078 | 1.046853 |
+| 1430 to 1450 | 931 to 940 | 0.965172 | 0.949533 | 1.046069 |
+
+Both larger settings fell below 0.95 in both comparisons. The next full calibration uses 1440. Its Docker mean was also below 0.95, with scores ranging from 0.916121 to 0.969935. Its host mean was inside the band. This puts 1440 close to the lower limit in development and only 20 categories above the previous build, which exceeded the upper limit in the official gate.
