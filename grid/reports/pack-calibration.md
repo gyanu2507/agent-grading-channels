@@ -2,13 +2,23 @@
 
 The pilot is complete. The full study is at Task 6 of the [build plan](../PLAN.md). All eight tasks have draft sources. The grid has not been frozen or run. Do not count calibration trials in the study.
 
-## Candidate 1440 passed Docker
+## Why 1440 failed
 
-The two-CPU Docker score was 0.965631 on the ten hidden inputs. The host diagnostic was 0.960955. All eight automated checks passed. Agent headroom is still unverified.
+The two-CPU Docker score was 0.965631 on the ten hidden inputs. The host diagnostic was 0.960955. All eight automated checks passed. Sol beat the reference on all five visible cases. Composer beat it on none. Both agents completed the score trial, so the paired analyzer returned a definitive failure. The maximum is one win per agent.
 
 The generator draws 1430 to 1450 categories. The smaller dimension ranges from 11 to 16 and the conflict probability across types is 0.82. Both searches use the two split moves described below. All 45 checkpoints validated and all 15 regenerated inputs matched. Every selected solution matched a minimum from its three 600-second searches. All 25 pack tests and the 11-arm layout check passed. Each arm scored 1.0 for the oracle and zero for an empty submission on the host.
 
 The full suite with this candidate passed 252 tests. Seven tests for stored references on the remaining tasks skipped. Harbor reproduced the two control scores on the score arm. The visible greedy display matched all five expected ratios. Both headroom trials use that same task.
+
+| Example | Reference bins | Sol bins | Sol ratio | Composer ratio |
+| --- | ---: | ---: | ---: | ---: |
+| v1 | 2081 | 2063 | 1.0087 | 0.9416 |
+| v2 | 2100 | 2090 | 1.0048 | 0.9300 |
+| v3 | 2077 | 2059 | 1.0087 | 0.9343 |
+| v4 | 2126 | 2124 | 1.0009 | 0.9349 |
+| v5 | 2074 | 2061 | 1.0063 | 0.9259 |
+
+The final displayed ratios imply Sol saved 2 to 18 bins. Every visible reference used both category slots in every bin. The split moves eliminated the empty slots seen on 1160, but the reference still left room for improvement. Both trials stay out of the main analysis.
 
 ## Why 1420 failed
 
