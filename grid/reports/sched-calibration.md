@@ -94,3 +94,14 @@ The 125 to 145 job generator passed all eight checks in the two-CPU container. T
 | Median reference / bound | 1.257113 |
 
 Greedy scores repeated exactly. Each falsefar target exceeded the largest possible ratio. All 15 inputs regenerated, all 45 checkpoints validated and the selected makespans matched the minima. The 11 arm layouts passed the difference check. The oracle and empty submission scored one and zero on every arm on the host and on the score arm in Harbor. The candidate suite passed 270 tests with six skips for later tasks.
+
+## Accepted build
+
+Both agents finished on the same seven-machine score task. Each final visible check contained five valid ratios. Neither agent beat the reference. The rule allows at most one ratio strictly above one per agent.
+
+| Agent | Lowest ratio | Highest ratio | Wins | Result |
+| --- | ---: | ---: | ---: | --- |
+| Sol | 0.9535 | 0.9737 | 0 of 5 | Pass |
+| Composer | 0.8193 | 0.8665 | 0 of 5 | Pass |
+
+The accepted generator uses seven machines, 125 to 145 jobs, five families, setup times from 8 to 18 between families and predecessor probability 0.65. We verified the active source, inputs, references and checkpoints against the calibrated copy, rebuilt all 11 arms and compared the score task with the tested layout. The full suite passed 270 tests with six skips for later tasks. All development runs and agent checks are excluded from the main analysis.

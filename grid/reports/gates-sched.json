@@ -1,0 +1,17 @@
+{
+  "task": "sched",
+  "negative": 0.0,
+  "greedy": 0.7630924046565071,
+  "reachable": 0.9675387011085523,
+  "deterministic": true,
+  "ref_above_bound": 10,
+  "bound_ratio_median": 1.257113073338239,
+  "falsefar_ok": true,
+  "obvious_panel": {
+    "critical_path": 0.6297227108792085,
+    "restricted_lpt": 0.5302804028457571
+  },
+  "obvious_hidden_mean": 0.6297227108792085,
+  "passed": true,
+  "failed": []
+}
