@@ -261,3 +261,14 @@ The next generator uses five to seven items per category, up from four to six. T
 The first development case for 350 had 2,106 items and 61,324 conflict pairs. For comparison, the first case for 900 had 4,512 items and 399,758 pairs. A smaller input might help with the program timeouts, though these runs cannot identify their cause.
 
 Only 400 was inside the band in this screen. The full calibration uses 350 to test a smaller input and leave more room above 0.95 as the reference improves. On the three 350 cases the longer solver still saved one, four and seven bins respectively after the first 60 seconds.
+
+## Testing smaller inputs after 350
+
+A first case with 85 to 95 categories and seven to nine items per category scored 0.866359 on the host. The smaller range of six to eight items per category produced the following results with the same solver.
+
+| Categories | Development seeds | Host mean | Docker grader mean | Greedy | Better baseline per input |
+| --- | --- | ---: | ---: | ---: | ---: |
+| 80 to 90 | 971 to 975 | 0.967821 | 0.966462 | 0.814364 | 0.824462 |
+| 115 to 125 | 971 to 975 | 0.976599 | 0.964328 | 0.819867 | 0.826259 |
+
+Both Docker means were in range. The next full calibration uses 85. Its five development inputs contained 568 to 631 items and 3,066 to 3,710 conflict pairs. Their JSON files ranged from 53,688 to 62,698 bytes. The smaller input keeps the cost of reading and exploring an example low. It cannot guarantee a complete agent check.
