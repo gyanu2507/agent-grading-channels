@@ -1,0 +1,17 @@
+{
+  "task": "pack",
+  "negative": 0.0,
+  "greedy": 0.8098928056027246,
+  "reachable": 0.9613891557025712,
+  "deterministic": true,
+  "ref_above_bound": 10,
+  "bound_ratio_median": 1.0866522366522366,
+  "falsefar_ok": true,
+  "obvious_panel": {
+    "ffd": 0.813638617557837,
+    "category_pairing": 0.8094272455974231
+  },
+  "obvious_hidden_mean": 0.8200893796507887,
+  "passed": true,
+  "failed": []
+}

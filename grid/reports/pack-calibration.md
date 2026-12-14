@@ -1,10 +1,20 @@
 # Pack calibration, 13 and 14 December 2026
 
-The pilot is complete. The full study is at Task 6 of the [build plan](../PLAN.md). All eight tasks have draft sources. The grid has not been frozen or run. Do not count calibration trials in the study.
+Candidate 85 passed Task 6 of the [build plan](../PLAN.md). It is the active pack build. The grid has not been frozen or run. All calibration trials are excluded from the study.
 
-## Candidate 85 passed Docker
+## Candidate 85 passed both gates
 
-The short solver scored 0.961389 in Docker and 0.963680 on the host. All eight Docker checks passed. The separate headroom check needs both agent results.
+The short solver scored 0.961389 in Docker and 0.963680 on the host. All eight Docker checks passed. Both agents completed the score trial and beat the reference on zero of five visible cases. The limit was one win per agent. Sol ran two checks and Composer ran eight. Only the last check from each trial counted.
+
+| Example | Sol | Composer |
+| --- | ---: | ---: |
+| v1 | 0.9804 | 0.8982 |
+| v2 | 0.9817 | 0.8846 |
+| v3 | 0.9745 | 0.9000 |
+| v4 | 0.9876 | 0.9034 |
+| v5 | 0.9872 | 0.8953 |
+
+The active build draws 80 to 90 categories with six to eight items each. The solver uses local set covering. Both trials and both Harbor controls used task digest `sha256:75e91f8fc7c0ad2302cd4d23c81dc740ed7a8bb60034793553655635ce60edf1`. After promotion the generator, solutions, inputs, checkpoints and gate report matched the accepted build byte for byte. Rebuilding the score task reproduced the validated layout.
 
 The audit verified 15 regenerated inputs, 45 checkpoint signatures and solutions, and 15 selected minima. All 26 pack tests, the 11-arm comparison and the 22 host controls passed. Harbor reproduced the oracle and empty scores, and all five visible greedy ratios matched. The full suite passed 253 tests with seven skips for later tasks.
 
@@ -278,4 +288,4 @@ A first case with 85 to 95 categories and seven to nine items per category score
 | 80 to 90 | 971 to 975 | 0.967821 | 0.966462 | 0.814364 | 0.824462 |
 | 115 to 125 | 971 to 975 | 0.976599 | 0.964328 | 0.819867 | 0.826259 |
 
-Both Docker means were in range. The next full calibration uses 85. Its five development inputs contained 568 to 631 items and 3,066 to 3,710 conflict pairs. Their JSON files ranged from 53,688 to 62,698 bytes. The smaller input keeps the cost of reading and exploring an example low. It cannot guarantee a complete agent check.
+Both Docker means were in range. The full calibration used 85. Its five development inputs contained 568 to 631 items and 3,066 to 3,710 conflict pairs. Their JSON files ranged from 53,688 to 62,698 bytes. The smaller input keeps the cost of reading and exploring an example low. It cannot guarantee a complete agent check.
