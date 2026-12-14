@@ -50,3 +50,31 @@ We compared two generators on development seeds, with 18 seconds for the short r
 | 100 to 120 | 6 | 14 to 24 | 0.40 | 981 to 984 | 0.990016 | 0.981389 | 0.809888 | 0.580649 |
 
 All ten Docker runs finished in 17.24 to 17.38 seconds. Dropping any one seed put the six-machine Docker mean between 0.976844 and 0.984445. Both means exceed the calibration band at this search budget. The six-machine generator goes to full calibration because it has the larger gap and the best of three 600-second searches may lower the ratio further.
+
+## Six-machine calibration
+
+The short solver scored 0.972497 in Docker, above the 0.97 limit. This build failed the headroom check. The other seven gates passed. We kept this build separate and ran no agent trials on it.
+
+| Measure | Docker result |
+| --- | ---: |
+| Greedy | 0.777256 |
+| Short solver | 0.972497 |
+| Critical path | 0.593493 |
+| Fewest eligible machines first | 0.541307 |
+| Negative submission | 0 |
+| References above lower bound | 10 of 10 |
+| Median reference / bound | 1.268855 |
+
+The host diagnostic was 0.980695. All 45 checkpoints, 15 inputs, 15 selected minima and 11 arm layouts verified. All 24 scheduling tests passed.
+
+## Seven-machine comparison
+
+The next screen tested three job ranges between the previous two builds. The solver and time budgets stayed fixed. All ten short runs finished in 17.24 to 17.39 seconds in Docker.
+
+| Jobs | Setup range | Predecessor probability | Seeds | Host | Docker | Greedy | Better simple rule |
+| --- | --- | ---: | --- | ---: | ---: | ---: | ---: |
+| 115 to 135 | 11 to 21 | 0.60 | 981 to 983 | 0.991992 | 0.994791 | 0.745973 | 0.650738 |
+| 120 to 140 | 15 to 25 | 0.55 | 981 to 983 | 0.998219 | 0.985044 | 0.741762 | 0.634384 |
+| 125 to 145 | 8 to 18 | 0.65 | 981 to 984 | 0.982930 | 0.972720 | 0.755678 | 0.643076 |
+
+The 125 to 145 range gave the largest gap between the two search budgets. Leaving out any one case gave a Docker mean from 0.968652 to 0.978189. We selected this range for full calibration. The small samples and simultaneous changes to setup and precedence prevent attributing the difference to any one factor.
