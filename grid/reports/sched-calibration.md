@@ -78,3 +78,19 @@ The next screen tested three job ranges between the previous two builds. The sol
 | 125 to 145 | 8 to 18 | 0.65 | 981 to 984 | 0.982930 | 0.972720 | 0.755678 | 0.643076 |
 
 The 125 to 145 range gave the largest gap between the two search budgets. Leaving out any one case gave a Docker mean from 0.968652 to 0.978189. We selected this range for full calibration. The small samples and simultaneous changes to setup and precedence prevent attributing the difference to any one factor.
+
+## Seven-machine calibration
+
+The 125 to 145 job generator passed all eight checks in the two-CPU container. The host diagnostic was 0.973989. The table gives the Docker results on ten hidden instances.
+
+| Measure | Docker result |
+| --- | ---: |
+| Greedy | 0.763092 |
+| Short solver | 0.967539 |
+| Critical path | 0.629723 |
+| Fewest eligible machines first | 0.530280 |
+| Negative submission | 0 |
+| References above lower bound | 10 of 10 |
+| Median reference / bound | 1.257113 |
+
+Greedy scores repeated exactly. Each falsefar target exceeded the largest possible ratio. All 15 inputs regenerated, all 45 checkpoints validated and the selected makespans matched the minima. The 11 arm layouts passed the difference check. The oracle and empty submission scored one and zero on every arm on the host and on the score arm in Harbor. The candidate suite passed 270 tests with six skips for later tasks.
