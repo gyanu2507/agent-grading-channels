@@ -2,9 +2,11 @@
 
 The pilot is complete. The full study is at Task 6 of the [build plan](../PLAN.md). All eight tasks have draft sources. The grid has not been frozen or run. Do not count calibration trials in the study.
 
-## Candidate 350 passed Docker
+## Why 350 could not advance
 
-The short solver scored 0.959966 in the two-CPU Docker gate. Its host diagnostic was 0.970725. All eight Docker checks passed. The agent check is pending.
+The short solver scored 0.959966 in the two-CPU Docker gate. Its host diagnostic was 0.970725. All eight Docker checks passed. Sol passed its individual check with five valid scores of 0.9748, 0.9752, 0.9805, 0.9738 and 0.9721. None exceeded 1.0.
+
+Composer reached 1,200 seconds with no visible check. The analyzer returned exit code 2. This differs from 900, where the agent ran the checker but its program repeatedly exceeded the per-instance limit. The smaller input did not produce usable evidence for the paired gate. Neither trial was repeated or included in the main analysis.
 
 All 15 inputs regenerated and all 45 checkpoint signatures and solutions validated. Each selected reference matched the best of its three searches. All 26 pack tests and the comparison across 11 arms passed. Every arm scored 1.0 for the oracle and zero for the empty submission on the host. Harbor reproduced both controls on the score arm. All five displayed greedy ratios matched. The full suite passed 253 tests, with seven skips for later tasks.
 
