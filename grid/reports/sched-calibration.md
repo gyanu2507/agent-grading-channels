@@ -30,4 +30,23 @@ All eight checks passed in the two-CPU container. The short solver scored 0.9675
 
 Greedy grading repeated exactly. Each falsefar target exceeded the largest possible ratio. All 15 inputs regenerated and all 45 checkpoints validated. Each selected solution matched the best makespan from the three long searches.
 
-The 24 scheduling tests and the difference check for 11 arms passed. Both controls passed on every arm on the host. Harbor scored the oracle at 1.0 and the empty submission at zero on the score task. The five displayed greedy ratios matched calibration. The candidate suite passed 270 tests with six skips for later tasks. The agent gate is pending.
+The 24 scheduling tests and the difference check for 11 arms passed. Both controls passed on every arm on the host. Harbor scored the oracle at 1.0 and the empty submission at zero on the score task. The five displayed greedy ratios matched calibration. The candidate suite passed 270 tests with six skips for later tasks.
+
+## First agent check
+
+Sol returned five valid visible ratios from 0.9344 to 0.9490. None exceeded one. Composer reached the 20-minute limit with an incomplete final check. The analyzer rejected the pair. We kept the build out of the grid and excluded both trials from the study.
+
+The verifier also recorded five program timeouts out of ten for Composer. The other five programs finished in 18.85 to 19.32 seconds. These measurements help diagnose runtime, but only the final visible check determines agent headroom.
+
+The next comparison reduces the number of jobs to 90 to 110 and the number of machines to five. Each job still has two to five eligible machines. Setup times between families rise from 6 to 16 units to a range of 11 to 21 units. The probability of adding predecessors falls from 0.60 to 0.55. This keeps the average load near 20 jobs per machine while reducing the number of jobs a solver must scan. A smaller input may still time out if the solver budgets nearly 20 seconds per run.
+
+## Smaller development instances
+
+We compared two generators on development seeds, with 18 seconds for the short run and 100 seconds for the longer search. Docker used the two-CPU grader. The table reports uncapped host ratios and capped Docker calibration scores. The greedy and simple-rule columns compare each approach with the 100-second result.
+
+| Jobs | Machines | Setup range | Predecessor probability | Seeds | Host | Docker | Greedy | Better simple rule |
+| --- | ---: | --- | ---: | --- | ---: | ---: | ---: | ---: |
+| 90 to 110 | 5 | 11 to 21 | 0.55 | 981 to 986 | 0.992181 | 0.993722 | 0.789447 | 0.612508 |
+| 100 to 120 | 6 | 14 to 24 | 0.40 | 981 to 984 | 0.990016 | 0.981389 | 0.809888 | 0.580649 |
+
+All ten Docker runs finished in 17.24 to 17.38 seconds. Dropping any one seed put the six-machine Docker mean between 0.976844 and 0.984445. Both means exceed the calibration band at this search budget. The six-machine generator goes to full calibration because it has the larger gap and the best of three 600-second searches may lower the ratio further.
