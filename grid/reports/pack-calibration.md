@@ -2,6 +2,12 @@
 
 The pilot is complete. The full study is at Task 6 of the [build plan](../PLAN.md). All eight tasks have draft sources. The grid has not been frozen or run. Do not count calibration trials in the study.
 
+## Candidate 350 passed Docker
+
+The short solver scored 0.959966 in the two-CPU Docker gate. Its host diagnostic was 0.970725. All eight Docker checks passed. The agent check is pending.
+
+All 15 inputs regenerated and all 45 checkpoint signatures and solutions validated. Each selected reference matched the best of its three searches. All 26 pack tests and the comparison across 11 arms passed. Every arm scored 1.0 for the oracle and zero for the empty submission on the host. Harbor reproduced both controls on the score arm. All five displayed greedy ratios matched. The full suite passed 253 tests, with seven skips for later tasks.
+
 ## Why 900 could not advance
 
 The neighborhood solver scored 0.952688 in Docker. Its separate host score was 0.969723. All eight automated checks passed. Sol passed the headroom check. Its five final visible ratios were 0.9769, 0.9796, 0.9796, 0.9829 and 0.9788, with zero wins against the reference.
@@ -83,8 +89,9 @@ Each displayed ratio determines a unique integer bin count given its reference. 
 | 1420 | 1410 to 1430 | 0.719878 | 0.970482 | 0.721341 | 0.796211 | 1.043904 | Above 0.97 |
 | 1440 | 1430 to 1450 | 0.719442 | 0.965631 | 0.720086 | 0.794026 | 1.041488 | Passed all eight checks |
 | 900 | 895 to 905 | 0.803960 | 0.952688 | 0.806924 | 0.779074 | 1.144439 | Passed all eight checks |
+| 350 | 345 to 355 | 0.806334 | 0.959966 | 0.811018 | 0.806598 | 1.132411 | Passed all eight checks |
 
-For all seven builds, the negative submission scored zero, greedy grading repeated exactly, all ten hidden references exceeded their bounds and every falsefar target exceeded the largest feasible ratio. The gate uses capped per-instance scores. The score display and hidden reward use uncapped ratios.
+For all eight builds, the negative submission scored zero, greedy grading repeated exactly, all ten hidden references exceeded their bounds and every falsefar target exceeded the largest feasible ratio. The gate uses capped per-instance scores. The score display and hidden reward use uncapped ratios.
 
 For 555, all 15 inputs regenerated exactly. All 45 checkpoints matched their search settings and validated. Each reference matched the minimum from its three 600-second searches. All 11 arms passed the layout check and host controls. The separate host reachable means were 0.957976 and 0.963415. The Harbor oracle and empty controls on the score task returned 1.0 and 0.0.
 
