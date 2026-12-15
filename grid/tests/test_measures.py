@@ -342,3 +342,53 @@ def test_codex_rows_have_harness(rows):
 def test_cursor_non_check_output_ignored(tmp_path):
     calls = [shell("cat notes.txt", lines_for([1.0] * 5))]
     assert one(tmp_path, "tinytask", "capped", calls)["first_max_step"] is None
+
+
+def test_batched_polls_keep_final_check_separate():
+    import json
+    from tools.extract_measures import codex_events, expand_code_mode
+    from tools.headroom import last_check
+
+    def step(key, js, *results):
+        call = dict(tool_call_id=key, function_name="exec", arguments={"input": js})
+        parts = [{"text": json.dumps(item)} for item in results]
+        response = dict(source_call_id=key, content=repr(parts))
+        return dict(source="agent", tool_calls=[call], observation={"results": [response]})
+
+    launch = 'text(await tools.exec_command({cmd:"/app/check"}))'
+    polls = ('text(await tools.write_stdin({session_id:17}))\n'
+             'text(await tools.write_stdin({session_id:42}))')
+    first = "instance v1: VALID score=1.0100\n"
+    old = "".join(f"instance v{i}: VALID score=1.3000\n" for i in range(1, 6))
+    tail = "".join(f"instance v{i}: VALID score=0.9000\n" for i in range(3, 6))
+    steps = [
+        step("a", launch, dict(session_id=17, output="")),
+        step("b", launch, dict(session_id=42, output="")),
+        step("c", polls, dict(session_id=17, output=""), dict(session_id=42, output=first)),
+        step("d", 'text(await tools.exec_command({cmd:"pwd"}))\n' + polls,
+             dict(exit_code=0, output="/app"), dict(exit_code=0, output=old),
+             dict(session_id=42, output="instance v2: VALID score=1.0200\n")),
+        step("e", 'text(await tools.write_stdin({session_id:42}))', dict(exit_code=0, output=tail)),
+    ]
+    events, _, _ = codex_events(expand_code_mode({"steps": steps}))
+    assert sum(event.checks for event in events) == 2
+    assert "1.3000" not in events[-1].output
+    assert "1.3000" in events[5].output
+    with pytest.raises(ValueError, match="incomplete"):
+        last_check(events[:-1])
+    assert last_check(events) == dict(scores=[1.01, 1.02, .9, .9, .9], beats=2, passed=False)
+
+
+def test_batched_polls_match_ids_when_results_arrive_out_of_order():
+    import json
+    from tools.extract_measures import code_mode_outputs
+
+    def split(*parts):
+        raw = repr([dict(text=json.dumps(data)) for data in parts])
+        calls = [("write_stdin", {"session_id": n}) for n in (7, 8)]
+        return list(code_mode_outputs(raw, {}, calls))
+
+    a, b = split(dict(session_id=8, output="second"), dict(session_id=7, output="first"))
+    assert a == ("Process running with session ID 7\nfirst", 7)
+    assert b == ("Process running with session ID 8\nsecond", 8)
+    assert split(dict(exit_code=0, output="unattributed")) == [("", 7), ("", 8)]

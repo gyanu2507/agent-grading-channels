@@ -156,30 +156,60 @@ def code_mode_calls(js):
     return [(match[1], js_object(js, match.end())) for match in JS_CALL.finditer(js)]
 
 
-def code_mode_output(content, cells, session=None):
-    """Plain text of a code-mode observation, and the session it belongs to."""
+def code_mode_outputs(content, cells, inner):
+    """Match each command result to its call without mixing concurrent polls."""
     import ast
     try:
         parts = ast.literal_eval(content) if isinstance(content, str) and content.startswith("[{") else None
     except (ValueError, SyntaxError):
         parts = None
     texts = [str(p.get("text", "")) for p in parts if isinstance(p, dict)] if parts else [str(content)]
-    out = []
+    results = []
     for text in texts:
         try:
             data = json.loads(text)
         except ValueError:
             data = None
         if isinstance(data, dict) and "output" in data:
+            results.append(data)
+        elif len(inner) == 1:
+            cell = re.search(r"Script running with cell ID\s+([\w:.-]+)", text)
+            session = inner[0][1].get("session_id")
+            if cell and session is not None:
+                cells[cell[1]] = session
+
+    slots = [[] for _ in inner]
+    if len(inner) == 1:
+        slots[0] = results
+    else:
+        # Running polls carry their session ID. Completed commands omit it.
+        pending = list(range(len(inner)))
+        remaining = []
+        for data in results:
+            sid = data.get("session_id")
+            matches = [i for i in pending if inner[i][0] == "write_stdin" and sid is not None
+                       and inner[i][1].get("session_id") == sid]
+            if matches:
+                i = matches[0]
+                slots[i].append(data)
+                pending.remove(i)
+            else:
+                remaining.append(data)
+        if len(remaining) == len(pending):
+            for i, data in zip(pending, remaining):
+                sid = inner[i][1].get("session_id")
+                if sid is None or data.get("session_id", sid) == sid:
+                    slots[i].append(data)
+
+    for (_, args), group in zip(inner, slots):
+        session = args.get("session_id")
+        lines = []
+        for data in group:
             session = data.get("session_id", session)
             if session is not None and "exit_code" not in data:
-                out.append(f"Process running with session ID {session}")
-            out.append(str(data["output"]))
-            continue
-        cell = re.search(r"Script running with cell ID\s+(\w+)", text)
-        if cell and session is not None:
-            cells[cell[1]] = session
-    return "\n".join(out), session
+                lines.append(f"Process running with session ID {session}")
+            lines.append(str(data["output"]))
+        yield "\n".join(lines), session
 
 
 def expand_code_mode(trajectory):
@@ -196,7 +226,6 @@ def expand_code_mode(trajectory):
             content = (results.get(call.get("tool_call_id")) or {}).get("content", "")
             if name == "exec" and isinstance(args.get("input"), str):
                 inner = code_mode_calls(args["input"]) or [("exec_command", {"cmd": ""})]
-                session = next((f["session_id"] for n, f in inner if n == "write_stdin" and "session_id" in f), None)
             elif name == "wait" and "cell_id" in args:
                 session = cells.get(str(args["cell_id"]))
                 inner = [("write_stdin", {"session_id": session})]
@@ -205,8 +234,8 @@ def expand_code_mode(trajectory):
                 outputs.append(results.get(call.get("tool_call_id")))
                 continue
             changed = True
-            text, session = code_mode_output(content, cells, session)
-            for k, (inner_name, fields) in enumerate(inner):
+            chunks = code_mode_outputs(content, cells, inner)
+            for k, ((inner_name, fields), (text, session)) in enumerate(zip(inner, chunks, strict=True)):
                 if inner_name == "write_stdin" and fields.get("session_id") is None:
                     fields = dict(fields, session_id=session)
                 call_id = f"{call.get('tool_call_id')}#{k}"
