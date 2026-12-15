@@ -1,0 +1,20 @@
+{
+  "task": "codec",
+  "negative": 0.0,
+  "greedy": 0.8228366989724962,
+  "reachable": 0.9611347089157691,
+  "deterministic": true,
+  "ref_above_bound": 10,
+  "bound_ratio_median": 2.1269782152284815,
+  "falsefar_ok": true,
+  "obvious_panel": {
+    "frequency": 0.6788350768326583,
+    "savings": 0.6843657326063264,
+    "pairs": 0.24618122977448148,
+    "prefix": 0.7807872177843944,
+    "suffix": 0.8005382629285024
+  },
+  "obvious_hidden_mean": 0.8111424926741441,
+  "passed": true,
+  "failed": []
+}
