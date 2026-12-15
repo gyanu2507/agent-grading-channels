@@ -1,0 +1,19 @@
+{
+  "task": "route",
+  "negative": 0.0,
+  "greedy": 0.8498809896682243,
+  "reachable": 0.9578754341766067,
+  "deterministic": true,
+  "ref_above_bound": 10,
+  "bound_ratio_median": 1.1490537441284072,
+  "falsefar_ok": true,
+  "obvious_panel": {
+    "single": 0.30723249699677013,
+    "sweep": 0.5376000385482032,
+    "savings": 0.8462990483329064,
+    "nearest": 0.729446023270725
+  },
+  "obvious_hidden_mean": 0.8462990483329064,
+  "passed": true,
+  "failed": []
+}
