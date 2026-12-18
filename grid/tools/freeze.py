@@ -32,7 +32,7 @@ def changed(before, after):
 def report(root, parts, date):
     lines = [f"# Grid freeze, {date}", "",
              "Every file below is frozen. Changing one needs a new freeze report and a note in DESIGN.md.",
-             "Hidden instances and references are listed by hash only until the grid runs end.", "",
+             "Hidden instances and references are listed by hash only.", "",
              "## Gates", "", "| Task | Result | Greedy | Reachable | Obvious | Bound ratio median | Above bound |",
              "| --- | --- | --- | --- | --- | --- | --- |"]
     for path in sorted((root / "reports").glob("gates-*.json")):
