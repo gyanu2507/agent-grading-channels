@@ -1,0 +1,19 @@
+{
+  "task": "replay",
+  "negative": 0.0,
+  "greedy": 0.8146208339888318,
+  "reachable": 0.9571228542361443,
+  "deterministic": true,
+  "ref_above_bound": 10,
+  "bound_ratio_median": 1.4831208257437765,
+  "falsefar_ok": true,
+  "obvious_panel": {
+    "skip": 0.5531874407788583,
+    "drop_largest": 0.60663818734189,
+    "freeze": 0.1523507803487706,
+    "cancel": 0.6132228737771501
+  },
+  "obvious_hidden_mean": 0.6165340137895318,
+  "passed": true,
+  "failed": []
+}
