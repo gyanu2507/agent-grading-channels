@@ -1,0 +1,19 @@
+{
+  "task": "fit",
+  "negative": 0.0,
+  "greedy": 0.764714988418037,
+  "reachable": 0.9600706894338669,
+  "deterministic": true,
+  "ref_above_bound": 10,
+  "bound_ratio_median": 1.43700327255727,
+  "falsefar_ok": true,
+  "obvious_panel": {
+    "initial": 0.764714988418037,
+    "unshifted": 0.2853664331380686,
+    "correlation": 0.4243101368655043,
+    "descent": 0.7580985568818908
+  },
+  "obvious_hidden_mean": 0.7998541544184431,
+  "passed": true,
+  "failed": []
+}
