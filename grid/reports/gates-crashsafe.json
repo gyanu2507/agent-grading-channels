@@ -1,0 +1,20 @@
+{
+  "task": "crashsafe",
+  "negative": 0.0,
+  "greedy": 0.7235752677422856,
+  "reachable": 0.9552053629444917,
+  "deterministic": true,
+  "ref_above_bound": 10,
+  "bound_ratio_median": 1.3063432420213985,
+  "falsefar_ok": true,
+  "obvious_panel": {
+    "every_write": 0.10065592893993958,
+    "rotation": 0.48407618596552515,
+    "largest": 0.5269290859737458,
+    "density": 0.5617431381713703,
+    "depth": 0.6943119131128815
+  },
+  "obvious_hidden_mean": 0.6943119131128815,
+  "passed": true,
+  "failed": []
+}
