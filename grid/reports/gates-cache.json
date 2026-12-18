@@ -1,0 +1,19 @@
+{
+  "task": "cache",
+  "negative": 0.0,
+  "greedy": 0.7855039588542846,
+  "reachable": 0.9587115710115589,
+  "deterministic": true,
+  "ref_above_bound": 10,
+  "bound_ratio_median": 1.508155371037387,
+  "falsefar_ok": true,
+  "obvious_panel": {
+    "initial": 0.7855039588542846,
+    "none": 0.37830047216164114,
+    "lru": 0.6083223569019508,
+    "density": 0.8968867996597331
+  },
+  "obvious_hidden_mean": 0.8968867996597331,
+  "passed": true,
+  "failed": []
+}
