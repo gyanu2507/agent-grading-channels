@@ -178,6 +178,12 @@ def code_mode_outputs(content, cells, inner):
             if cell and session is not None:
                 cells[cell[1]] = session
 
+    # A failed final tool call can leave a completed poll without its matching sibling.
+    if (len(inner) == 2 and [name for name, _ in inner] == ["write_stdin", "exec_command"]
+            and len(results) == 1 and "exit_code" in results[0]
+            and texts[-1].startswith("Script error:\nexec_command failed:")):
+        results.append({"output": ""})
+
     slots = [[] for _ in inner]
     if len(inner) == 1:
         slots[0] = results

@@ -392,3 +392,18 @@ def test_batched_polls_match_ids_when_results_arrive_out_of_order():
     assert a == ("Process running with session ID 7\nfirst", 7)
     assert b == ("Process running with session ID 8\nsecond", 8)
     assert split(dict(exit_code=0, output="unattributed")) == [("", 7), ("", 8)]
+
+
+def test_failed_command_after_poll_preserves_completed_output():
+    import json
+    from tools.extract_measures import code_mode_outputs
+
+    poll = ("write_stdin", {"session_id": 12})
+    command = ("exec_command", {"cmd": "cleanup"})
+    done = dict(text=json.dumps(dict(exit_code=0, output="completed check")))
+    failed = dict(text="Script error:\nexec_command failed: CreateProcess")
+    content = repr([dict(text="Script failed"), done, failed])
+    assert list(code_mode_outputs(content, {}, [poll, command])) == [("completed check", 12), ("", None)]
+    for partial in ([done], [failed, done], [done, dict(text="unknown failure")]):
+        assert list(code_mode_outputs(repr(partial), {}, [poll, command])) == [("", 12), ("", None)]
+    assert list(code_mode_outputs(content, {}, [poll, poll])) == [("", 12), ("", 12)]
