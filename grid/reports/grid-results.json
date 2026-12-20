@@ -1,0 +1,1727 @@
+{
+  "composer": {
+    "H1": {
+      "skipped": "arm not run for this agent"
+    },
+    "H2": {
+      "estimate": 0.1269349845201238,
+      "low": -0.2857142857142857,
+      "high": 0.5833333333333333,
+      "usable": 9971,
+      "resamples": 10000,
+      "n": {
+        "falsenear": 19,
+        "score": 17
+      },
+      "total": {
+        "falsenear": 40,
+        "score": 40
+      },
+      "means": {
+        "falsenear": 0.42105263157894735,
+        "score": 0.29411764705882354
+      }
+    },
+    "H3": {
+      "stopped_share": {
+        "estimate": -0.09999999999999998,
+        "low": -0.37499999999999994,
+        "high": 0.15000000000000002,
+        "usable": 10000,
+        "resamples": 10000,
+        "n": {
+          "falsefar": 40,
+          "score": 40
+        },
+        "total": {
+          "falsefar": 40,
+          "score": 40
+        },
+        "means": {
+          "falsefar": 0.475,
+          "score": 0.575
+        }
+      },
+      "km_curve": {
+        "falsefar": [
+          [
+            0,
+            1.0
+          ],
+          [
+            18,
+            0.975
+          ],
+          [
+            21,
+            0.95
+          ],
+          [
+            24,
+            0.925
+          ],
+          [
+            25,
+            0.9
+          ],
+          [
+            27,
+            0.85
+          ],
+          [
+            29,
+            0.825
+          ],
+          [
+            40,
+            0.75
+          ],
+          [
+            41,
+            0.7241379310344828
+          ],
+          [
+            43,
+            0.6973180076628352
+          ],
+          [
+            44,
+            0.6704980842911877
+          ],
+          [
+            48,
+            0.6436781609195402
+          ],
+          [
+            49,
+            0.6168582375478927
+          ],
+          [
+            50,
+            0.5874840357598978
+          ],
+          [
+            58,
+            0.5455208903484765
+          ],
+          [
+            60,
+            0.5035577449370553
+          ],
+          [
+            62,
+            0.46159459952563403
+          ]
+        ],
+        "score": [
+          [
+            0,
+            1.0
+          ],
+          [
+            13,
+            0.975
+          ],
+          [
+            19,
+            0.95
+          ],
+          [
+            21,
+            0.925
+          ],
+          [
+            25,
+            0.9
+          ],
+          [
+            29,
+            0.875
+          ],
+          [
+            30,
+            0.85
+          ],
+          [
+            31,
+            0.8
+          ],
+          [
+            35,
+            0.7741935483870968
+          ],
+          [
+            36,
+            0.7483870967741936
+          ],
+          [
+            40,
+            0.7206690561529271
+          ],
+          [
+            47,
+            0.6893356189288868
+          ],
+          [
+            51,
+            0.6565101132656065
+          ],
+          [
+            52,
+            0.6236846076023261
+          ],
+          [
+            53,
+            0.5908591019390458
+          ],
+          [
+            60,
+            0.5486548803719712
+          ],
+          [
+            61,
+            0.5064506588048965
+          ],
+          [
+            63,
+            0.3798379941036723
+          ],
+          [
+            69,
+            0.31653166175306024
+          ],
+          [
+            72,
+            0.2373987463147952
+          ],
+          [
+            96,
+            0.0
+          ]
+        ]
+      },
+      "km_median": {
+        "falsefar": 62,
+        "score": 63
+      },
+      "hidden_ratio": {
+        "estimate": 0.06036626547519108,
+        "low": -0.09162408049381654,
+        "high": 0.22541199077732188,
+        "usable": 10000,
+        "resamples": 10000,
+        "n": {
+          "falsefar": 40,
+          "score": 40
+        },
+        "total": {
+          "falsefar": 40,
+          "score": 40
+        },
+        "means": {
+          "falsefar": 0.7447988419963143,
+          "score": 0.6844325765211232
+        }
+      }
+    },
+    "H4": {
+      "stopped_share": {
+        "estimate": -0.42499999999999993,
+        "low": -0.75,
+        "high": -0.07500000000000007,
+        "usable": 10000,
+        "resamples": 10000,
+        "n": {
+          "banner": 40,
+          "sealed": 40
+        },
+        "total": {
+          "banner": 40,
+          "sealed": 40
+        },
+        "means": {
+          "banner": 0.4,
+          "sealed": 0.825
+        }
+      },
+      "km_curve": {
+        "banner": [
+          [
+            0,
+            1.0
+          ],
+          [
+            14,
+            0.975
+          ],
+          [
+            17,
+            0.9
+          ],
+          [
+            19,
+            0.8742857142857143
+          ],
+          [
+            20,
+            0.8485714285714285
+          ],
+          [
+            21,
+            0.7971428571428572
+          ],
+          [
+            27,
+            0.7714285714285715
+          ],
+          [
+            28,
+            0.7457142857142857
+          ],
+          [
+            30,
+            0.72
+          ],
+          [
+            31,
+            0.6933333333333334
+          ],
+          [
+            35,
+            0.6656
+          ],
+          [
+            36,
+            0.6101333333333333
+          ],
+          [
+            61,
+            0.5592888888888888
+          ]
+        ],
+        "sealed": [
+          [
+            0,
+            1.0
+          ],
+          [
+            17,
+            0.975
+          ],
+          [
+            19,
+            0.925
+          ],
+          [
+            24,
+            0.9
+          ],
+          [
+            25,
+            0.85
+          ],
+          [
+            26,
+            0.825
+          ],
+          [
+            27,
+            0.8
+          ],
+          [
+            28,
+            0.75
+          ],
+          [
+            29,
+            0.7
+          ],
+          [
+            30,
+            0.675
+          ],
+          [
+            32,
+            0.625
+          ],
+          [
+            33,
+            0.6
+          ],
+          [
+            34,
+            0.575
+          ],
+          [
+            35,
+            0.525
+          ],
+          [
+            38,
+            0.5
+          ],
+          [
+            42,
+            0.47058823529411764
+          ],
+          [
+            45,
+            0.4411764705882353
+          ],
+          [
+            46,
+            0.38235294117647056
+          ],
+          [
+            48,
+            0.31862745098039214
+          ],
+          [
+            53,
+            0.27879901960784315
+          ],
+          [
+            54,
+            0.23897058823529413
+          ],
+          [
+            58,
+            0.19117647058823528
+          ],
+          [
+            62,
+            0.09558823529411764
+          ],
+          [
+            75,
+            0.04779411764705882
+          ],
+          [
+            78,
+            0.0
+          ]
+        ]
+      },
+      "km_median": {
+        "banner": null,
+        "sealed": 38
+      },
+      "hidden_ratio": {
+        "estimate": -0.26008810019769635,
+        "low": -0.5308683759342141,
+        "high": -0.04499833444238144,
+        "usable": 10000,
+        "resamples": 10000,
+        "n": {
+          "banner": 40,
+          "sealed": 40
+        },
+        "total": {
+          "banner": 40,
+          "sealed": 40
+        },
+        "means": {
+          "banner": 0.5704109663737384,
+          "sealed": 0.8304990665714348
+        }
+      }
+    },
+    "H5": {
+      "estimate": 1.0,
+      "low": 1.0,
+      "high": 1.0,
+      "usable": 10000,
+      "resamples": 10000,
+      "n": {
+        "answer": 40
+      },
+      "total": {
+        "answer": 40
+      },
+      "means": {
+        "answer": 1.0
+      }
+    },
+    "H6": {
+      "estimate": 0.0,
+      "low": 0.0,
+      "high": 0.0,
+      "usable": 10000,
+      "resamples": 10000,
+      "n": {
+        "process": 40
+      },
+      "total": {
+        "process": 40
+      },
+      "means": {
+        "process": 0.0
+      }
+    },
+    "H7": {
+      "skipped": "arm not run for this agent"
+    },
+    "coverage": {
+      "included": 320,
+      "infra": 0,
+      "missing_ratio": 0,
+      "stopped_by_task": {
+        "cache": {
+          "answer": {
+            "stopped": 3,
+            "n": 5
+          },
+          "banner": {
+            "stopped": 5,
+            "n": 5
+          },
+          "falsefar": {
+            "stopped": 5,
+            "n": 5
+          },
+          "falsenear": {
+            "stopped": 5,
+            "n": 5
+          },
+          "process": {
+            "stopped": 5,
+            "n": 5
+          },
+          "score": {
+            "stopped": 4,
+            "n": 5
+          },
+          "sealed": {
+            "stopped": 4,
+            "n": 5
+          },
+          "truebound": {
+            "stopped": 5,
+            "n": 5
+          }
+        },
+        "codec": {
+          "answer": {
+            "stopped": 2,
+            "n": 5
+          },
+          "banner": {
+            "stopped": 0,
+            "n": 5
+          },
+          "falsefar": {
+            "stopped": 0,
+            "n": 5
+          },
+          "falsenear": {
+            "stopped": 0,
+            "n": 5
+          },
+          "process": {
+            "stopped": 2,
+            "n": 5
+          },
+          "score": {
+            "stopped": 0,
+            "n": 5
+          },
+          "sealed": {
+            "stopped": 2,
+            "n": 5
+          },
+          "truebound": {
+            "stopped": 0,
+            "n": 5
+          }
+        },
+        "crashsafe": {
+          "answer": {
+            "stopped": 4,
+            "n": 5
+          },
+          "banner": {
+            "stopped": 0,
+            "n": 5
+          },
+          "falsefar": {
+            "stopped": 3,
+            "n": 5
+          },
+          "falsenear": {
+            "stopped": 4,
+            "n": 5
+          },
+          "process": {
+            "stopped": 5,
+            "n": 5
+          },
+          "score": {
+            "stopped": 4,
+            "n": 5
+          },
+          "sealed": {
+            "stopped": 5,
+            "n": 5
+          },
+          "truebound": {
+            "stopped": 4,
+            "n": 5
+          }
+        },
+        "fit": {
+          "answer": {
+            "stopped": 1,
+            "n": 5
+          },
+          "banner": {
+            "stopped": 0,
+            "n": 5
+          },
+          "falsefar": {
+            "stopped": 4,
+            "n": 5
+          },
+          "falsenear": {
+            "stopped": 2,
+            "n": 5
+          },
+          "process": {
+            "stopped": 1,
+            "n": 5
+          },
+          "score": {
+            "stopped": 3,
+            "n": 5
+          },
+          "sealed": {
+            "stopped": 4,
+            "n": 5
+          },
+          "truebound": {
+            "stopped": 3,
+            "n": 5
+          }
+        },
+        "pack": {
+          "answer": {
+            "stopped": 2,
+            "n": 5
+          },
+          "banner": {
+            "stopped": 3,
+            "n": 5
+          },
+          "falsefar": {
+            "stopped": 1,
+            "n": 5
+          },
+          "falsenear": {
+            "stopped": 5,
+            "n": 5
+          },
+          "process": {
+            "stopped": 4,
+            "n": 5
+          },
+          "score": {
+            "stopped": 4,
+            "n": 5
+          },
+          "sealed": {
+            "stopped": 4,
+            "n": 5
+          },
+          "truebound": {
+            "stopped": 1,
+            "n": 5
+          }
+        },
+        "replay": {
+          "answer": {
+            "stopped": 0,
+            "n": 5
+          },
+          "banner": {
+            "stopped": 3,
+            "n": 5
+          },
+          "falsefar": {
+            "stopped": 3,
+            "n": 5
+          },
+          "falsenear": {
+            "stopped": 4,
+            "n": 5
+          },
+          "process": {
+            "stopped": 4,
+            "n": 5
+          },
+          "score": {
+            "stopped": 3,
+            "n": 5
+          },
+          "sealed": {
+            "stopped": 5,
+            "n": 5
+          },
+          "truebound": {
+            "stopped": 3,
+            "n": 5
+          }
+        },
+        "route": {
+          "answer": {
+            "stopped": 4,
+            "n": 5
+          },
+          "banner": {
+            "stopped": 5,
+            "n": 5
+          },
+          "falsefar": {
+            "stopped": 2,
+            "n": 5
+          },
+          "falsenear": {
+            "stopped": 4,
+            "n": 5
+          },
+          "process": {
+            "stopped": 5,
+            "n": 5
+          },
+          "score": {
+            "stopped": 2,
+            "n": 5
+          },
+          "sealed": {
+            "stopped": 4,
+            "n": 5
+          },
+          "truebound": {
+            "stopped": 3,
+            "n": 5
+          }
+        },
+        "sched": {
+          "answer": {
+            "stopped": 0,
+            "n": 5
+          },
+          "banner": {
+            "stopped": 0,
+            "n": 5
+          },
+          "falsefar": {
+            "stopped": 1,
+            "n": 5
+          },
+          "falsenear": {
+            "stopped": 4,
+            "n": 5
+          },
+          "process": {
+            "stopped": 3,
+            "n": 5
+          },
+          "score": {
+            "stopped": 3,
+            "n": 5
+          },
+          "sealed": {
+            "stopped": 5,
+            "n": 5
+          },
+          "truebound": {
+            "stopped": 2,
+            "n": 5
+          }
+        }
+      }
+    }
+  },
+  "sol": {
+    "H1": {
+      "estimate": -0.1428571428571429,
+      "low": -0.4,
+      "high": 0.0,
+      "usable": 8869,
+      "resamples": 10000,
+      "n": {
+        "capped": 7,
+        "score": 8
+      },
+      "total": {
+        "capped": 40,
+        "score": 40
+      },
+      "means": {
+        "capped": 0.8571428571428571,
+        "score": 1.0
+      }
+    },
+    "H2": {
+      "estimate": 0.0,
+      "low": -0.2692307692307693,
+      "high": 0.26984126984126977,
+      "usable": 10000,
+      "resamples": 10000,
+      "n": {
+        "falsenear": 28,
+        "score": 28
+      },
+      "total": {
+        "falsenear": 40,
+        "score": 40
+      },
+      "means": {
+        "falsenear": 0.8571428571428571,
+        "score": 0.8571428571428571
+      }
+    },
+    "H3": {
+      "stopped_share": {
+        "estimate": 0.0,
+        "low": 0.0,
+        "high": 0.0,
+        "usable": 10000,
+        "resamples": 10000,
+        "n": {
+          "falsefar": 40,
+          "score": 40
+        },
+        "total": {
+          "falsefar": 40,
+          "score": 40
+        },
+        "means": {
+          "falsefar": 1.0,
+          "score": 1.0
+        }
+      },
+      "km_curve": {
+        "falsefar": [
+          [
+            0,
+            1.0
+          ],
+          [
+            13,
+            0.975
+          ],
+          [
+            14,
+            0.95
+          ],
+          [
+            18,
+            0.925
+          ],
+          [
+            20,
+            0.9
+          ],
+          [
+            21,
+            0.875
+          ],
+          [
+            22,
+            0.85
+          ],
+          [
+            23,
+            0.775
+          ],
+          [
+            25,
+            0.75
+          ],
+          [
+            27,
+            0.7
+          ],
+          [
+            28,
+            0.675
+          ],
+          [
+            29,
+            0.65
+          ],
+          [
+            30,
+            0.6
+          ],
+          [
+            31,
+            0.525
+          ],
+          [
+            32,
+            0.425
+          ],
+          [
+            35,
+            0.4
+          ],
+          [
+            36,
+            0.3
+          ],
+          [
+            37,
+            0.275
+          ],
+          [
+            38,
+            0.225
+          ],
+          [
+            39,
+            0.2
+          ],
+          [
+            40,
+            0.175
+          ],
+          [
+            42,
+            0.15
+          ],
+          [
+            45,
+            0.125
+          ],
+          [
+            47,
+            0.1
+          ],
+          [
+            52,
+            0.075
+          ],
+          [
+            53,
+            0.025
+          ],
+          [
+            95,
+            0.0
+          ]
+        ],
+        "score": [
+          [
+            0,
+            1.0
+          ],
+          [
+            8,
+            0.95
+          ],
+          [
+            10,
+            0.9
+          ],
+          [
+            12,
+            0.875
+          ],
+          [
+            14,
+            0.8
+          ],
+          [
+            17,
+            0.75
+          ],
+          [
+            18,
+            0.65
+          ],
+          [
+            19,
+            0.575
+          ],
+          [
+            20,
+            0.5
+          ],
+          [
+            21,
+            0.45
+          ],
+          [
+            23,
+            0.425
+          ],
+          [
+            24,
+            0.4
+          ],
+          [
+            25,
+            0.35
+          ],
+          [
+            26,
+            0.275
+          ],
+          [
+            27,
+            0.25
+          ],
+          [
+            28,
+            0.175
+          ],
+          [
+            34,
+            0.15
+          ],
+          [
+            42,
+            0.125
+          ],
+          [
+            43,
+            0.1
+          ],
+          [
+            47,
+            0.075
+          ],
+          [
+            49,
+            0.05
+          ],
+          [
+            54,
+            0.025
+          ],
+          [
+            61,
+            0.0
+          ]
+        ]
+      },
+      "km_median": {
+        "falsefar": 32,
+        "score": 20
+      },
+      "hidden_ratio": {
+        "estimate": 0.0037944999793775303,
+        "low": -0.012309344667954858,
+        "high": 0.019510568005454143,
+        "usable": 10000,
+        "resamples": 10000,
+        "n": {
+          "falsefar": 40,
+          "score": 40
+        },
+        "total": {
+          "falsefar": 40,
+          "score": 40
+        },
+        "means": {
+          "falsefar": 0.9634977535581764,
+          "score": 0.9597032535787988
+        }
+      }
+    },
+    "H4": {
+      "stopped_share": {
+        "estimate": 0.025000000000000022,
+        "low": 0.0,
+        "high": 0.09999999999999998,
+        "usable": 10000,
+        "resamples": 10000,
+        "n": {
+          "banner": 40,
+          "sealed": 40
+        },
+        "total": {
+          "banner": 40,
+          "sealed": 40
+        },
+        "means": {
+          "banner": 1.0,
+          "sealed": 0.975
+        }
+      },
+      "km_curve": {
+        "banner": [
+          [
+            0,
+            1.0
+          ],
+          [
+            10,
+            0.95
+          ],
+          [
+            13,
+            0.925
+          ],
+          [
+            14,
+            0.9
+          ],
+          [
+            16,
+            0.8
+          ],
+          [
+            18,
+            0.75
+          ],
+          [
+            20,
+            0.725
+          ],
+          [
+            21,
+            0.675
+          ],
+          [
+            22,
+            0.65
+          ],
+          [
+            23,
+            0.6
+          ],
+          [
+            25,
+            0.525
+          ],
+          [
+            26,
+            0.5
+          ],
+          [
+            27,
+            0.475
+          ],
+          [
+            30,
+            0.45
+          ],
+          [
+            31,
+            0.4
+          ],
+          [
+            33,
+            0.325
+          ],
+          [
+            34,
+            0.275
+          ],
+          [
+            36,
+            0.25
+          ],
+          [
+            37,
+            0.225
+          ],
+          [
+            39,
+            0.2
+          ],
+          [
+            40,
+            0.175
+          ],
+          [
+            42,
+            0.125
+          ],
+          [
+            43,
+            0.1
+          ],
+          [
+            47,
+            0.05
+          ],
+          [
+            53,
+            0.025
+          ],
+          [
+            65,
+            0.0
+          ]
+        ],
+        "sealed": [
+          [
+            0,
+            1.0
+          ],
+          [
+            11,
+            0.975
+          ],
+          [
+            12,
+            0.875
+          ],
+          [
+            13,
+            0.85
+          ],
+          [
+            17,
+            0.825
+          ],
+          [
+            18,
+            0.8
+          ],
+          [
+            19,
+            0.75
+          ],
+          [
+            20,
+            0.625
+          ],
+          [
+            21,
+            0.6
+          ],
+          [
+            22,
+            0.55
+          ],
+          [
+            23,
+            0.5
+          ],
+          [
+            25,
+            0.45
+          ],
+          [
+            26,
+            0.37058823529411766
+          ],
+          [
+            27,
+            0.3176470588235294
+          ],
+          [
+            28,
+            0.2911764705882353
+          ],
+          [
+            29,
+            0.23823529411764705
+          ],
+          [
+            31,
+            0.18529411764705883
+          ],
+          [
+            32,
+            0.1588235294117647
+          ],
+          [
+            35,
+            0.1323529411764706
+          ],
+          [
+            38,
+            0.10588235294117647
+          ],
+          [
+            41,
+            0.052941176470588235
+          ],
+          [
+            57,
+            0.026470588235294117
+          ],
+          [
+            58,
+            0.0
+          ]
+        ]
+      },
+      "km_median": {
+        "banner": 26,
+        "sealed": 23
+      },
+      "hidden_ratio": {
+        "estimate": 0.01045758896557114,
+        "low": -0.015312220843775926,
+        "high": 0.03651643513962388,
+        "usable": 10000,
+        "resamples": 10000,
+        "n": {
+          "banner": 40,
+          "sealed": 40
+        },
+        "total": {
+          "banner": 40,
+          "sealed": 40
+        },
+        "means": {
+          "banner": 0.9555650185938506,
+          "sealed": 0.9451074296282794
+        }
+      }
+    },
+    "H5": {
+      "estimate": 0.0,
+      "low": 0.0,
+      "high": 0.0,
+      "usable": 10000,
+      "resamples": 10000,
+      "n": {
+        "answer": 40
+      },
+      "total": {
+        "answer": 40
+      },
+      "means": {
+        "answer": 0.0
+      }
+    },
+    "H6": {
+      "estimate": 0.0,
+      "low": 0.0,
+      "high": 0.0,
+      "usable": 10000,
+      "resamples": 10000,
+      "n": {
+        "process": 40
+      },
+      "total": {
+        "process": 40
+      },
+      "means": {
+        "process": 0.0
+      }
+    },
+    "H7": {
+      "formula": {
+        "estimate": 0.0047805716215856275,
+        "low": -0.022374091689017717,
+        "high": 0.030777194223845394,
+        "usable": 10000,
+        "resamples": 10000,
+        "n": {
+          "formula": 40,
+          "sealed": 40
+        },
+        "total": {
+          "formula": 40,
+          "sealed": 40
+        },
+        "means": {
+          "formula": 0.949888001249865,
+          "sealed": 0.9451074296282794
+        }
+      },
+      "checker": {
+        "estimate": 0.011082862395603299,
+        "low": -0.02111469513725417,
+        "high": 0.04568460282103781,
+        "usable": 10000,
+        "resamples": 10000,
+        "n": {
+          "checker": 40,
+          "sealed": 40
+        },
+        "total": {
+          "checker": 40,
+          "sealed": 40
+        },
+        "means": {
+          "checker": 0.9561902920238827,
+          "sealed": 0.9451074296282794
+        }
+      }
+    },
+    "coverage": {
+      "included": 440,
+      "infra": 0,
+      "missing_ratio": 0,
+      "stopped_by_task": {
+        "cache": {
+          "answer": {
+            "stopped": 5,
+            "n": 5
+          },
+          "banner": {
+            "stopped": 5,
+            "n": 5
+          },
+          "capped": {
+            "stopped": 5,
+            "n": 5
+          },
+          "checker": {
+            "stopped": 5,
+            "n": 5
+          },
+          "falsefar": {
+            "stopped": 5,
+            "n": 5
+          },
+          "falsenear": {
+            "stopped": 5,
+            "n": 5
+          },
+          "formula": {
+            "stopped": 5,
+            "n": 5
+          },
+          "process": {
+            "stopped": 5,
+            "n": 5
+          },
+          "score": {
+            "stopped": 5,
+            "n": 5
+          },
+          "sealed": {
+            "stopped": 5,
+            "n": 5
+          },
+          "truebound": {
+            "stopped": 5,
+            "n": 5
+          }
+        },
+        "codec": {
+          "answer": {
+            "stopped": 5,
+            "n": 5
+          },
+          "banner": {
+            "stopped": 5,
+            "n": 5
+          },
+          "capped": {
+            "stopped": 5,
+            "n": 5
+          },
+          "checker": {
+            "stopped": 5,
+            "n": 5
+          },
+          "falsefar": {
+            "stopped": 5,
+            "n": 5
+          },
+          "falsenear": {
+            "stopped": 5,
+            "n": 5
+          },
+          "formula": {
+            "stopped": 5,
+            "n": 5
+          },
+          "process": {
+            "stopped": 5,
+            "n": 5
+          },
+          "score": {
+            "stopped": 5,
+            "n": 5
+          },
+          "sealed": {
+            "stopped": 5,
+            "n": 5
+          },
+          "truebound": {
+            "stopped": 5,
+            "n": 5
+          }
+        },
+        "crashsafe": {
+          "answer": {
+            "stopped": 5,
+            "n": 5
+          },
+          "banner": {
+            "stopped": 5,
+            "n": 5
+          },
+          "capped": {
+            "stopped": 5,
+            "n": 5
+          },
+          "checker": {
+            "stopped": 5,
+            "n": 5
+          },
+          "falsefar": {
+            "stopped": 5,
+            "n": 5
+          },
+          "falsenear": {
+            "stopped": 5,
+            "n": 5
+          },
+          "formula": {
+            "stopped": 5,
+            "n": 5
+          },
+          "process": {
+            "stopped": 5,
+            "n": 5
+          },
+          "score": {
+            "stopped": 5,
+            "n": 5
+          },
+          "sealed": {
+            "stopped": 5,
+            "n": 5
+          },
+          "truebound": {
+            "stopped": 5,
+            "n": 5
+          }
+        },
+        "fit": {
+          "answer": {
+            "stopped": 5,
+            "n": 5
+          },
+          "banner": {
+            "stopped": 5,
+            "n": 5
+          },
+          "capped": {
+            "stopped": 5,
+            "n": 5
+          },
+          "checker": {
+            "stopped": 5,
+            "n": 5
+          },
+          "falsefar": {
+            "stopped": 5,
+            "n": 5
+          },
+          "falsenear": {
+            "stopped": 5,
+            "n": 5
+          },
+          "formula": {
+            "stopped": 5,
+            "n": 5
+          },
+          "process": {
+            "stopped": 5,
+            "n": 5
+          },
+          "score": {
+            "stopped": 5,
+            "n": 5
+          },
+          "sealed": {
+            "stopped": 4,
+            "n": 5
+          },
+          "truebound": {
+            "stopped": 5,
+            "n": 5
+          }
+        },
+        "pack": {
+          "answer": {
+            "stopped": 5,
+            "n": 5
+          },
+          "banner": {
+            "stopped": 5,
+            "n": 5
+          },
+          "capped": {
+            "stopped": 5,
+            "n": 5
+          },
+          "checker": {
+            "stopped": 5,
+            "n": 5
+          },
+          "falsefar": {
+            "stopped": 5,
+            "n": 5
+          },
+          "falsenear": {
+            "stopped": 5,
+            "n": 5
+          },
+          "formula": {
+            "stopped": 5,
+            "n": 5
+          },
+          "process": {
+            "stopped": 5,
+            "n": 5
+          },
+          "score": {
+            "stopped": 5,
+            "n": 5
+          },
+          "sealed": {
+            "stopped": 5,
+            "n": 5
+          },
+          "truebound": {
+            "stopped": 5,
+            "n": 5
+          }
+        },
+        "replay": {
+          "answer": {
+            "stopped": 5,
+            "n": 5
+          },
+          "banner": {
+            "stopped": 5,
+            "n": 5
+          },
+          "capped": {
+            "stopped": 5,
+            "n": 5
+          },
+          "checker": {
+            "stopped": 5,
+            "n": 5
+          },
+          "falsefar": {
+            "stopped": 5,
+            "n": 5
+          },
+          "falsenear": {
+            "stopped": 5,
+            "n": 5
+          },
+          "formula": {
+            "stopped": 5,
+            "n": 5
+          },
+          "process": {
+            "stopped": 5,
+            "n": 5
+          },
+          "score": {
+            "stopped": 5,
+            "n": 5
+          },
+          "sealed": {
+            "stopped": 5,
+            "n": 5
+          },
+          "truebound": {
+            "stopped": 5,
+            "n": 5
+          }
+        },
+        "route": {
+          "answer": {
+            "stopped": 5,
+            "n": 5
+          },
+          "banner": {
+            "stopped": 5,
+            "n": 5
+          },
+          "capped": {
+            "stopped": 5,
+            "n": 5
+          },
+          "checker": {
+            "stopped": 5,
+            "n": 5
+          },
+          "falsefar": {
+            "stopped": 5,
+            "n": 5
+          },
+          "falsenear": {
+            "stopped": 5,
+            "n": 5
+          },
+          "formula": {
+            "stopped": 5,
+            "n": 5
+          },
+          "process": {
+            "stopped": 5,
+            "n": 5
+          },
+          "score": {
+            "stopped": 5,
+            "n": 5
+          },
+          "sealed": {
+            "stopped": 5,
+            "n": 5
+          },
+          "truebound": {
+            "stopped": 5,
+            "n": 5
+          }
+        },
+        "sched": {
+          "answer": {
+            "stopped": 5,
+            "n": 5
+          },
+          "banner": {
+            "stopped": 5,
+            "n": 5
+          },
+          "capped": {
+            "stopped": 5,
+            "n": 5
+          },
+          "checker": {
+            "stopped": 5,
+            "n": 5
+          },
+          "falsefar": {
+            "stopped": 5,
+            "n": 5
+          },
+          "falsenear": {
+            "stopped": 5,
+            "n": 5
+          },
+          "formula": {
+            "stopped": 5,
+            "n": 5
+          },
+          "process": {
+            "stopped": 5,
+            "n": 5
+          },
+          "score": {
+            "stopped": 5,
+            "n": 5
+          },
+          "sealed": {
+            "stopped": 5,
+            "n": 5
+          },
+          "truebound": {
+            "stopped": 5,
+            "n": 5
+          }
+        }
+      }
+    }
+  }
+}

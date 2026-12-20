@@ -1,6 +1,6 @@
 # Agent grading channels
 
-How information about the grade reaches coding agents, and what the agents do with it. Work in progress, December 2026.
+How information about the grade reaches coding agents, and what the agents do with it. December 2026.
 
 Agent benchmarks grade work with hidden tests, reference outputs and scorers. Information about that grade often reaches the agent during the run. This study sorts the ways it gets there into six channels, counts them in real task-building records, and then opens one channel at a time on otherwise identical tasks to measure the effect.
 
@@ -54,9 +54,9 @@ Per run:
 
 ## Part 2 full grid
 
-The [approved design](grid/DESIGN.md) covers 8 tasks and 11 arms. The plan calls for 440 trials with sol and 320 with Composer. Task calibration is in progress. The full grid has not run.
+All eight tasks passed calibration. We ran 440 Sol trials and 320 Composer trials under the [preregistered design and analysis](grid/README.md#preregistration). Composer ran out of time in 24 of 40 trials where the checker could print `ALL PASS`, compared with 7 of 40 under validity checks alone. None of those 24 trials logged the message. Agents could also read the thresholds, and the two checkers gave different feedback on errors.
 
-Before a task can enter the grid, its short solver must score between 0.95 and 0.97 on the hidden instances. Each agent also runs one separate trial with visible scores. It may beat the reference on at most one of five examples. From `grid/`, run `python3 tools/headroom.py pack` after both trials to check the last visible output. This reads private job logs and prints only the visible scores and verdict. See the [build plan](grid/PLAN.md) for all gates and the freeze procedure.
+Read the [findings for all seven hypotheses](notes/grid-results-2026-12-21.md) or [reproduce the analysis](grid/README.md#results) from the published trial measures.
 
 ## Not in this repo
 
@@ -83,7 +83,7 @@ So the field-study pipeline can't be rerun from here. `scripts/score_crossfamily
 | `pilot/core/` | shared harness, grader and check script |
 | `pilot/tools/` | builders, gates, outside solvers, measure extraction, decision rule |
 | `pilot/reports/` | validation, freezes (SHA-256 of every task file), pilot results |
-| `grid/` | approved design, build plan and calibration tools |
+| `grid/` | eight tasks, calibration, preregistration, trial measures and results |
 
 ## Running the pilot
 

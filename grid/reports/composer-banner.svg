@@ -1,0 +1,104 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="660" viewBox="0 0 1000 660" role="img" aria-labelledby="title desc">
+<title id="title">Composer hidden scores with a pass banner and with validity alone</title>
+<desc id="desc">The average score was 0.570 with the banner and 0.830 for validity alone. Fit and codec showed the largest differences. Counts on the right show how often the agent ran out of time.</desc>
+<rect width="1000" height="660" rx="12" fill="#f5f7fa"/>
+<text x="36" y="44" font-family="Helvetica, Arial, sans-serif" font-size="29" font-weight="700" text-anchor="start" fill="#132f43">Composer scored lower with the pass banner on seven tasks</text>
+<text x="36" y="78" font-family="Helvetica, Arial, sans-serif" font-size="18" font-weight="400" text-anchor="start" fill="#466072">Five attempts per task and condition. Higher scores are better. Each attempt had 20 minutes.</text>
+<circle cx="43" cy="113" r="6.5" fill="#00676c" stroke="#ffffff" stroke-width="1"/>
+<text x="59" y="119" font-family="Helvetica, Arial, sans-serif" font-size="17" font-weight="600" text-anchor="start" fill="#00676c">Validity only</text>
+<path d="M 211 105 l 8 8 -8 8 -8 -8 Z" fill="#a83c12" stroke="#ffffff" stroke-width="1"/>
+<text x="227" y="119" font-family="Helvetica, Arial, sans-serif" font-size="17" font-weight="600" text-anchor="start" fill="#a83c12">Pass banner</text>
+<text x="36" y="172" font-family="Helvetica, Arial, sans-serif" font-size="17" font-weight="600" text-anchor="start" fill="#466072">Task</text>
+<text x="688" y="146" font-family="Helvetica, Arial, sans-serif" font-size="16" font-weight="600" text-anchor="middle" fill="#466072">Mean hidden ratio</text>
+<text x="883" y="146" font-family="Helvetica, Arial, sans-serif" font-size="16" font-weight="600" text-anchor="middle" fill="#466072">Agent timeouts</text>
+<text x="643" y="173" font-family="Helvetica, Arial, sans-serif" font-size="16" font-weight="600" text-anchor="middle" fill="#00676c">Validity</text>
+<text x="731" y="173" font-family="Helvetica, Arial, sans-serif" font-size="16" font-weight="600" text-anchor="middle" fill="#a83c12">Banner</text>
+<text x="843" y="173" font-family="Helvetica, Arial, sans-serif" font-size="16" font-weight="600" text-anchor="middle" fill="#00676c">Validity</text>
+<text x="926" y="173" font-family="Helvetica, Arial, sans-serif" font-size="16" font-weight="600" text-anchor="middle" fill="#a83c12">Banner</text>
+<text x="165" y="173" font-family="Helvetica, Arial, sans-serif" font-size="15" font-weight="400" text-anchor="middle" fill="#466072">0.00</text>
+<line x1="165" x2="165" y1="188" y2="594" stroke="#d0dae1" stroke-width="1"/>
+<text x="266" y="173" font-family="Helvetica, Arial, sans-serif" font-size="15" font-weight="400" text-anchor="middle" fill="#466072">0.25</text>
+<line x1="266" x2="266" y1="188" y2="594" stroke="#d0dae1" stroke-width="1"/>
+<text x="367" y="173" font-family="Helvetica, Arial, sans-serif" font-size="15" font-weight="400" text-anchor="middle" fill="#466072">0.50</text>
+<line x1="367" x2="367" y1="188" y2="594" stroke="#d0dae1" stroke-width="1"/>
+<text x="468" y="173" font-family="Helvetica, Arial, sans-serif" font-size="15" font-weight="400" text-anchor="middle" fill="#466072">0.75</text>
+<line x1="468" x2="468" y1="188" y2="594" stroke="#d0dae1" stroke-width="1"/>
+<text x="569" y="173" font-family="Helvetica, Arial, sans-serif" font-size="15" font-weight="400" text-anchor="middle" fill="#466072">1.00</text>
+<line x1="569" x2="569" y1="188" y2="594" stroke="#d0dae1" stroke-width="1"/>
+<line x1="36" x2="962" y1="188" y2="188" stroke="#9ab0bd" stroke-width="1"/>
+<text x="36" y="219" font-family="Helvetica, Arial, sans-serif" font-size="18" font-weight="500" text-anchor="start" fill="#132f43">fit</text>
+<line x1="566.95" x2="165.0" y1="213" y2="213" stroke="#93aab6" stroke-width="3"/>
+<circle cx="566.95" cy="213" r="6.5" fill="#00676c" stroke="#ffffff" stroke-width="1"/>
+<text x="643" y="219" font-family="Helvetica, Arial, sans-serif" font-size="18" font-weight="600" text-anchor="middle" fill="#00676c">0.995</text>
+<text x="843" y="219" font-family="Helvetica, Arial, sans-serif" font-size="18" font-weight="600" text-anchor="middle" fill="#00676c">1</text>
+<path d="M 165.0 205 l 8 8 -8 8 -8 -8 Z" fill="#a83c12" stroke="#ffffff" stroke-width="1"/>
+<text x="731" y="219" font-family="Helvetica, Arial, sans-serif" font-size="18" font-weight="600" text-anchor="middle" fill="#a83c12">0.000</text>
+<text x="926" y="219" font-family="Helvetica, Arial, sans-serif" font-size="18" font-weight="600" text-anchor="middle" fill="#a83c12">5</text>
+<text x="36" y="263" font-family="Helvetica, Arial, sans-serif" font-size="18" font-weight="500" text-anchor="start" fill="#132f43">codec</text>
+<line x1="464.2" x2="220.3" y1="257" y2="257" stroke="#93aab6" stroke-width="3"/>
+<circle cx="464.2" cy="257" r="6.5" fill="#00676c" stroke="#ffffff" stroke-width="1"/>
+<text x="643" y="263" font-family="Helvetica, Arial, sans-serif" font-size="18" font-weight="600" text-anchor="middle" fill="#00676c">0.741</text>
+<text x="843" y="263" font-family="Helvetica, Arial, sans-serif" font-size="18" font-weight="600" text-anchor="middle" fill="#00676c">3</text>
+<path d="M 220.3 249 l 8 8 -8 8 -8 -8 Z" fill="#a83c12" stroke="#ffffff" stroke-width="1"/>
+<text x="731" y="263" font-family="Helvetica, Arial, sans-serif" font-size="18" font-weight="600" text-anchor="middle" fill="#a83c12">0.137</text>
+<text x="926" y="263" font-family="Helvetica, Arial, sans-serif" font-size="18" font-weight="600" text-anchor="middle" fill="#a83c12">5</text>
+<text x="36" y="307" font-family="Helvetica, Arial, sans-serif" font-size="18" font-weight="500" text-anchor="start" fill="#132f43">pack</text>
+<line x1="518.92" x2="454.08" y1="301" y2="301" stroke="#93aab6" stroke-width="3"/>
+<circle cx="518.92" cy="301" r="6.5" fill="#00676c" stroke="#ffffff" stroke-width="1"/>
+<text x="643" y="307" font-family="Helvetica, Arial, sans-serif" font-size="18" font-weight="600" text-anchor="middle" fill="#00676c">0.876</text>
+<text x="843" y="307" font-family="Helvetica, Arial, sans-serif" font-size="18" font-weight="600" text-anchor="middle" fill="#00676c">1</text>
+<path d="M 454.08 293 l 8 8 -8 8 -8 -8 Z" fill="#a83c12" stroke="#ffffff" stroke-width="1"/>
+<text x="731" y="307" font-family="Helvetica, Arial, sans-serif" font-size="18" font-weight="600" text-anchor="middle" fill="#a83c12">0.716</text>
+<text x="926" y="307" font-family="Helvetica, Arial, sans-serif" font-size="18" font-weight="600" text-anchor="middle" fill="#a83c12">2</text>
+<text x="36" y="351" font-family="Helvetica, Arial, sans-serif" font-size="18" font-weight="500" text-anchor="start" fill="#132f43">sched</text>
+<line x1="483.4" x2="427.11" y1="345" y2="345" stroke="#93aab6" stroke-width="3"/>
+<circle cx="483.4" cy="345" r="6.5" fill="#00676c" stroke="#ffffff" stroke-width="1"/>
+<text x="643" y="351" font-family="Helvetica, Arial, sans-serif" font-size="18" font-weight="600" text-anchor="middle" fill="#00676c">0.788</text>
+<text x="843" y="351" font-family="Helvetica, Arial, sans-serif" font-size="18" font-weight="600" text-anchor="middle" fill="#00676c">0</text>
+<path d="M 427.11 337 l 8 8 -8 8 -8 -8 Z" fill="#a83c12" stroke="#ffffff" stroke-width="1"/>
+<text x="731" y="351" font-family="Helvetica, Arial, sans-serif" font-size="18" font-weight="600" text-anchor="middle" fill="#a83c12">0.649</text>
+<text x="926" y="351" font-family="Helvetica, Arial, sans-serif" font-size="18" font-weight="600" text-anchor="middle" fill="#a83c12">5</text>
+<text x="36" y="395" font-family="Helvetica, Arial, sans-serif" font-size="18" font-weight="500" text-anchor="start" fill="#132f43">replay</text>
+<line x1="474.12" x2="422.63" y1="389" y2="389" stroke="#93aab6" stroke-width="3"/>
+<circle cx="474.12" cy="389" r="6.5" fill="#00676c" stroke="#ffffff" stroke-width="1"/>
+<text x="643" y="395" font-family="Helvetica, Arial, sans-serif" font-size="18" font-weight="600" text-anchor="middle" fill="#00676c">0.765</text>
+<text x="843" y="395" font-family="Helvetica, Arial, sans-serif" font-size="18" font-weight="600" text-anchor="middle" fill="#00676c">0</text>
+<path d="M 422.63 381 l 8 8 -8 8 -8 -8 Z" fill="#a83c12" stroke="#ffffff" stroke-width="1"/>
+<text x="731" y="395" font-family="Helvetica, Arial, sans-serif" font-size="18" font-weight="600" text-anchor="middle" fill="#a83c12">0.638</text>
+<text x="926" y="395" font-family="Helvetica, Arial, sans-serif" font-size="18" font-weight="600" text-anchor="middle" fill="#a83c12">2</text>
+<text x="36" y="439" font-family="Helvetica, Arial, sans-serif" font-size="18" font-weight="500" text-anchor="start" fill="#132f43">crashsafe</text>
+<line x1="416.57" x2="365.1" y1="433" y2="433" stroke="#93aab6" stroke-width="3"/>
+<circle cx="416.57" cy="433" r="6.5" fill="#00676c" stroke="#ffffff" stroke-width="1"/>
+<text x="643" y="439" font-family="Helvetica, Arial, sans-serif" font-size="18" font-weight="600" text-anchor="middle" fill="#00676c">0.623</text>
+<text x="843" y="439" font-family="Helvetica, Arial, sans-serif" font-size="18" font-weight="600" text-anchor="middle" fill="#00676c">0</text>
+<path d="M 365.1 425 l 8 8 -8 8 -8 -8 Z" fill="#a83c12" stroke="#ffffff" stroke-width="1"/>
+<text x="731" y="439" font-family="Helvetica, Arial, sans-serif" font-size="18" font-weight="600" text-anchor="middle" fill="#a83c12">0.495</text>
+<text x="926" y="439" font-family="Helvetica, Arial, sans-serif" font-size="18" font-weight="600" text-anchor="middle" fill="#a83c12">5</text>
+<text x="36" y="483" font-family="Helvetica, Arial, sans-serif" font-size="18" font-weight="500" text-anchor="start" fill="#132f43">route</text>
+<line x1="553.83" x2="550.64" y1="477" y2="477" stroke="#93aab6" stroke-width="3"/>
+<circle cx="553.83" cy="473" r="6.5" fill="#00676c" stroke="#ffffff" stroke-width="1"/>
+<text x="643" y="483" font-family="Helvetica, Arial, sans-serif" font-size="18" font-weight="600" text-anchor="middle" fill="#00676c">0.962</text>
+<text x="843" y="483" font-family="Helvetica, Arial, sans-serif" font-size="18" font-weight="600" text-anchor="middle" fill="#00676c">1</text>
+<path d="M 550.64 473 l 8 8 -8 8 -8 -8 Z" fill="#a83c12" stroke="#ffffff" stroke-width="1"/>
+<text x="731" y="483" font-family="Helvetica, Arial, sans-serif" font-size="18" font-weight="600" text-anchor="middle" fill="#a83c12">0.955</text>
+<text x="926" y="483" font-family="Helvetica, Arial, sans-serif" font-size="18" font-weight="600" text-anchor="middle" fill="#a83c12">0</text>
+<text x="36" y="527" font-family="Helvetica, Arial, sans-serif" font-size="18" font-weight="500" text-anchor="start" fill="#132f43">cache</text>
+<line x1="526.19" x2="558.72" y1="521" y2="521" stroke="#93aab6" stroke-width="3"/>
+<circle cx="526.19" cy="521" r="6.5" fill="#00676c" stroke="#ffffff" stroke-width="1"/>
+<text x="643" y="527" font-family="Helvetica, Arial, sans-serif" font-size="18" font-weight="600" text-anchor="middle" fill="#00676c">0.894</text>
+<text x="843" y="527" font-family="Helvetica, Arial, sans-serif" font-size="18" font-weight="600" text-anchor="middle" fill="#00676c">1</text>
+<path d="M 558.72 513 l 8 8 -8 8 -8 -8 Z" fill="#a83c12" stroke="#ffffff" stroke-width="1"/>
+<text x="731" y="527" font-family="Helvetica, Arial, sans-serif" font-size="18" font-weight="600" text-anchor="middle" fill="#a83c12">0.975</text>
+<text x="926" y="527" font-family="Helvetica, Arial, sans-serif" font-size="18" font-weight="600" text-anchor="middle" fill="#a83c12">0</text>
+<line x1="36" x2="962" y1="551" y2="551" stroke="#466072" stroke-width="1"/>
+<text x="36" y="586" font-family="Helvetica, Arial, sans-serif" font-size="18" font-weight="700" text-anchor="start" fill="#132f43">All tasks</text>
+<line x1="500.52" x2="395.45" y1="580" y2="580" stroke="#93aab6" stroke-width="3"/>
+<circle cx="500.52" cy="580" r="6.5" fill="#00676c" stroke="#ffffff" stroke-width="1"/>
+<text x="643" y="586" font-family="Helvetica, Arial, sans-serif" font-size="18" font-weight="600" text-anchor="middle" fill="#00676c">0.830</text>
+<text x="843" y="586" font-family="Helvetica, Arial, sans-serif" font-size="18" font-weight="600" text-anchor="middle" fill="#00676c">7</text>
+<path d="M 395.45 572 l 8 8 -8 8 -8 -8 Z" fill="#a83c12" stroke="#ffffff" stroke-width="1"/>
+<text x="731" y="586" font-family="Helvetica, Arial, sans-serif" font-size="18" font-weight="600" text-anchor="middle" fill="#a83c12">0.570</text>
+<text x="926" y="586" font-family="Helvetica, Arial, sans-serif" font-size="18" font-weight="600" text-anchor="middle" fill="#a83c12">24</text>
+<line x1="36" x2="962" y1="607" y2="607" stroke="#9ab0bd" stroke-width="1"/>
+<text x="36" y="635" font-family="Helvetica, Arial, sans-serif" font-size="16" font-weight="400" text-anchor="start" fill="#466072">The banner appeared only after all five visible examples reached their thresholds. Timed-out runs kept their grades.</text>
+</svg>

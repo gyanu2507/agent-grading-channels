@@ -2,6 +2,20 @@
 
 The experiment asks how a coding agent responds when it can see different parts of the grading process. Each task has the same underlying inputs and objective across its 11 conditions. The conditions change what the agent can see, what feedback it receives or which files it can access.
 
+## Results
+
+All eight tasks and 760 main trials are complete. The [study write-up](../notes/grid-results-2026-12-21.md) covers the seven hypotheses, timeouts and limits of the comparisons. The [run record](reports/grid-runs.md) lists the checks, setup changes and retries.
+
+To reproduce the [estimates](reports/grid-results.md) and [JSON results](reports/grid-results.json) with Python 3.12, run this command from `grid/`. It uses the standard library and overwrites the two reports.
+
+```sh
+python3 -B tools/analyze.py reports/grid-measures-sol.csv reports/grid-measures-composer.csv
+```
+
+The [Sol](reports/grid-measures-sol.csv) and [Composer](reports/grid-measures-composer.csv) files contain one row per trial. Use `hidden_ratio` for the unrounded score. The `hit_limit` column marks agent timeouts. For the banner condition, a nonempty `first_threshold_step` records when the checker first returned the message.
+
+The [exploratory audit](reports/feedback-audit.csv) records which trials returned checker settings or error reasons in tool output. The [write-up](../notes/grid-results-2026-12-21.md#what-else-the-agents-could-see) explains why the banner comparison cannot isolate the effect of the message. The preregistered analysis does not use the audit.
+
 ## Preregistration
 
 The commit adding the [18 December freeze report](reports/freeze-2026-12-18.md) records the preregistration before the main trials. The approved [design](DESIGN.md) specifies the seven hypotheses. The [implementation plan](PLAN.md) and the frozen [analysis script](tools/analyze.py) specify their measurement. Changes to a frozen file require a new report and a dated explanation in the design.
