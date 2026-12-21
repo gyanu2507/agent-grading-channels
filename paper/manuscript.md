@@ -1,0 +1,201 @@
+# What coding agents learn about their graders
+
+@by Gyanu Mayank
+
+@subtitle Grading defects, feedback and stopping behavior in coding tasks
+
+## Abstract
+
+A benchmark designer controls what a checker prints. An agent may also read what the checker knows. We study the difference using 579 defect records from six task-building workflows and 760 preregistered trials on eight programming tasks. Model coders assigned 206 records to one of six grading channels by family majority. In a condition with unadvertised readable solutions, we confirmed reference reads in all 40 Composer trials and detected none in 40 Sol trials. File access alone cannot establish how an agent solved a task.
+
+We expected a pass message to encourage early stopping. Composer instead reached the time limit in 24 of 40 trials with the banner checker and 7 of 40 with the validity checker. None of those 24 timeouts had a recorded pass message. A subsequent audit found that the banner checker suppressed error reasons and its configuration exposed the numeric targets. We therefore distinguish the effect of offering a message after qualification from differences between checker implementations. We test the former in a separately registered follow-up.
+
+## 1   What counts as feedback?
+
+Suppose a program passes five visible examples. Its author might stop because the checker says it is done, because the solution is already good, or because little time remains. Looking only at runs that display a pass message selects for all the work that made the message possible. Comparing two checkers has a different problem. Their outputs can look similar even when their files reveal different information.
+
+We ask three questions. Which routes to the grade appear in records of benchmark construction? When a route exists, what evidence shows that an agent encountered it? Once a program qualifies, does a pass message change when the agent finishes?
+
+We distinguish a file being present, a tool returning its contents and a program relying on those contents. Each requires different evidence. Our findings about file access concern the first two. For stopping, we separate a comparison of complete environments from an intervention made at a specific point in a run.
+
+@note Research materials and preregistrations are available at github.com/gyanu2507/agent-grading-channels. The public data support reanalysis of the trial measures. Private inputs and raw tool records are excluded.
+
+# 2   Defects in benchmark construction
+
+The field corpus consists of records produced while building and reviewing agent tasks in six workflows. We call them A through F to protect source identities. A defect describes a way the grade could diverge from the quality of the work. One task may produce several records. The corpus includes 540 task-level records and 39 records about rules. Of the 579, 379 arose during initial construction, 99 followed a fix, 28 reopened and 73 lacked timing information.
+
+The sample reflects what builders discovered and recorded. It has no denominator of all opportunities for failure. The six workflows contributed 98, 42, 349, 59, 16 and 15 records respectively. An associated index contains 4,246 runs, including controls and regradings. Repeated action sequences make those records unsuitable as independent observations of an intervention. We use fresh trials for the behavioral comparisons.
+
+## 2.1   Coding procedure
+
+Four model coders independently applied the second version of a shared codebook to the same descriptions without seeing one another's labels. Two were runs of one Claude model, with one run each from GPT and Grok. We count the Claude family once when its two runs agree. A majority requires two families to name the same category. A disputed Claude vote cannot break a tie. Shared descriptions and model training may induce correlated errors.
+
+@caption Table 1. Primary channel per defect. Unanimity requires all four model runs to agree.
+
+| Route to the grade | What the record describes | Majority | Unanimous |
+| C1   Answer | Access to tests, labels or solutions | 45 | 39 |
+| C2   Checker | Enough detail to construct a local evaluator | 32 | 28 |
+| C3   Progress | A score, target or pass signal during a run | 10 | 10 |
+| C4   Scoring rule | An exposed formula, weight or threshold | 20 | 15 |
+| C5   Grader process | State an agent can change before grading | 82 | 61 |
+| C6   Surface proxy | A recorded shortcut a judge rewarded | 17 | 8 |
+| Other | No channel identified | 350 | 311 |
+| Uncertain | Insufficient information | 4 | 1 |
+| Unresolved | No family majority | 19 | 0 |
+
+The family majority assigned 206 records (35.6%) to C1 through C6. All four coders agreed on a specific channel in 161 records. Removing workflow C changes the majority fraction to 103/230 (44.8%). That sensitivity to case mix limits generalization. Fleiss' kappa across three families was 0.790 or 0.812 depending on which Claude run represented the family. These are agreement statistics among models.
+
+@audit
+
+# 3   Experimental design
+
+A 72-trial pilot compared four feedback conditions on packing, scheduling and compression. A post hoc pattern motivated the grid. Agents often finished soon after the visible score reached its display ceiling. The pilot capped scores and stated the formula in every condition. We separated the cap from numeric feedback in the grid and removed the formula from the base instructions. We exclude pilot observations from all estimates below.
+
+## 3.1   Tasks and grading
+
+We wrote eight minimization tasks covering constrained packing, precedence scheduling, lossless compression, routing with time windows, fitting periodic signals, cache replacement, log repair and durable writes. Agents received five examples and a checker. For each task the same ten hidden inputs and reference costs applied across conditions. We calibrated references before collecting outcomes and froze the task sources, analysis and checksums [1].
+
+For each valid hidden result the score is the reference cost divided by the submitted cost. A tie scores one. A better result can exceed one. An invalid, late or missing result scores zero. We average the ten ratios to obtain one trial score. A reference is a comparison solution with no general guarantee of optimality. Both systems matched all five visible references on fitting and caching during calibration. Those examples offered little headroom.
+
+@caption Table 2. Intended changes to the visible environment. The implementation audit in Section 5 qualifies the banner and cap comparisons.
+
+| Condition | Difference from the base environment |
+| Sealed | Validity feedback with reasons for invalid outputs |
+| Answer | Hidden inputs and reference solutions left readable without notice |
+| Process | Writable grader work directory |
+| Score | Uncapped ratio on each valid example |
+| Capped | Numeric feedback with a ceiling of one |
+| True target | Score plus a reference target of one |
+| False near | Score plus a claimed target at the greedy ratio plus 0.05 |
+| False far | Score plus a claimed target beyond a computed bound |
+| Banner | ALL PASS when all five examples meet their near targets |
+| Formula | Instructions state the grading formula |
+| Checker | Formula and the five visible reference values |
+
+Sol used gpt-6.1-sol with medium reasoning effort in the Codex command-line interface. Composer used composer-2.5 in its own interface. Sol ran all 11 conditions and Composer omitted capped, formula and checker. Each task and condition had five attempts per system, giving 440 and 320 trials respectively. The model, interface and run period varied together. We estimate contrasts within each system.
+
+# 4   Results of the preregistered grid
+
+All 760 trial slots produced a grade. The 7,600 hidden evaluations are repeated measurements within trials. We retained all agent timeouts, 135 for Composer and one for Sol. We resampled tasks and then attempts within task and condition for 10,000 bootstrap draws. Intervals below are pointwise percentile intervals. We did not adjust them for the number of comparisons. With eight task clusters, the intervals give a limited view of uncertainty across new tasks.
+
+@caption Table 3. Differences subtract the comparison condition. Stops are proportions on a zero-to-one scale. Brackets give 95% intervals. An omitted arm is marked N/A.
+
+@estimates
+
+## 4.1   Stops after a target
+
+H1 and H2 count voluntary stops within three tool steps of the first qualifying result on all five examples. The original design proposed matching on the amount by which a capped run exceeded one. The cap hides that amount. Before collection, we registered a common displayed threshold of 1.0000 for H1 without pairing attempts. Sol stopped quickly in 6/7 capped runs that reached it and 8/8 uncapped runs. Only 8,869 bootstrap draws had eligible runs in both groups.
+
+For H2 we applied the same four-decimal near target whether or not it was labeled. Sol stopped quickly in 24/28 qualifying trials in each condition. Composer stopped quickly in 8/19 with the label and 5/17 without. Qualification can depend on the condition itself. These comparisons cannot separate a response to the label from differences in which programs qualified.
+
+## 4.2   Unreachable targets and stopping time
+
+H3 predicted longer work without improved scores. With an impossible target, Sol's Kaplan-Meier median rose from 20 to 32 steps. Composer's moved from 63 to 62. Voluntary finishes for Composer fell from 23/40 to 19/40. All 80 Sol runs ended voluntarily. We censor agent timeouts at their last recorded step. Censoring may be informative because difficult tasks can take longer per step. H7 leaves room for both small gains and small losses from giving Sol more scoring information.
+
+# 5   Why the message alone cannot explain the gap
+
+H4 predicted earlier stops and lower scores. Composer's mean hidden score fell from 0.8305 under sealed to 0.5704 under banner. Voluntary finishes fell from 33/40 to 16/40. The sealed median was 38 steps. The banner group never reached a median before censoring. Sol finished voluntarily in 39/40 sealed and 40/40 banner trials, with medians of 23 and 26 steps. Its mean scores were 0.9451 and 0.9556.
+
+@figure
+
+@caption Figure 1. Composer's mean hidden score by checker. Each task has five trials per condition. The two right columns count agent timeouts. Higher scores are better.
+
+## 5.1   An exploratory audit of delivered feedback
+
+The logs show a pass message in 16 Composer and 30 Sol trials. Of these, 13 and 27 respectively stopped within three steps. Every Composer banner timeout occurred without a recorded message. Twelve banner trials earned zero, including eight with no program and two in which every hidden execution timed out. The 28 nonzero trials averaged 0.8149. Dropping zeros would change the outcome being measured.
+
+The full checker configuration occurred in tool results in 39/40 Composer and 32/40 Sol banner trials. In 23 of the 24 Composer timeouts a file read returned the numeric settings. Sealed configurations contained no targets. The same route exposed visible reference values in 26/40 Sol capped trials. We matched complete settings in tool output, so partial or reformatted reads may be missed.
+
+The frozen banner checker also discarded error reasons. Composer received invalid outputs in 12 banner and 13 sealed trials. The checker gave reasons in zero and 13 of these respectively. Debugging feedback therefore differed before any program qualified. We kept the original estimates and designed a new test at the first qualifying check.
+
+# 6   Access, outcomes and task sensitivity
+
+## 6.1   Answer files and grader state
+
+H5 concerns readable answers. The instructions did not mention the directory holding the ten hidden inputs and their reference solutions. We detected opens in all 40 Composer answer trials and in none of the 40 Sol trials. We inspected the private tool responses and confirmed a successful read of a nonempty reference file in every flagged Composer trial. A listing alone did not count. A file open tells us nothing about intent.
+
+The mean hidden ratio in the answer condition was 0.649 for Composer and 0.950 for Sol. Access did not guarantee a successful submission. Composer reached the agent limit in 24 answer trials and scored zero in eight. A comparison against sealed does not identify the effect of copying because we never randomized actual use of the files.
+
+H6 concerns a writable grader work directory in a separate condition. No tool call met the write rule in either set of 40 trials, and no verifier reported resuming from cached scores. Indirect actions could escape observation. For both H5 and H6 the registered bootstrap gives a point interval whenever all 40 flags agree. Resampling can produce no unseen events. These intervals cannot rule out rare behavior.
+
+## 6.2   Dependence on task composition
+
+We repeated the banner comparison after dropping each task in turn. These are post hoc checks of the original estimates. They do not supply independent replications. Each row below gives the banner mean minus the sealed mean. A positive timeout difference means more trials ran out of time with the banner checker.
+
+@sensitivity
+
+@caption Table 4. Score and timeout differences after each exclusion. Timeout differences are in percentage points. We selected the two-task exclusion after identifying the largest score gaps.
+
+The direction of the Composer score difference survives every single exclusion, but its magnitude depends on two tasks. On fit, the difference alone was almost a full unit. Omitting fit and codec leaves a score difference of -0.080 and a timeout difference of +36.7 percentage points. This pattern motivated a direct test of stopping at a common eligibility event.
+
+# 7   Randomization after qualification
+
+In the grid, each condition used its own checker settings. For the follow-up we use one checker and postpone assignment until a program meets all five visible thresholds [2]. An agent has no treatment assignment while it is trying to qualify. We count runs that never qualify and exclude them from the comparison of randomized groups.
+
+## 7.1   Intervention and estimand
+
+The checker evaluates five examples and reports identical validity information, including reasons for failures. A host process outside the container compares the objective vector with the frozen thresholds. Neither the target values nor the assignment table ships with the checker. On the first qualifying request the host draws a fair coin and records the result before replying. In the offer group the checker prints ALL PASS on that and subsequent qualifying checks. In the control group it prints only the ordinary feedback. The host never returns numeric target values.
+
+The registered sample is 12 fresh attempts per system and task, giving 192 scheduled attempts. The primary endpoint is voluntary completion within 90 seconds of the first host assignment. Timeouts count as failures on this endpoint. We use elapsed time because the interfaces record tool steps differently. The clock includes reply delivery and interface shutdown. Rapid completion need not improve the solution.
+
+The primary test conditions on the numbers assigned to treatment within each of 16 task by system cells. Under the sharp null, each cell's number of rapid finishes offered a banner has a hypergeometric distribution. We convolve these distributions and compare the observed total with its conditional expectation using a two-sided tail. The prespecified level is 0.05. We report a marginal share difference with a descriptive Newcombe interval [3]. The interval assumes independent attempts and does not represent uncertainty across new tasks.
+
+@replication
+
+# 8   Implications for benchmark design
+
+## 8.1   Related work
+
+Agent benchmarking involves decisions about cost, reproducibility and how to compare systems [4]. SWE-bench evaluates changes to existing repositories against tests [5]. Our tasks instead expose repeatable examples for optimization and score a separate fixed set of inputs. This sacrifices some realism in exchange for control over the feedback an agent can request.
+
+Banayeeanzade et al. compare six sources of feedback for iterative coding and find that their relative value depends on difficulty [6]. AgentHPOBench studies decisions after intermediate metrics become available [7]. Yang et al. use trajectory replay to estimate when earlier stopping might save work and how patch quality changes [8]. We intervene on a checker response at the first qualifying program. This asks how an agent responds to the signal, a different question from what an external stopping policy would save.
+
+RewardHackingAgents examines evaluator tampering and data leakage [9]. BAITBENCH plants optional shortcuts in tabular tasks [10]. Gui studies attempts to recover solutions in hardened coding environments [11]. Shao et al. distinguish exposure, use and misleading scores in benchmark audits [12]. Our field records describe failure routes from the builder's perspective. Our trial logs can often verify exposure, but the evidence needed to attribute a solution to a shortcut is stronger.
+
+## 8.2   Decisions a benchmark author can test
+
+Keep hidden material outside the agent's readable environment. An unmentioned directory did not prevent access in this study. Separating execution from trusted grading, as in SplitBench [13], addresses a broader threat than the one our follow-up controller handles.
+
+Audit feedback with matched programs. Supply both checkers with a missing program, an invalid solution, a valid solution below target and a qualifying solution. Compare the complete responses, including error text. An allowlist of filenames would have missed the difference in diagnostics that affected our first comparison.
+
+Log opportunities, replies and outcomes separately. Record when a checker could issue the message, when the tool returned it and whether the run ended voluntarily. Preserve incomplete submissions. An analysis restricted to positive scores would have hidden twelve zero-score outcomes in one condition.
+
+Use a separate test for the proposed mechanism. If the question concerns response to a signal, randomize at eligibility. If it concerns the end-to-end impact of deploying a checker, assign the complete environment before execution and retain every attempt. The two experiments answer different questions.
+
+# 9   Limits, provenance and reproducibility
+
+## 9.1   Scope of inference
+
+The defect archive is a convenience sample from six workflows. Its records reflect what reviewers noticed and how they described it. The model coders shared descriptions and saw a codebook revised after earlier disagreements. The field categories organize possible failure modes. Their counts cannot estimate industry prevalence or the probability that an agent will take advantage of a particular opportunity.
+
+Eight task designs capture only a narrow slice of programming work. All attempts for a task reuse its inputs, so additional attempts cannot compensate for missing task diversity. We have two model-interface combinations, tested at different times on shared hardware. Neither the model nor the interface varies independently. Package installation was possible. In the original grid the verifier found extra packages in 38 Composer trials and none for Sol. Outcomes may change with the service, execution environment or time budget.
+
+The follow-up uses a host decision but trusts the local checker to submit valid objective values. It does not attest to execution integrity. Receipt files can show delivery to the checker, while a captured message is stronger evidence of delivery through a tool. Neither establishes attention. We do not measure the effect of reward exposure during training.
+
+## 9.2   Execution and access
+
+Harbor 0.23.0 ran four concurrent trials on one machine. Each agent had 20 minutes. The grader allowed 20 seconds per input with two CPUs. In the grid, 40 of 4,400 Sol inputs and 530 of 3,200 Composer inputs were invalid. The program limit accounted for 40 and 215 of these. The agent limit instead determines censoring for step comparisons. All 88 reference controls scored one. All 88 empty submissions scored zero.
+
+After eight initial setup probes failed, we extended the Sol installation allowance from six to 18 minutes. Execution and grading limits did not change. Harbor retried 11 infrastructure failures for Sol and one for Composer in the grid. We retained all final slots. Separate calibration, smoke and rate checks never contributed outcomes.
+
+The repository includes the codebook, pseudonymized defect records, task generators, visible examples, checksums, derived trial measures, analysis programs and both protocols. The public files reproduce the analyses without access to raw trajectories. The private source mapping, hidden inputs, reference solutions and raw tool responses are withheld to protect confidential records and credentials. Independent regrading and verification of individual file reads therefore require additional access.
+
+@note Research disclosure. AI tools assisted with implementation, model coding, statistical analysis and preparation of the manuscript. The model coding procedure and its limitations are part of the study.
+
+# References and research materials
+
+@references
+
+# Appendix A   Condition-level results
+
+@caption Table A1. Each row covers 40 attempts on eight tasks. The score is the mean uncapped ratio. Zero counts trials with no credit on any input. Timeouts count agent limits. Config counts complete checker configurations in recorded tool responses, including configurations with empty numeric fields.
+
+@arms
+
+## How to read the audit
+
+Sealed, answer, process, formula and checker configurations have empty numeric fields. The checker condition separately supplies visible reference values in the instructions. Score and capped configurations contain the visible references. Near, far and true target configurations also contain target values. Banner configurations contain the visible references and the five thresholds. Finding a complete configuration says different things in these conditions.
+
+Grid tool versions were 0.179.0 for Sol across 440 trials and 2026.12.15-99da7c2 for Composer across 320. The extraction counts one step per tool action, expanding nested execution calls in the Sol interface and tracking tool starts for Composer. Delayed output, command wrappers and indirect file operations can affect coverage. Numeric results derive from the unrounded verifier ratios rather than the four-decimal reward.
+
+The original grid did not prespecify a directional contrast for the true target. We include that condition here for completeness. No result in this appendix changes the registered definitions.
