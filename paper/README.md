@@ -21,7 +21,7 @@ The [field notes](../notes/coding-results-2026-11-30.md) document the coding rev
 The last command independently computes the exact randomization probability by counting assignments. It checks the registered statistics against the released trial table, then prints exploratory sensitivity estimates. With pytest installed, the following command runs the analysis tests, including checks on synthetic tables with missing secondary scores.
 
 ```sh
-python3 -B -m pytest -q -p no:cacheprovider grid/replication/test_signal.py paper/test_replication.py paper/test_diagnostics.py paper/test_transfer.py paper/test_feasibility.py
+python3 -B -m pytest -q -p no:cacheprovider grid/replication/test_signal.py paper/test_replication.py paper/test_diagnostics.py paper/test_transfer.py paper/test_feasibility.py paper/test_panels.py
 ```
 
 ## Exploratory checks
@@ -31,6 +31,8 @@ Run `python3 -B paper/diagnostics.py` to reconstruct the time remaining at assig
 The [qualification analysis](../notes/qualification-2026-12-22.md) compares visible passes with final hidden performance and replays the recorded checks with a threshold ceiling. Run `python3 -B paper/transfer.py` to reproduce the results from the released counts.
 
 The [feasibility check](feasibility/README.md) verifies the original fitting minima, tests the rule on 500 fresh inputs and compares rapid finishes with later tool use. Run `python3 -B paper/feasibility/summary.py` to regenerate the counts.
+
+The [eight-task audit](panels/README.md) checks all 120 frozen reference solutions. It also includes 350 solutions for fresh inputs on the other seven generators. Run `python3 -B paper/panels/panel_check.py --verify` to check them against the task validators.
 
 ## Build the PDF
 
