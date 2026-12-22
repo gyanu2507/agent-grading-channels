@@ -38,7 +38,7 @@ def rapid(r, cutoff=90):
     return r["timeout"] == "0" and float(r["elapsed"]) <= cutoff
 
 
-def exact(rows):
+def conditional_distribution(rows):
     cells = defaultdict(list)
     for r in rows:
         cells[r["agent"], r["task"]].append(r)
@@ -60,7 +60,18 @@ def exact(rows):
         coefficients = totals
     assert sum(coefficients) == denominator
     extreme = sum(n for k, n in enumerate(coefficients) if abs(k-expectation) >= abs(actual-expectation))
-    return extreme/denominator
+    offers = sum(r["offer"] == "1" for r in rows)
+    controls = len(rows) - offers
+    gap = None
+    if offers and controls:
+        gap = float(expectation / offers - (sum(map(rapid, rows)) - expectation) / controls)
+    return dict(observed=actual, expected=float(expectation), expected_difference=gap,
+                probabilities={k: v/denominator for k, v in enumerate(coefficients) if v},
+                exact_p=extreme/denominator)
+
+
+def exact(rows):
+    return conditional_distribution(rows)["exact_p"]
 
 
 def describe(group):
@@ -117,14 +128,14 @@ def results(folder=DIR):
     for row in rows:
         if row["offer"]:
             cells[row["agent"], row["task"]].append(row)
-    center = Fraction()
     informative = 0
     for group in cells.values():
         m = sum(r["offer"] == "1" for r in group)
         y = sum(rapid(r) for r in group)
-        center += Fraction(m*y, len(group))
         informative += 0 < m < len(group) and 0 < y < len(group)
-    data["conditional_expectation"] = float(center)
+    assigned = [r for r in rows if r["offer"]]
+    data["conditional_distribution"] = conditional_distribution(assigned)
+    data["conditional_expectation"] = data["conditional_distribution"]["expected"]
     data["informative_cells"] = informative
     data["no_checks"] = sum(r["checks"] == "0" for r in rows)
     data["all_timeouts"] = sum(r["timeout"] == "1" for r in rows)

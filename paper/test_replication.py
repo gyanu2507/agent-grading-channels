@@ -66,3 +66,22 @@ def test_unobserved_endpoint_rejected(tmp_path):
     write(path, rows)
     with pytest.raises(AssertionError):
         observed.report(path)
+
+
+def test_conditional_distribution():
+    # One block always contributes a success. The other has three possible assignments.
+    fixed = dict(agent="sol", task="cache", offer="1", elapsed="20", timeout="0")
+    rows = [fixed, dict(fixed, offer="0"), dict(fixed, task="pack"),
+            dict(fixed, task="pack", offer="0", elapsed="95"),
+            dict(fixed, task="pack", offer="0", elapsed="115")]
+    result = replication.conditional_distribution(rows)
+    assert result["observed"] == 2
+    assert result["probabilities"] == {1: 2/3, 2: 1/3}
+    assert result["expected"] == pytest.approx(4/3)
+    assert result["expected_difference"] == pytest.approx(4/6 - (3 - 4/3)/3)
+    assert result["exact_p"] == pytest.approx(1/3)
+    assert replication.conditional_distribution(list(reversed(rows))) == result
+    single = replication.conditional_distribution([fixed])
+    assert single["probabilities"] == {1: 1}
+    assert single["expected_difference"] is None
+    assert single["exact_p"] == 1
