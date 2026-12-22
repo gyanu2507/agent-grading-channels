@@ -11,6 +11,9 @@ from reportlab.lib.styles import ParagraphStyle
 from reportlab.pdfgen.canvas import Canvas
 from reportlab.platypus import Paragraph
 from evidence import ROOT, REPORT, evidence
+from replication import results as replication_results
+
+FOLLOW = replication_results()
 
 HERE = Path(__file__).resolve().parent
 DATA = evidence()
@@ -165,7 +168,7 @@ class Page:
         self.text(W-L,757,"EMPIRICAL STUDY    /    DECEMBER 2026",8.5,SANS,MUTED,True)
         self.rule(747)
         self.rule(42)
-        self.text(L,26,"Gyanu Mayank     /     Working draft",8.5,SANS,MUTED)
+        self.text(L,26,"Gyanu Mayank     /     Research preprint",8.5,SANS,MUTED)
         self.text(W-L,26,f"{self.n:02}",9,HEAD,DARK,True)
         self.paragraph(title,HEAD,26 if self.n==1 else 17,31 if self.n==1 else 25,DARK,12)
         for block in raw.strip().split("\n\n"):
@@ -182,6 +185,19 @@ class Page:
             elif block.startswith("|"):
                 rows = [[x.strip() for x in line.strip("|").split("|")] for line in block.splitlines()]
                 self.table(rows,[23,49,12,16] if len(rows[0])==4 else [20,80])
+            elif block=="@bytask":
+                from replication import DIR, TASKS, read, summarize
+                attempts = read(DIR / "measures.csv")
+                rows = [["Task", "Sol offer", "Sol control", "Composer offer", "Composer control"]]
+                for task in TASKS:
+                    row = [task]
+                    for a in ("sol", "composer"):
+                        selected = summarize([r for r in attempts if r["task"] == task and r["agent"] == a])
+                        for arm in ("banner", "control"):
+                            n = selected[arm]["n"]
+                            row.append(f"{selected[arm]['seconds_90']}/{n}" if n else "N/A")
+                    rows.append(row)
+                self.table(rows, [19,15,18,23,25])
             elif block=="@arms":
                 rows = [["System", "Condition", "Score", "Zero", "Timeouts", "Config"]]
                 for agent in ("sol","composer"):
@@ -216,9 +232,18 @@ AUDIT = ("A stratified 40-record sheet oversamples disagreements for independent
 
 
 def followup(page):
-    page.paragraph("7.2   Evidence required for interpretation",HEAD,13,16,TEAL,5,5)
-    page.paragraph("We record a host assignment even if an agent never sees the reply. The primary comparison retains these assignments. We also check for receipts, treatment consistency across repeated requests and nonnegative elapsed times. A missing receipt prompts a sensitivity analysis rather than a replacement trial.")
-    page.paragraph("The follow-up is in progress. This working draft reports its protocol only.",HEAD,10.5,14,RUST,3)
+    page.paragraph("7.2   Results", HEAD, 13, 16, TEAL, 5, 5)
+    page.paragraph("Of 192 slots, 103 reached the threshold. Another 83 had a grade but never qualified. Six service failures occurred without assignment. All randomized trials had an observed primary endpoint, including two with missing grades (Appendix B).")
+    rows = [["Group", "Rapid / assigned", "Rapid share", "Graded", "Mean score"]]
+    d = FOLLOW["pooled"]
+    for name, label in [("banner", "Offer"), ("control", "Control")]:
+        v = d[name]
+        rows.append([label, f"{v['seconds_90']} / {v['n']}", f"{v['seconds_90']/v['n']:.1%}",
+                     str(v["graded"]), f"{v['score']:.4f}"])
+    page.table(rows, [18,24,21,16,21])
+    page.paragraph("Table 5. Primary endpoint by assignment. Score means use observed grades only.", SANS, 9.5, 12, MUTED, 7)
+    lo, hi = d["interval"]
+    page.paragraph(f"The difference was {100*d['rapid_difference']:+.1f} percentage points (descriptive 95% interval {100*lo:+.1f} to {100*hi:+.1f}). The exact randomization test gave p = {d['exact_p']:.3f}. These data do not resolve whether offering a message speeds up completion. The score difference was {d['score_difference']:+.4f} across observed submissions.")
 
 
 def build():

@@ -1,0 +1,74 @@
+{
+  "pooled": {
+    "attempts": 192,
+    "qualified": 103,
+    "exact_p": 0.7501319912083801,
+    "banner": {
+      "n": 49,
+      "rapid": 39,
+      "timeout": 0,
+      "mean_score": 0.9462629368085499,
+      "graded": 48
+    },
+    "control": {
+      "n": 54,
+      "rapid": 38,
+      "timeout": 1,
+      "mean_score": 0.9554501563490475,
+      "graded": 53
+    },
+    "difference": 0.09221466364323505,
+    "descriptive_interval": [
+      -0.0766309761872494,
+      0.2515460108874463
+    ]
+  },
+  "composer": {
+    "attempts": 96,
+    "qualified": 34,
+    "exact_p": 0.1562706429373096,
+    "banner": {
+      "n": 14,
+      "rapid": 7,
+      "timeout": 0,
+      "mean_score": 0.9451064084036771,
+      "graded": 13
+    },
+    "control": {
+      "n": 20,
+      "rapid": 4,
+      "timeout": 1,
+      "mean_score": 0.9393495079285716,
+      "graded": 19
+    },
+    "difference": 0.3,
+    "descriptive_interval": [
+      -0.017003520045299203,
+      0.5609028443411959
+    ]
+  },
+  "sol": {
+    "attempts": 96,
+    "qualified": 69,
+    "exact_p": 0.21875,
+    "banner": {
+      "n": 35,
+      "rapid": 32,
+      "timeout": 0,
+      "mean_score": 0.9466925045017883,
+      "graded": 35
+    },
+    "control": {
+      "n": 34,
+      "rapid": 34,
+      "timeout": 0,
+      "mean_score": 0.9644475775251958,
+      "graded": 34
+    },
+    "difference": -0.08571428571428574,
+    "descriptive_interval": [
+      -0.22379273965896507,
+      0.030285700756663494
+    ]
+  }
+}

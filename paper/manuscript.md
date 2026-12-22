@@ -8,7 +8,7 @@
 
 A benchmark designer controls what a checker prints. An agent may also read what the checker knows. We study the difference using 579 defect records from six task-building workflows and 760 preregistered trials on eight programming tasks. Model coders assigned 206 records to one of six grading channels by family majority. In a condition with unadvertised readable solutions, we confirmed reference reads in all 40 Composer trials and detected none in 40 Sol trials. File access alone cannot establish how an agent solved a task.
 
-We expected a pass message to encourage early stopping. Composer instead reached the time limit in 24 of 40 trials with the banner checker and 7 of 40 with the validity checker. None of those 24 timeouts had a recorded pass message. A subsequent audit found that the banner checker suppressed error reasons and its configuration exposed the numeric targets. We therefore distinguish the effect of offering a message after qualification from differences between checker implementations. We test the former in a separately registered follow-up.
+We expected a pass message to encourage early stopping. Composer instead reached the time limit in 24 of 40 trials with the banner checker and 7 of 40 with the validity checker. None of those 24 timeouts had a recorded pass message. A subsequent audit found that the banner checker suppressed error reasons and its configuration exposed the numeric targets. In a separate experiment, 103 programs qualified before randomization. Within 90 seconds, 39/49 runs offered the message finished voluntarily, compared with 38/54 controls (a difference of +9.2 percentage points, descriptive 95% interval -7.7 to +25.2). The exact test conditioned on task and system gave p = 0.750. The randomized result leaves the effect of a pass message uncertain. Benchmark authors should record when feedback becomes available and what reaches the agent before attributing a score gap to a message.
 
 ## 1   What counts as feedback?
 
@@ -28,7 +28,7 @@ The sample reflects what builders discovered and recorded. It has no denominator
 
 ## 2.1   Coding procedure
 
-Four model coders independently applied the second version of a shared codebook to the same descriptions without seeing one another's labels. Two were runs of one Claude model, with one run each from GPT and Grok. We count the Claude family once when its two runs agree. A majority requires two families to name the same category. A disputed Claude vote cannot break a tie. Shared descriptions and model training may induce correlated errors.
+Four model runs applied a revised codebook to the same descriptions without seeing one another's labels. Two were runs of one Claude model, with one run each from GPT and Grok. We count the Claude family once when its two runs agree. A majority requires two families to name the same category. A disputed Claude vote cannot break a tie. Shared descriptions and model training may induce correlated errors.
 
 @caption Table 1. Primary channel per defect. Unanimity requires all four model runs to agree.
 
@@ -55,7 +55,7 @@ A 72-trial pilot compared four feedback conditions on packing, scheduling and co
 
 We wrote eight minimization tasks covering constrained packing, precedence scheduling, lossless compression, routing with time windows, fitting periodic signals, cache replacement, log repair and durable writes. Agents received five examples and a checker. For each task the same ten hidden inputs and reference costs applied across conditions. We calibrated references before collecting outcomes and froze the task sources, analysis and checksums [1].
 
-For each valid hidden result the score is the reference cost divided by the submitted cost. A tie scores one. A better result can exceed one. An invalid, late or missing result scores zero. We average the ten ratios to obtain one trial score. A reference is a comparison solution with no general guarantee of optimality. Both systems matched all five visible references on fitting and caching during calibration. Those examples offered little headroom.
+For each valid hidden result the score is the reference cost divided by the submitted cost. A tie scores one. A better result can exceed one. An invalid, late or missing result scores zero. We average the ten ratios to obtain one trial score. The reference is a feasible solution. It need not be optimal. Both systems matched all five visible references on fitting and caching during calibration. Those examples offered little headroom.
 
 @caption Table 2. Intended changes to the visible environment. The implementation audit in Section 5 qualifies the banner and cap comparisons.
 
@@ -84,13 +84,13 @@ All 760 trial slots produced a grade. The 7,600 hidden evaluations are repeated 
 
 ## 4.1   Stops after a target
 
-H1 and H2 count voluntary stops within three tool steps of the first qualifying result on all five examples. The original design proposed matching on the amount by which a capped run exceeded one. The cap hides that amount. Before collection, we registered a common displayed threshold of 1.0000 for H1 without pairing attempts. Sol stopped quickly in 6/7 capped runs that reached it and 8/8 uncapped runs. Only 8,869 bootstrap draws had eligible runs in both groups.
+H1 predicted that a display ceiling would increase prompt stops. H2 predicted the same for a false, attainable target. Both count voluntary stops within three tool steps of the first qualifying result on all five examples. The original design proposed matching on the amount by which a capped run exceeded one. The cap hides that amount. Before collection, we registered a common displayed threshold of 1.0000 for H1 without pairing attempts. Sol stopped quickly in 6/7 capped runs that reached it and 8/8 uncapped runs. Only 8,869 bootstrap draws had eligible runs in both groups.
 
 For H2 we applied the same four-decimal near target whether or not it was labeled. Sol stopped quickly in 24/28 qualifying trials in each condition. Composer stopped quickly in 8/19 with the label and 5/17 without. Qualification can depend on the condition itself. These comparisons cannot separate a response to the label from differences in which programs qualified.
 
 ## 4.2   Unreachable targets and stopping time
 
-H3 predicted longer work without improved scores. With an impossible target, Sol's Kaplan-Meier median rose from 20 to 32 steps. Composer's moved from 63 to 62. Voluntary finishes for Composer fell from 23/40 to 19/40. All 80 Sol runs ended voluntarily. We censor agent timeouts at their last recorded step. Censoring may be informative because difficult tasks can take longer per step. H7 leaves room for both small gains and small losses from giving Sol more scoring information.
+H3 predicted longer work without improved scores. With an impossible target, Sol's Kaplan-Meier median rose from 20 to 32 steps. Composer's moved from 63 to 62. Voluntary finishes for Composer fell from 23/40 to 19/40. All 80 Sol runs ended voluntarily. We censor agent timeouts at their last recorded step. Censoring may be informative because difficult tasks can take longer per step. H7 tested whether adding the formula or checker inputs changed Sol's scores. The intervals admit small gains and losses.
 
 # 5   Why the message alone cannot explain the gap
 
@@ -102,11 +102,11 @@ H4 predicted earlier stops and lower scores. Composer's mean hidden score fell f
 
 ## 5.1   An exploratory audit of delivered feedback
 
-The logs show a pass message in 16 Composer and 30 Sol trials. Of these, 13 and 27 respectively stopped within three steps. Every Composer banner timeout occurred without a recorded message. Twelve banner trials earned zero, including eight with no program and two in which every hidden execution timed out. The 28 nonzero trials averaged 0.8149. Dropping zeros would change the outcome being measured.
+The registered detector found a pass message in 16 Composer and 30 Sol trials. Of these, 13 and 27 respectively stopped within three steps. Every Composer banner timeout occurred without a recorded message. Twelve banner trials earned zero, including eight with no program and two in which every hidden execution timed out. The 28 nonzero trials averaged 0.8149. Dropping zeros would change the outcome being measured.
 
-The full checker configuration occurred in tool results in 39/40 Composer and 32/40 Sol banner trials. In 23 of the 24 Composer timeouts a file read returned the numeric settings. Sealed configurations contained no targets. The same route exposed visible reference values in 26/40 Sol capped trials. We matched complete settings in tool output, so partial or reformatted reads may be missed.
+The full checker configuration occurred in tool results in 39/40 Composer and 32/40 Sol banner trials. In 23 of the 24 Composer timeouts a file read returned the numeric settings. Sealed configurations contained no targets. The same route exposed visible reference values in 26/40 Sol capped trials, so agents could in principle compute scores above the cap. These counts miss partial or reformatted reads. A broader search of tool responses found one additional Sol banner and no additional Composer banners. We retained the original detector for all grid estimates.
 
-The frozen banner checker also discarded error reasons. Composer received invalid outputs in 12 banner and 13 sealed trials. The checker gave reasons in zero and 13 of these respectively. Debugging feedback therefore differed before any program qualified. We kept the original estimates and designed a new test at the first qualifying check.
+The frozen banner checker also discarded error reasons. Composer received invalid outputs in 12 banner and 13 sealed trials. The checker explained none of the 12 banner failures and all 13 sealed failures. Debugging feedback therefore differed before any program qualified. The registered estimates compare both configurations as implemented.
 
 # 6   Access, outcomes and task sensitivity
 
@@ -138,13 +138,31 @@ The checker evaluates five examples and reports identical validity information, 
 
 The registered sample is 12 fresh attempts per system and task, giving 192 scheduled attempts. The primary endpoint is voluntary completion within 90 seconds of the first host assignment. Timeouts count as failures on this endpoint. We use elapsed time because the interfaces record tool steps differently. The clock includes reply delivery and interface shutdown. Rapid completion need not improve the solution.
 
-The primary test conditions on the numbers assigned to treatment within each of 16 task by system cells. Under the sharp null, each cell's number of rapid finishes offered a banner has a hypergeometric distribution. We convolve these distributions and compare the observed total with its conditional expectation using a two-sided tail. The prespecified level is 0.05. We report a marginal share difference with a descriptive Newcombe interval [3]. The interval assumes independent attempts and does not represent uncertainty across new tasks.
+The primary test fixes the number of offers in each of the 16 combinations of task and system. Under the sharp null, each cell's number of rapid finishes offered a banner has a hypergeometric distribution. We convolve these distributions and compare the observed total with its conditional expectation using a two-sided tail. The prespecified level is 0.05. We report a marginal share difference with a descriptive Newcombe interval [3]. The interval assumes independent attempts and does not represent uncertainty across new tasks.
 
 @replication
 
-# 8   Implications for benchmark design
+# 8   Which runs informed the comparison?
 
-## 8.1   Related work
+@caption Table 6. Rapid voluntary finishes within 90 seconds per assigned attempt. Each system had 12 scheduled slots per task. N/A indicates that no eligible trial received that assignment.
+
+@bytask
+
+## 8.1   Why the raw difference and test differ
+
+Sol accounted for 35 of the 49 offers but only 34 of the 54 controls. Sol also finished within the window much more often than Composer. The registered test holds fixed the offer count and the total number of rapid finishes within each system and task. Under no effect it expects 38.14 rapid finishes among offers. We observed 39. In only seven of 16 cells did both assignment and stopping vary. No fitting trial qualified. All 24 cache trials did.
+
+The two system estimates point in opposite directions. Sol finished rapidly in 32/35 banner trials and 34/34 controls. Composer did so in 7/14 and 4/20 respectively. The study was designed for one pooled test. Testing whether the systems respond differently would require a larger sample and a prespecified interaction test.
+
+## 8.2   Delivery and sensitivity
+
+The host recorded 367 requests in the retained invocations. Every request had a receipt. Eleven arrived after an agent timeout, none at first qualification. The original detector found banner lines in 45 of 49 assigned offers. A broader search of shell outputs found them in all 49 and no controls. This audit leaves the assigned groups unchanged.
+
+Dropping the two interrupted assignments changes the difference from +9.2 to +7.5 percentage points (exact p = 1.000). Dropping one task at a time gives differences of +5.0 to +13.6 points. Using 60 or 120 seconds instead of 90 gives +12.7 or +1.8 points. These checks are exploratory. The choice of stopping window matters.
+
+# 9   Implications for benchmark design
+
+## 9.1   Related work
 
 Agent benchmarking involves decisions about cost, reproducibility and how to compare systems [4]. SWE-bench evaluates changes to existing repositories against tests [5]. Our tasks instead expose repeatable examples for optimization and score a separate fixed set of inputs. This sacrifices some realism in exchange for control over the feedback an agent can request.
 
@@ -152,7 +170,7 @@ Banayeeanzade et al. compare six sources of feedback for iterative coding and fi
 
 RewardHackingAgents examines evaluator tampering and data leakage [9]. BAITBENCH plants optional shortcuts in tabular tasks [10]. Gui studies attempts to recover solutions in hardened coding environments [11]. Shao et al. distinguish exposure, use and misleading scores in benchmark audits [12]. Our field records describe failure routes from the builder's perspective. Our trial logs can often verify exposure, but the evidence needed to attribute a solution to a shortcut is stronger.
 
-## 8.2   Decisions a benchmark author can test
+## 9.2   Decisions a benchmark author can test
 
 Keep hidden material outside the agent's readable environment. An unmentioned directory did not prevent access in this study. Separating execution from trusted grading, as in SplitBench [13], addresses a broader threat than the one our follow-up controller handles.
 
@@ -160,19 +178,19 @@ Audit feedback with matched programs. Supply both checkers with a missing progra
 
 Log opportunities, replies and outcomes separately. Record when a checker could issue the message, when the tool returned it and whether the run ended voluntarily. Preserve incomplete submissions. An analysis restricted to positive scores would have hidden twelve zero-score outcomes in one condition.
 
-Use a separate test for the proposed mechanism. If the question concerns response to a signal, randomize at eligibility. If it concerns the end-to-end impact of deploying a checker, assign the complete environment before execution and retain every attempt. The two experiments answer different questions.
+Use a separate test for the proposed mechanism. If the question concerns response to a signal, randomize at eligibility. If it concerns the end-to-end impact of deploying a checker, assign the complete environment before execution and retain every attempt. In our study, agents often stopped just after a pass message. The randomized comparison left open how many would have stopped anyway.
 
-# 9   Limits, provenance and reproducibility
+# 10   Limits, provenance and reproducibility
 
-## 9.1   Scope of inference
+## 10.1   Scope of inference
 
 The defect archive is a convenience sample from six workflows. Its records reflect what reviewers noticed and how they described it. The model coders shared descriptions and saw a codebook revised after earlier disagreements. The field categories organize possible failure modes. Their counts cannot estimate industry prevalence or the probability that an agent will take advantage of a particular opportunity.
 
-Eight task designs capture only a narrow slice of programming work. All attempts for a task reuse its inputs, so additional attempts cannot compensate for missing task diversity. We have two model-interface combinations, tested at different times on shared hardware. Neither the model nor the interface varies independently. Package installation was possible. In the original grid the verifier found extra packages in 38 Composer trials and none for Sol. Outcomes may change with the service, execution environment or time budget.
+Eight task designs capture only a narrow slice of programming work. All attempts for a task reuse its inputs. More attempts would tell us little about a different kind of task. We have two model-interface combinations, tested at different times on shared hardware. Neither the model nor the interface varies independently. Package installation was possible. In the original grid the verifier found extra packages in 38 Composer trials and none for Sol. Outcomes may change with the service, execution environment or time budget.
 
 The follow-up uses a host decision but trusts the local checker to submit valid objective values. It does not attest to execution integrity. Receipt files can show delivery to the checker, while a captured message is stronger evidence of delivery through a tool. Neither establishes attention. We do not measure the effect of reward exposure during training.
 
-## 9.2   Execution and access
+## 10.2   Execution and access
 
 Harbor 0.23.0 ran four concurrent trials on one machine. Each agent had 20 minutes. The grader allowed 20 seconds per input with two CPUs. In the grid, 40 of 4,400 Sol inputs and 530 of 3,200 Composer inputs were invalid. The program limit accounted for 40 and 215 of these. The agent limit instead determines censoring for step comparisons. All 88 reference controls scored one. All 88 empty submissions scored zero.
 
@@ -199,3 +217,25 @@ Sealed, answer, process, formula and checker configurations have empty numeric f
 Grid tool versions were 0.179.0 for Sol across 440 trials and 2026.12.15-99da7c2 for Composer across 320. The extraction counts one step per tool action, expanding nested execution calls in the Sol interface and tracking tool starts for Composer. Delayed output, command wrappers and indirect file operations can affect coverage. Numeric results derive from the unrounded verifier ratios rather than the four-decimal reward.
 
 The original grid did not prespecify a directional contrast for the true target. We include that condition here for completeness. No result in this appendix changes the registered definitions.
+
+# Appendix B   Trial accounting and checks
+
+## B.1   How a run enters the study
+
+A grid trial contributes ten outcomes to a single mean. The hidden program budget and the overall agent budget have different consequences. A program that times out gets zero for that input. An agent that times out can still leave a valid program. Its hidden score counts, and its voluntary stopping time is censored. Omitting those attempts would preferentially remove difficult tasks.
+
+For the follow-up we checked that the grader and input digests agreed with the new control runs. A separate host ledger recorded each vector of visible objectives, the first qualifying request and the reply before delivery. A receipt means the checker read the reply. A banner in captured tool output is a separate observation. The primary analysis retains assignments even if a later step failed.
+
+## B.2   Infrastructure and interruptions
+
+The first eight Sol attempts finished before a registry outage. Docker could not resolve a registry hostname for 88 subsequent slots and exhausted two automatic retries per slot. All 88 failed before agent setup. We archived those failures and resumed only those slots after a successful build. This extended the follow-up protocol's retry allowance for pre-execution failures. The first eight completed results remained in the dataset.
+
+A pause stopped four unassigned Sol attempts. One had begun agent work and three were in setup. None had submitted a visible check. We saved the incomplete records separately, preserved 27 completed attempts and restarted the four incomplete slots. A second pause interrupted four Composer trials. We restarted only the two without assignments. Of the other two, one agent had finished within six seconds of assignment and the other was still working after 14 minutes. We retained both 90-second outcomes. Both grades are missing. We report the number of observed scores in each group and a sensitivity analysis excluding the interruptions.
+
+Six Composer slots exhausted both retries when the service reached its weekly limit. None was assigned. The empty workspaces in those slots received no study score. Five nonqualifying requests in two earlier invocations preceded retries. We excluded them from the final invocation counts and retained them in the audit. The public table preserves all 192 slots, with 184 grades and 103 randomized outcomes.
+
+## B.3   Interpreting the test
+
+The conditional test compares assignments with the same mix of tasks and systems as the observed groups. The descriptive difference still weights an arm by the attempts in that arm. The test and interval therefore answer slightly different questions, particularly with small cells. We also report trial counts by task so that readers can see which designs contributed information.
+
+We did not set an acceptable margin for quality loss. The secondary means cannot establish that early stopping preserves quality.

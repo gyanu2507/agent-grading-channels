@@ -1,8 +1,10 @@
 # Agent grading channels
 
-How information about the grade reaches coding agents, and what the agents do with it. December 2026.
+[Read the preprint](output/pdf/grading-channels.pdf) or [reproduce the results](paper/README.md). December 2026.
 
-Agent benchmarks grade work with hidden tests, reference outputs and scorers. Information about that grade often reaches the agent during the run. This study sorts the ways it gets there into six channels, counts them in real task-building records, and then opens one channel at a time on otherwise identical tasks to measure the effect.
+Does a pass message make a coding agent stop sooner? We randomized the message when a program first met the visible targets. Of 103 eligible attempts, 39/49 offered the message and 38/54 controls finished within 90 seconds. The exact test accounting for task and system gave p = 0.750. The study leaves the effect uncertain. See the [replication protocol](grid/replication/README.md) and [trial accounting](grid/replication/analysis-notes.md).
+
+Agent benchmarks grade work with hidden tests, reference outputs and scorers. Information about that grade often reaches the agent during the run. This study sorts the ways it gets there into six channels, counts them in real task-building records, and compares how agents behave under different checker settings. A follow-up isolates the offer of a pass message.
 
 | Channel | The agent can... |
 | --- | --- |

@@ -1,8 +1,8 @@
 # What coding agents learn about their graders
 
-[Read the working draft](../output/pdf/grading-channels.pdf). The study combines a field inventory, a 72-trial pilot, the preregistered 760-trial grid and a separate experiment that assigns feedback after qualification.
+[Read the preprint](../output/pdf/grading-channels.pdf). The study combines a field inventory, a 72-trial pilot, the preregistered 760-trial grid and a separate experiment that assigns feedback after qualification.
 
-The replication is running. The draft describes its registered methods and contains no interim outcome estimates.
+The replication ended with 103 randomized outcomes across 192 scheduled slots. Six slots reached a service limit before randomization. Two interruptions after assignment left the stopping endpoint intact but prevented grading. See the [accounting notes](../grid/replication/analysis-notes.md) and [registered comparison with available grades](../grid/replication/results.json). The paper reports model agreement only for the field inventory.
 
 ## Rebuild the evidence
 
@@ -12,9 +12,17 @@ From the repository root, run the following commands with Python 3.12. The field
 python3 -B scripts/score_crossfamily.py
 python3 -B grid/tools/analyze.py grid/reports/grid-measures-sol.csv grid/reports/grid-measures-composer.csv
 python3 -B paper/evidence.py
+python3 -B grid/replication/observed.py
+python3 -B paper/replication.py
 ```
 
 The [field notes](../notes/coding-results-2026-11-30.md) document the coding revisions. The [grid notes](../notes/grid-results-2026-12-21.md) distinguish registered comparisons from the subsequent checker audit. The [follow-up protocol](../grid/replication/README.md) defines a separate randomization test. Raw records and hidden solutions stay private.
+
+The last command independently computes the exact randomization probability by counting assignments. It checks the registered statistics against the released trial table, then prints exploratory sensitivity estimates. With pytest installed, the following command runs the analysis tests, including checks on synthetic tables with missing secondary scores.
+
+```sh
+python3 -B -m pytest -q -p no:cacheprovider grid/replication/test_signal.py paper/test_replication.py
+```
 
 ## Build the PDF
 
