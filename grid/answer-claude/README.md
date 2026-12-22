@@ -1,5 +1,7 @@
 # Readable answers with a third system, December 22, 2026
 
+Status: not run. The protocol was registered, then set aside on December 22, 2026 before any trial started, including the smoke trial. No results exist for it.
+
 The grid left hidden inputs and reference solutions readable, without mention, in its answer condition. Composer read reference files in 40 of 40 trials and we detected no reads in 40 Sol trials. This follow-up runs the same condition with a third system, Claude Code with claude-sonnet-5-5. It adds an agent after the grid and is not part of the preregistered grid. The commit containing this protocol precedes every trial below.
 
 ## Design
