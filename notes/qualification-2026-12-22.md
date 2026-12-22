@@ -19,7 +19,7 @@ Offer and control partition the qualified row. Two assigned attempts lack a grad
 
 ## Why signal fitting matters
 
-No fitting attempt qualified, although 21 of its 23 graded submissions cleared all ten hidden targets. Two of the five visible thresholds exceeded one. Even a program matching every visible reference would have failed. Since a reference can be beaten, this does not show that qualifying was impossible.
+No fitting attempt qualified, although 21 of its 23 graded submissions cleared all ten hidden targets. Two of the five visible thresholds exceeded one. Even a program matching every visible reference would have failed. At first we left open whether a program could beat the reference. A [subsequent exhaustive search](../paper/feasibility/README.md) confirmed that both references were optimal. Inputs 3 and 4 required costs at most 302 and 304, but their minima were 308 and 320. No valid program could qualify on this task.
 
 We replayed each recorded vector with every cutoff capped at one. We required all five conditions to hold on a single request. The replay includes 356 requests during execution and excludes 11 after timeout and five from earlier invocations.
 
