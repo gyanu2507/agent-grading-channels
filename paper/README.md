@@ -21,12 +21,14 @@ The [field notes](../notes/coding-results-2026-11-30.md) document the coding rev
 The last command independently computes the exact randomization probability by counting assignments. It checks the registered statistics against the released trial table, then prints exploratory sensitivity estimates. With pytest installed, the following command runs the analysis tests, including checks on synthetic tables with missing secondary scores.
 
 ```sh
-python3 -B -m pytest -q -p no:cacheprovider grid/replication/test_signal.py paper/test_replication.py paper/test_diagnostics.py
+python3 -B -m pytest -q -p no:cacheprovider grid/replication/test_signal.py paper/test_replication.py paper/test_diagnostics.py paper/test_transfer.py
 ```
 
 ## Exploratory checks
 
 Run `python3 -B paper/diagnostics.py` to reconstruct the time remaining at assignment and compare the file-use indicators against the 80 answer trials. The timing calculation subtracts time spent before assignment from the 1,200-second limit. It checks that all 103 assigned runs had a full 120-second window available, then counts voluntary finishes with the original denominators. Only the 90-second pooled comparison was confirmatory. The command patterns can match failed calls and do not establish copying.
+
+The [qualification analysis](../notes/qualification-2026-12-22.md) compares visible passes with final hidden performance and replays the recorded checks with a threshold ceiling. Run `python3 -B paper/transfer.py` to reproduce the results from the released counts.
 
 ## Build the PDF
 
