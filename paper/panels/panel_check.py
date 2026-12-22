@@ -5,12 +5,13 @@ import csv
 import heapq
 import json
 import sys
+from concurrent.futures import ProcessPoolExecutor
 from importlib import import_module
 from pathlib import Path
 
 HERE = Path(__file__).resolve().parent
 TASKS = ("cache", "codec", "crashsafe", "fit", "pack", "replay", "route", "sched")
-SEEDS = range(7400001, 7400051)
+SEEDS = range(7400001, 7400501)
 
 
 def certifies(g, c):
@@ -119,15 +120,25 @@ def summarize(rows):
             if ok
             else None,
         }
-    assert len(rows) == 398
+    assert len(rows) == 48 + 7 * len(SEEDS)
     return result
 
 
-def report(verify=False, recompute=False):
+def verify_record(record):
+    item, r, recompute = record
+    name, seed = item["task"], item["seed"]
+    c, g = verify_case(name, seed, item["solution"], recompute)
+    assert c == int(r["cost"]), (name, seed, c, r["cost"])
+    if recompute:
+        assert g == int(r["greedy"]), (name, seed, g, r["greedy"])
+
+
+def report(verify=False, recompute=False, workers=1):
     with (HERE / "panels.csv").open() as f:
         rows = list(csv.DictReader(f))
     results = summarize(rows)
     index = {(r["task"], int(r["input"])): r for r in rows if r["split"] == "fresh"}
+    jobs = []
     with (HERE / "witnesses.jsonl").open() as f:
         for line in f:
             item = json.loads(line)
@@ -135,11 +146,16 @@ def report(verify=False, recompute=False):
             r = index.pop((name, seed))
             assert item["solution"]
             if verify or recompute:
-                c, g = verify_case(name, seed, item["solution"], recompute)
-                assert c == int(r["cost"]), (name, seed, c, r["cost"])
-                if recompute:
-                    assert g == int(r["greedy"]), (name, seed, g, r["greedy"])
+                jobs.append((item, r, recompute))
     assert not index
+    if workers == 1:
+        for job in jobs:
+            verify_record(job)
+    elif jobs:
+        with ProcessPoolExecutor(max_workers=workers) as pool:
+            for i, _ in enumerate(pool.map(verify_record, jobs, chunksize=3), start=1):
+                if i % 250 == 0:
+                    print(f"Verified {i} of {len(jobs)}", file=sys.stderr, flush=True)
     return results
 
 
@@ -153,5 +169,8 @@ if __name__ == "__main__":
     parser.add_argument(
         "--greedy", action="store_true", help="Also recompute baseline costs."
     )
+    parser.add_argument("--workers", type=int, default=1)
     args = parser.parse_args()
-    print(json.dumps(report(args.verify, args.greedy), indent=2))
+    if args.workers < 1:
+        parser.error("Use a positive worker count.")
+    print(json.dumps(report(args.verify, args.greedy, args.workers), indent=2))

@@ -32,7 +32,7 @@ The [qualification analysis](../notes/qualification-2026-12-22.md) compares visi
 
 The [feasibility check](feasibility/README.md) verifies the original fitting minima, tests the rule on 500 fresh inputs and compares rapid finishes with later tool use. Run `python3 -B paper/feasibility/summary.py` to regenerate the counts.
 
-The [eight-task audit](panels/README.md) checks all 120 frozen reference solutions. It also includes 350 solutions for fresh inputs on the other seven generators. Run `python3 -B paper/panels/panel_check.py --verify` to check them against the task validators.
+The [eight-task audit](panels/README.md) checks all 120 frozen reference solutions. The [matched extension](panels/extension.md) covers 100 sets per generator. It includes 3,500 candidates and a separate 500-input fitting replication. Run `python3 -B paper/panels/matched.py` to reproduce the prospective comparisons. Run `python3 -B paper/panels/panel_check.py --verify --workers 4` to check the candidates against the task validators.
 
 ## Build the PDF
 

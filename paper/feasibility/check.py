@@ -153,7 +153,11 @@ def main():
     parser.add_argument("--compare", type=Path)
     parser.add_argument("--repository", action="store_true")
     parser.add_argument("--output", type=Path)
-    parser.add_argument("--original-only", action="store_true")
+    selection = parser.add_mutually_exclusive_group()
+    selection.add_argument("--original-only", action="store_true")
+    selection.add_argument(
+        "--matched", action="store_true", help="Check the separate 500-seed extension."
+    )
     args = parser.parse_args()
     exe = args.binary.resolve()
     if args.compare:
@@ -177,8 +181,11 @@ def main():
                 1, ORIGINAL[i - 1] / score(inst, inst["initial"])
             )
     rows = []
+    blocks = [range(1, 6)] if args.original_only else [range(1, 6), SEEDS]
+    if args.matched:
+        blocks = [range(7400001, 7400501)]
     with ThreadPoolExecutor(max_workers=args.workers) as pool:
-        for block in [range(1, 6)] if args.original_only else [range(1, 6), SEEDS]:
+        for block in blocks:
             work = [pool.submit(check, i, exe, task) for i in block]
             for k, future in enumerate(as_completed(work), 1):
                 row = future.result()
