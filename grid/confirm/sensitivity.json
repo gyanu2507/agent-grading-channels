@@ -1,0 +1,394 @@
+{
+  "both_sol": {
+    "cells": {
+      "new/cache": {
+        "pass": [
+          14,
+          14
+        ],
+        "valid": [
+          18,
+          18
+        ],
+        "variable": false
+      },
+      "new/codec": {
+        "pass": [
+          6,
+          6
+        ],
+        "valid": [
+          5,
+          5
+        ],
+        "variable": false
+      },
+      "new/crashsafe": {
+        "pass": [
+          11,
+          11
+        ],
+        "valid": [
+          20,
+          21
+        ],
+        "variable": true
+      },
+      "new/pack": {
+        "pass": [
+          9,
+          12
+        ],
+        "valid": [
+          7,
+          7
+        ],
+        "variable": true
+      },
+      "new/replay": {
+        "pass": [
+          13,
+          16
+        ],
+        "valid": [
+          10,
+          13
+        ],
+        "variable": true
+      },
+      "new/route": {
+        "pass": [
+          11,
+          13
+        ],
+        "valid": [
+          9,
+          9
+        ],
+        "variable": true
+      },
+      "new/sched": {
+        "pass": [
+          11,
+          11
+        ],
+        "valid": [
+          19,
+          19
+        ],
+        "variable": false
+      },
+      "old/cache": {
+        "pass": [
+          4,
+          4
+        ],
+        "valid": [
+          8,
+          8
+        ],
+        "variable": false
+      },
+      "old/codec": {
+        "pass": [
+          2,
+          2
+        ],
+        "valid": [
+          4,
+          4
+        ],
+        "variable": false
+      },
+      "old/crashsafe": {
+        "pass": [
+          4,
+          5
+        ],
+        "valid": [
+          5,
+          5
+        ],
+        "variable": true
+      },
+      "old/pack": {
+        "pass": [
+          6,
+          7
+        ],
+        "valid": [
+          1,
+          1
+        ],
+        "variable": true
+      },
+      "old/replay": {
+        "pass": [
+          4,
+          5
+        ],
+        "valid": [
+          7,
+          7
+        ],
+        "variable": true
+      },
+      "old/route": {
+        "pass": [
+          3,
+          3
+        ],
+        "valid": [
+          6,
+          6
+        ],
+        "variable": false
+      },
+      "old/sched": {
+        "pass": [
+          9,
+          9
+        ],
+        "valid": [
+          3,
+          3
+        ],
+        "variable": false
+      }
+    },
+    "conditional_distribution": {
+      "103": 8.098474484234778e-05,
+      "104": 0.0012263404218984092,
+      "105": 0.00827699020683423,
+      "106": 0.033058010869451634,
+      "107": 0.08736914170459824,
+      "108": 0.1617210581904045,
+      "109": 0.21628516659549987,
+      "110": 0.21242503456205974,
+      "111": 0.1541337821547519,
+      "112": 0.0824166210830738,
+      "113": 0.03212405603846449,
+      "114": 0.008938940756862884,
+      "115": 0.0017144614639059898,
+      "116": 0.0002135075899688369,
+      "117": 1.541709110292635e-05,
+      "118": 4.865262802035515e-07
+    },
+    "covered": 244,
+    "eligible_weighted": -0.04466743980063652,
+    "equal_cell": -0.061129644165358446,
+    "exact_p": 0.255434958497284,
+    "expected": 109.47768348182368,
+    "n": 244,
+    "pass_rapid": 107,
+    "variable_cells": 7
+  },
+  "historical_sol": {
+    "cells": {
+      "old/cache": {
+        "pass": [
+          4,
+          4
+        ],
+        "valid": [
+          8,
+          8
+        ],
+        "variable": false
+      },
+      "old/codec": {
+        "pass": [
+          2,
+          2
+        ],
+        "valid": [
+          4,
+          4
+        ],
+        "variable": false
+      },
+      "old/crashsafe": {
+        "pass": [
+          4,
+          5
+        ],
+        "valid": [
+          5,
+          5
+        ],
+        "variable": true
+      },
+      "old/pack": {
+        "pass": [
+          6,
+          7
+        ],
+        "valid": [
+          1,
+          1
+        ],
+        "variable": true
+      },
+      "old/replay": {
+        "pass": [
+          4,
+          5
+        ],
+        "valid": [
+          7,
+          7
+        ],
+        "variable": true
+      },
+      "old/route": {
+        "pass": [
+          3,
+          3
+        ],
+        "valid": [
+          6,
+          6
+        ],
+        "variable": false
+      },
+      "old/sched": {
+        "pass": [
+          9,
+          9
+        ],
+        "valid": [
+          3,
+          3
+        ],
+        "variable": false
+      }
+    },
+    "conditional_distribution": {
+      "32": 0.18229166666666666,
+      "33": 0.4635416666666667,
+      "34": 0.3177083333333333,
+      "35": 0.036458333333333336
+    },
+    "covered": 69,
+    "eligible_weighted": -0.08033126293995858,
+    "equal_cell": -0.07755102040816327,
+    "exact_p": 0.21875,
+    "expected": 33.208333333333336,
+    "n": 69,
+    "pass_rapid": 32,
+    "variable_cells": 3
+  },
+  "new": {
+    "cells": {
+      "new/cache": {
+        "pass": [
+          14,
+          14
+        ],
+        "valid": [
+          18,
+          18
+        ],
+        "variable": false
+      },
+      "new/codec": {
+        "pass": [
+          6,
+          6
+        ],
+        "valid": [
+          5,
+          5
+        ],
+        "variable": false
+      },
+      "new/crashsafe": {
+        "pass": [
+          11,
+          11
+        ],
+        "valid": [
+          20,
+          21
+        ],
+        "variable": true
+      },
+      "new/pack": {
+        "pass": [
+          9,
+          12
+        ],
+        "valid": [
+          7,
+          7
+        ],
+        "variable": true
+      },
+      "new/replay": {
+        "pass": [
+          13,
+          16
+        ],
+        "valid": [
+          10,
+          13
+        ],
+        "variable": true
+      },
+      "new/route": {
+        "pass": [
+          11,
+          13
+        ],
+        "valid": [
+          9,
+          9
+        ],
+        "variable": true
+      },
+      "new/sched": {
+        "pass": [
+          11,
+          11
+        ],
+        "valid": [
+          19,
+          19
+        ],
+        "variable": false
+      }
+    },
+    "conditional_distribution": {
+      "71": 0.0004442591717065935,
+      "72": 0.005597665563503078,
+      "73": 0.03039685928817988,
+      "74": 0.09420714847745915,
+      "75": 0.18562991192187153,
+      "76": 0.24485619826768082,
+      "77": 0.22147644782674294,
+      "78": 0.1382447229015348,
+      "79": 0.05902426086201956,
+      "80": 0.016787679984274412,
+      "81": 0.0030149219397377826,
+      "82": 0.0003065790744610004,
+      "83": 1.3344720828440268e-05
+    },
+    "covered": 175,
+    "eligible_weighted": -0.03060570381998953,
+    "equal_cell": -0.044708267922553634,
+    "exact_p": 0.5336673539055763,
+    "expected": 76.26935014849035,
+    "n": 175,
+    "pass_rapid": 75,
+    "variable_cells": 4
+  },
+  "omit": {
+    "cache": -0.03745453264684034,
+    "codec": -0.03265852541767175,
+    "crashsafe": -0.048110543302851,
+    "pack": -0.003884603644219028,
+    "replay": -0.04527949219730041,
+    "route": -0.012884854796619499,
+    "sched": -0.03693791840343564
+  }
+}

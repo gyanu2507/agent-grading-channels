@@ -1,6 +1,6 @@
 # Immediate submission on fixed programs
 
-ALL PASS produced 95 immediate submissions in 384 decisions (24.7%), compared with 74 (19.3%) for validity alone. Among 85 discordant pairs, 53 favored the pass message and 32 favored validity alone. The difference was 5.47 percentage points. The descriptive within-task case bootstrap interval was 1.04 to 10.16 points. The raw two-sided exact p-value was 0.02946. Doubling it for the two planned studies gives 0.05891 until both tests are available. The interval describes case resampling and does not adjust for multiple tests.
+ALL PASS produced 95 immediate submissions in 384 decisions (24.7%), compared with 74 (19.3%) for validity alone. Among 85 discordant pairs, 53 favored the pass message and 32 favored validity alone. The difference was 5.47 percentage points. The descriptive within-task case bootstrap interval was 1.04 to 10.16 points. The raw two-sided exact p-value was 0.02946. The Holm-adjusted value across the two planned studies is 0.05891 after including the [free coding replication](../grid/confirm/results.md). The interval describes case resampling and does not adjust for multiple tests.
 
 | Model | Validity alone | ALL PASS | CHECK DONE |
 | --- | ---: | ---: | ---: |

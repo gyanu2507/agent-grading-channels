@@ -1,0 +1,439 @@
+{
+  "all": {
+    "assigned": 175,
+    "changed": 11,
+    "checks": 351,
+    "cost_usd": {
+      "mean": 0.10705195446428571,
+      "observed": 224,
+      "total": 23.9796378
+    },
+    "decreased": 3,
+    "duration": {
+      "mean": 217.50249161145516,
+      "observed": 224,
+      "total": 48720.55812096596
+    },
+    "early_checks": 0,
+    "elapsed": {
+      "mean": 19.00561970302037,
+      "observed": 175,
+      "total": 3325.9834480285645
+    },
+    "final_minus_initial": {
+      "mean": 0.001454698946981494,
+      "observed": 151,
+      "total": 0.2196595409942056
+    },
+    "first_receipts": 175,
+    "increased": 7,
+    "initial": {
+      "mean": 0.9304551574151252,
+      "observed": 151,
+      "total": 140.4987287696839
+    },
+    "late_checks": 0,
+    "missing_comparisons": 24,
+    "n": 224,
+    "n_cache_tokens": {
+      "mean": 381189.09821428574,
+      "observed": 224,
+      "total": 85386358
+    },
+    "n_input_tokens": {
+      "mean": 393585.0848214286,
+      "observed": 224,
+      "total": 88163059
+    },
+    "n_output_tokens": {
+      "mean": 4414.107142857143,
+      "observed": 224,
+      "total": 988760
+    },
+    "off_clock_assigned": 0,
+    "receipts": 351,
+    "score": {
+      "mean": 0.922495346558234,
+      "observed": 224,
+      "total": 206.6389576290444
+    },
+    "snapshots": 151,
+    "status": {
+      "complete": 223,
+      "execution": 1
+    },
+    "tokens": {
+      "mean": 397999.19196428574,
+      "observed": 224,
+      "total": 89151819
+    },
+    "tool_calls": {
+      "mean": 18.383928571428573,
+      "observed": 224,
+      "total": 4118
+    },
+    "unchanged": 140,
+    "within_seconds": {
+      "120": {
+        "no": 5,
+        "yes": 170
+      },
+      "30": {
+        "no": 25,
+        "yes": 150
+      },
+      "90": {
+        "no": 12,
+        "yes": 163
+      }
+    }
+  },
+  "by_arm": {
+    "banner": {
+      "assigned": 83,
+      "changed": 6,
+      "checks": 124,
+      "cost_usd": {
+        "mean": 0.10297799638554217,
+        "observed": 83,
+        "total": 8.5471737
+      },
+      "decreased": 2,
+      "duration": {
+        "mean": 208.31698402439255,
+        "observed": 83,
+        "total": 17290.309674024582
+      },
+      "early_checks": 0,
+      "elapsed": {
+        "mean": 21.173637206295886,
+        "observed": 83,
+        "total": 1757.4118881225586
+      },
+      "final_minus_initial": {
+        "mean": 0.0013591244903821472,
+        "observed": 75,
+        "total": 0.10193433677866104
+      },
+      "first_receipts": 83,
+      "increased": 4,
+      "initial": {
+        "mean": 0.9347581416195367,
+        "observed": 75,
+        "total": 70.10686062146526
+      },
+      "late_checks": 0,
+      "missing_comparisons": 8,
+      "n": 83,
+      "n_cache_tokens": {
+        "mean": 369248.156626506,
+        "observed": 83,
+        "total": 30647597
+      },
+      "n_input_tokens": {
+        "mean": 381269.5662650602,
+        "observed": 83,
+        "total": 31645374
+      },
+      "n_output_tokens": {
+        "mean": 4201.036144578313,
+        "observed": 83,
+        "total": 348686
+      },
+      "off_clock_assigned": 0,
+      "receipts": 124,
+      "score": {
+        "mean": 0.9322859773642492,
+        "observed": 83,
+        "total": 77.37973612123268
+      },
+      "snapshots": 75,
+      "status": {
+        "complete": 83
+      },
+      "tokens": {
+        "mean": 385470.6024096386,
+        "observed": 83,
+        "total": 31994060
+      },
+      "tool_calls": {
+        "mean": 18.132530120481928,
+        "observed": 83,
+        "total": 1505
+      },
+      "unchanged": 69,
+      "within_seconds": {
+        "120": {
+          "no": 4,
+          "yes": 79
+        },
+        "30": {
+          "no": 12,
+          "yes": 71
+        },
+        "90": {
+          "no": 8,
+          "yes": 75
+        }
+      }
+    },
+    "control": {
+      "assigned": 92,
+      "changed": 5,
+      "checks": 138,
+      "cost_usd": {
+        "mean": 0.10061274456521739,
+        "observed": 92,
+        "total": 9.2563725
+      },
+      "decreased": 1,
+      "duration": {
+        "mean": 207.64878812043563,
+        "observed": 92,
+        "total": 19103.688507080078
+      },
+      "early_checks": 0,
+      "elapsed": {
+        "mean": 17.049690868543543,
+        "observed": 92,
+        "total": 1568.5715599060059
+      },
+      "final_minus_initial": {
+        "mean": 0.0015490158449413757,
+        "observed": 76,
+        "total": 0.11772520421554455
+      },
+      "first_receipts": 92,
+      "increased": 3,
+      "initial": {
+        "mean": 0.9262087914239296,
+        "observed": 76,
+        "total": 70.39186814821865
+      },
+      "late_checks": 0,
+      "missing_comparisons": 16,
+      "n": 92,
+      "n_cache_tokens": {
+        "mean": 342905.0543478261,
+        "observed": 92,
+        "total": 31547265
+      },
+      "n_input_tokens": {
+        "mean": 354703.29347826086,
+        "observed": 92,
+        "total": 32632703
+      },
+      "n_output_tokens": {
+        "mean": 4272.576086956522,
+        "observed": 92,
+        "total": 393077
+      },
+      "off_clock_assigned": 0,
+      "receipts": 138,
+      "score": {
+        "mean": 0.9296594808611257,
+        "observed": 92,
+        "total": 85.52867223922355
+      },
+      "snapshots": 76,
+      "status": {
+        "complete": 92
+      },
+      "tokens": {
+        "mean": 358975.8695652174,
+        "observed": 92,
+        "total": 33025780
+      },
+      "tool_calls": {
+        "mean": 17.01086956521739,
+        "observed": 92,
+        "total": 1565
+      },
+      "unchanged": 71,
+      "within_seconds": {
+        "120": {
+          "no": 1,
+          "yes": 91
+        },
+        "30": {
+          "no": 13,
+          "yes": 79
+        },
+        "90": {
+          "no": 4,
+          "yes": 88
+        }
+      }
+    },
+    "unassigned": {
+      "assigned": 0,
+      "changed": 0,
+      "checks": 89,
+      "cost_usd": {
+        "mean": 0.1260426857142857,
+        "observed": 49,
+        "total": 6.1760916
+      },
+      "decreased": 0,
+      "duration": {
+        "mean": 251.56244775227137,
+        "observed": 49,
+        "total": 12326.559939861298
+      },
+      "early_checks": 0,
+      "elapsed": {
+        "mean": null,
+        "observed": 0,
+        "total": null
+      },
+      "final_minus_initial": {
+        "mean": null,
+        "observed": 0,
+        "total": null
+      },
+      "first_receipts": 0,
+      "increased": 0,
+      "initial": {
+        "mean": null,
+        "observed": 0,
+        "total": null
+      },
+      "late_checks": 0,
+      "missing_comparisons": 0,
+      "n": 49,
+      "n_cache_tokens": {
+        "mean": 473295.8367346939,
+        "observed": 49,
+        "total": 23191496
+      },
+      "n_input_tokens": {
+        "mean": 487448.612244898,
+        "observed": 49,
+        "total": 23884982
+      },
+      "n_output_tokens": {
+        "mean": 5040.755102040816,
+        "observed": 49,
+        "total": 246997
+      },
+      "off_clock_assigned": 0,
+      "receipts": 89,
+      "score": {
+        "mean": 0.8924601891548605,
+        "observed": 49,
+        "total": 43.73054926858816
+      },
+      "snapshots": 0,
+      "status": {
+        "complete": 48,
+        "execution": 1
+      },
+      "tokens": {
+        "mean": 492489.36734693876,
+        "observed": 49,
+        "total": 24131979
+      },
+      "tool_calls": {
+        "mean": 21.387755102040817,
+        "observed": 49,
+        "total": 1048
+      },
+      "unchanged": 0,
+      "within_seconds": {
+        "120": {},
+        "30": {},
+        "90": {}
+      }
+    }
+  },
+  "first_receipt": {
+    "attempts": 175,
+    "banner": {
+      "graded": 83,
+      "mean_score": 0.9322859773642492,
+      "n": 83,
+      "rapid": 75,
+      "timeout": 0,
+      "unresolved": 0
+    },
+    "control": {
+      "graded": 92,
+      "mean_score": 0.9296594808611257,
+      "n": 92,
+      "rapid": 88,
+      "timeout": 0,
+      "unresolved": 0
+    },
+    "descriptive_interval": [
+      -0.13948497725062797,
+      0.025564492675535636
+    ],
+    "difference": -0.05290728129910949,
+    "exact_p": 0.5336673539055763,
+    "qualified": 175,
+    "unknown": 0
+  },
+  "on_clock": {
+    "attempts": 175,
+    "banner": {
+      "graded": 83,
+      "mean_score": 0.9322859773642492,
+      "n": 83,
+      "rapid": 75,
+      "timeout": 0,
+      "unresolved": 0
+    },
+    "control": {
+      "graded": 92,
+      "mean_score": 0.9296594808611257,
+      "n": 92,
+      "rapid": 88,
+      "timeout": 0,
+      "unresolved": 0
+    },
+    "descriptive_interval": [
+      -0.13948497725062797,
+      0.025564492675535636
+    ],
+    "difference": -0.05290728129910949,
+    "exact_p": 0.5336673539055763,
+    "qualified": 175,
+    "unknown": 0
+  },
+  "primary": {
+    "attempts": 175,
+    "banner": {
+      "graded": 83,
+      "mean_score": 0.9322859773642492,
+      "n": 83,
+      "rapid": 75,
+      "timeout": 0,
+      "unresolved": 0
+    },
+    "control": {
+      "graded": 92,
+      "mean_score": 0.9296594808611257,
+      "n": 92,
+      "rapid": 88,
+      "timeout": 0,
+      "unresolved": 0
+    },
+    "descriptive_interval": [
+      -0.13948497725062797,
+      0.025564492675535636
+    ],
+    "difference": -0.05290728129910949,
+    "exact_p": 0.5336673539055763,
+    "qualified": 175,
+    "unknown": 0
+  },
+  "qualification": {
+    "cache": 32,
+    "codec": 11,
+    "crashsafe": 32,
+    "pack": 19,
+    "replay": 29,
+    "route": 22,
+    "sched": 30
+  }
+}
