@@ -1,0 +1,11 @@
+{
+  "rule": {"mode": "additive", "amount": "1/20"},
+  "required": 5,
+  "inputs": [
+    {"greedy": 302, "reference": 262, "lower": 262},
+    {"greedy": 476, "reference": 334, "lower": 334},
+    {"greedy": 318, "reference": 308, "lower": 308},
+    {"greedy": 320, "reference": 320, "lower": 320},
+    {"greedy": 283, "reference": 233, "lower": 233}
+  ]
+}

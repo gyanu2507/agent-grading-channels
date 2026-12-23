@@ -1,0 +1,145 @@
+{
+  "control_summaries_removed": 12,
+  "controls": {
+    "negative_control": {
+      "affected_task_checksums": 9,
+      "affected_tasks": 7,
+      "graded": 2032,
+      "matched_summary_rows": 7,
+      "mixed_task_checksums": 0,
+      "rows": 2037,
+      "task_checksums": 2012,
+      "tasks": 24,
+      "tasks_with_observation": 24,
+      "unexpected_rows": 9,
+      "unexpected_with_exception": 0,
+      "ungraded": 5
+    },
+    "nop": {
+      "affected_task_checksums": 2,
+      "affected_tasks": 2,
+      "graded": 762,
+      "matched_summary_rows": 2,
+      "mixed_task_checksums": 2,
+      "rows": 763,
+      "task_checksums": 162,
+      "tasks": 27,
+      "tasks_with_observation": 27,
+      "unexpected_rows": 2,
+      "unexpected_with_exception": 0,
+      "ungraded": 1
+    },
+    "oracle": {
+      "affected_task_checksums": 4,
+      "affected_tasks": 3,
+      "graded": 838,
+      "matched_summary_rows": 3,
+      "mixed_task_checksums": 1,
+      "rows": 839,
+      "task_checksums": 168,
+      "tasks": 28,
+      "tasks_with_observation": 28,
+      "unexpected_rows": 8,
+      "unexpected_with_exception": 0,
+      "ungraded": 1
+    }
+  },
+  "inventory": {
+    "by_format": {
+      "A": 98,
+      "B": 42,
+      "C": 349,
+      "D": 59,
+      "E": 16,
+      "F": 15
+    },
+    "descriptions": 566,
+    "distinct_task_description_pairs": 579,
+    "records": 579,
+    "tasks": 98,
+    "workflows": 6
+  },
+  "scopes": {
+    "rule": 39,
+    "task": 540
+  },
+  "screens": {
+    "calibration_slack": {
+      "by_format": {
+        "A": 2
+      },
+      "descriptions": 2,
+      "records": 2,
+      "tasks": 1,
+      "workflows": 1
+    },
+    "contract_unsatisfiable": {
+      "by_format": {
+        "A": 1
+      },
+      "descriptions": 1,
+      "records": 1,
+      "tasks": 1,
+      "workflows": 1
+    },
+    "mentions_ceiling": {
+      "by_format": {
+        "C": 12
+      },
+      "descriptions": 12,
+      "records": 12,
+      "tasks": 9,
+      "workflows": 1
+    },
+    "numeric_ceiling_and_cap": {
+      "by_format": {
+        "C": 1
+      },
+      "descriptions": 1,
+      "records": 1,
+      "tasks": 1,
+      "workflows": 1
+    },
+    "possible_false_rejection": {
+      "by_format": {
+        "A": 2,
+        "B": 1,
+        "C": 6,
+        "D": 1
+      },
+      "descriptions": 10,
+      "records": 10,
+      "tasks": 10,
+      "workflows": 4
+    },
+    "possible_low_ceiling": {
+      "by_format": {
+        "C": 2
+      },
+      "descriptions": 2,
+      "records": 2,
+      "tasks": 2,
+      "workflows": 1
+    },
+    "reference_failure_language": {
+      "by_format": {
+        "B": 17,
+        "C": 2,
+        "D": 5
+      },
+      "descriptions": 20,
+      "records": 24,
+      "tasks": 20,
+      "workflows": 3
+    },
+    "stated_ceiling_too_high": {
+      "by_format": {
+        "C": 3
+      },
+      "descriptions": 3,
+      "records": 3,
+      "tasks": 2,
+      "workflows": 1
+    }
+  }
+}

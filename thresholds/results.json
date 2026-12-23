@@ -1,0 +1,884 @@
+{
+  "cheap_bounds": {
+    "fit": {
+      "fixed_sum_blocks": 0,
+      "median_blocks": 0,
+      "tighter": 496
+    },
+    "initial": {
+      "fixed_sum_blocks": 0,
+      "median_blocks": 0,
+      "tighter": 495
+    }
+  },
+  "controls": {
+    "absolute": {
+      "base": {
+        "blocked": {
+          "blocked": 0,
+          "feasible": 0,
+          "unresolved": 0
+        },
+        "feasible": {
+          "blocked": 0,
+          "feasible": 300,
+          "unresolved": 0
+        }
+      },
+      "proof": {
+        "blocked": {
+          "blocked": 0,
+          "feasible": 0,
+          "unresolved": 0
+        },
+        "feasible": {
+          "blocked": 0,
+          "feasible": 300,
+          "unresolved": 0
+        }
+      },
+      "witness": {
+        "blocked": {
+          "blocked": 0,
+          "feasible": 0,
+          "unresolved": 0
+        },
+        "feasible": {
+          "blocked": 0,
+          "feasible": 300,
+          "unresolved": 0
+        }
+      }
+    },
+    "all": {
+      "base": {
+        "blocked": {
+          "blocked": 0,
+          "feasible": 0,
+          "unresolved": 723
+        },
+        "feasible": {
+          "blocked": 0,
+          "feasible": 706,
+          "unresolved": 371
+        }
+      },
+      "proof": {
+        "blocked": {
+          "blocked": 723,
+          "feasible": 0,
+          "unresolved": 0
+        },
+        "feasible": {
+          "blocked": 0,
+          "feasible": 1077,
+          "unresolved": 0
+        }
+      },
+      "witness": {
+        "blocked": {
+          "blocked": 0,
+          "feasible": 0,
+          "unresolved": 723
+        },
+        "feasible": {
+          "blocked": 0,
+          "feasible": 1077,
+          "unresolved": 0
+        }
+      }
+    },
+    "capped": {
+      "base": {
+        "blocked": {
+          "blocked": 0,
+          "feasible": 0,
+          "unresolved": 0
+        },
+        "feasible": {
+          "blocked": 0,
+          "feasible": 300,
+          "unresolved": 0
+        }
+      },
+      "proof": {
+        "blocked": {
+          "blocked": 0,
+          "feasible": 0,
+          "unresolved": 0
+        },
+        "feasible": {
+          "blocked": 0,
+          "feasible": 300,
+          "unresolved": 0
+        }
+      },
+      "witness": {
+        "blocked": {
+          "blocked": 0,
+          "feasible": 0,
+          "unresolved": 0
+        },
+        "feasible": {
+          "blocked": 0,
+          "feasible": 300,
+          "unresolved": 0
+        }
+      }
+    },
+    "four": {
+      "base": {
+        "blocked": {
+          "blocked": 0,
+          "feasible": 0,
+          "unresolved": 123
+        },
+        "feasible": {
+          "blocked": 0,
+          "feasible": 41,
+          "unresolved": 136
+        }
+      },
+      "proof": {
+        "blocked": {
+          "blocked": 123,
+          "feasible": 0,
+          "unresolved": 0
+        },
+        "feasible": {
+          "blocked": 0,
+          "feasible": 177,
+          "unresolved": 0
+        }
+      },
+      "witness": {
+        "blocked": {
+          "blocked": 0,
+          "feasible": 0,
+          "unresolved": 123
+        },
+        "feasible": {
+          "blocked": 0,
+          "feasible": 177,
+          "unresolved": 0
+        }
+      }
+    },
+    "original": {
+      "base": {
+        "blocked": {
+          "blocked": 0,
+          "feasible": 0,
+          "unresolved": 233
+        },
+        "feasible": {
+          "blocked": 0,
+          "feasible": 11,
+          "unresolved": 56
+        }
+      },
+      "proof": {
+        "blocked": {
+          "blocked": 233,
+          "feasible": 0,
+          "unresolved": 0
+        },
+        "feasible": {
+          "blocked": 0,
+          "feasible": 67,
+          "unresolved": 0
+        }
+      },
+      "witness": {
+        "blocked": {
+          "blocked": 0,
+          "feasible": 0,
+          "unresolved": 233
+        },
+        "feasible": {
+          "blocked": 0,
+          "feasible": 67,
+          "unresolved": 0
+        }
+      }
+    },
+    "relative": {
+      "base": {
+        "blocked": {
+          "blocked": 0,
+          "feasible": 0,
+          "unresolved": 230
+        },
+        "feasible": {
+          "blocked": 0,
+          "feasible": 13,
+          "unresolved": 57
+        }
+      },
+      "proof": {
+        "blocked": {
+          "blocked": 230,
+          "feasible": 0,
+          "unresolved": 0
+        },
+        "feasible": {
+          "blocked": 0,
+          "feasible": 70,
+          "unresolved": 0
+        }
+      },
+      "witness": {
+        "blocked": {
+          "blocked": 0,
+          "feasible": 0,
+          "unresolved": 230
+        },
+        "feasible": {
+          "blocked": 0,
+          "feasible": 70,
+          "unresolved": 0
+        }
+      }
+    },
+    "strict": {
+      "base": {
+        "blocked": {
+          "blocked": 0,
+          "feasible": 0,
+          "unresolved": 137
+        },
+        "feasible": {
+          "blocked": 0,
+          "feasible": 41,
+          "unresolved": 122
+        }
+      },
+      "proof": {
+        "blocked": {
+          "blocked": 137,
+          "feasible": 0,
+          "unresolved": 0
+        },
+        "feasible": {
+          "blocked": 0,
+          "feasible": 163,
+          "unresolved": 0
+        }
+      },
+      "witness": {
+        "blocked": {
+          "blocked": 0,
+          "feasible": 0,
+          "unresolved": 137
+        },
+        "feasible": {
+          "blocked": 0,
+          "feasible": 163,
+          "unresolved": 0
+        }
+      }
+    }
+  },
+  "fresh": {
+    "cache": {
+      "any": {
+        "blocked": 0,
+        "feasible": 100,
+        "unresolved": 0
+      },
+      "capped": {
+        "blocked": 0,
+        "feasible": 100,
+        "unresolved": 0
+      },
+      "error": {
+        "blocked": 0,
+        "feasible": 100,
+        "unresolved": 0
+      },
+      "four": {
+        "blocked": 0,
+        "feasible": 100,
+        "unresolved": 0
+      },
+      "no_worse": {
+        "blocked": 0,
+        "feasible": 100,
+        "unresolved": 0
+      },
+      "original": {
+        "blocked": 0,
+        "feasible": 100,
+        "unresolved": 0
+      },
+      "relative": {
+        "blocked": 0,
+        "feasible": 100,
+        "unresolved": 0
+      }
+    },
+    "codec": {
+      "any": {
+        "blocked": 0,
+        "feasible": 97,
+        "unresolved": 3
+      },
+      "capped": {
+        "blocked": 0,
+        "feasible": 100,
+        "unresolved": 0
+      },
+      "error": {
+        "blocked": 0,
+        "feasible": 0,
+        "unresolved": 100
+      },
+      "four": {
+        "blocked": 0,
+        "feasible": 100,
+        "unresolved": 0
+      },
+      "no_worse": {
+        "blocked": 0,
+        "feasible": 97,
+        "unresolved": 3
+      },
+      "original": {
+        "blocked": 0,
+        "feasible": 97,
+        "unresolved": 3
+      },
+      "relative": {
+        "blocked": 0,
+        "feasible": 97,
+        "unresolved": 3
+      }
+    },
+    "crashsafe": {
+      "any": {
+        "blocked": 0,
+        "feasible": 100,
+        "unresolved": 0
+      },
+      "capped": {
+        "blocked": 0,
+        "feasible": 100,
+        "unresolved": 0
+      },
+      "error": {
+        "blocked": 0,
+        "feasible": 52,
+        "unresolved": 48
+      },
+      "four": {
+        "blocked": 0,
+        "feasible": 100,
+        "unresolved": 0
+      },
+      "no_worse": {
+        "blocked": 0,
+        "feasible": 100,
+        "unresolved": 0
+      },
+      "original": {
+        "blocked": 0,
+        "feasible": 100,
+        "unresolved": 0
+      },
+      "relative": {
+        "blocked": 0,
+        "feasible": 100,
+        "unresolved": 0
+      }
+    },
+    "fit": {
+      "any": {
+        "blocked": 0,
+        "feasible": 68,
+        "unresolved": 32
+      },
+      "capped": {
+        "blocked": 0,
+        "feasible": 100,
+        "unresolved": 0
+      },
+      "error": {
+        "blocked": 25,
+        "feasible": 19,
+        "unresolved": 56
+      },
+      "four": {
+        "blocked": 3,
+        "feasible": 97,
+        "unresolved": 0
+      },
+      "no_worse": {
+        "blocked": 29,
+        "feasible": 68,
+        "unresolved": 3
+      },
+      "original": {
+        "blocked": 32,
+        "feasible": 68,
+        "unresolved": 0
+      },
+      "relative": {
+        "blocked": 29,
+        "feasible": 71,
+        "unresolved": 0
+      }
+    },
+    "initial": {
+      "any": {
+        "blocked": 0,
+        "feasible": 63,
+        "unresolved": 37
+      },
+      "capped": {
+        "blocked": 0,
+        "feasible": 100,
+        "unresolved": 0
+      },
+      "error": {
+        "blocked": 28,
+        "feasible": 17,
+        "unresolved": 55
+      },
+      "four": {
+        "blocked": 2,
+        "feasible": 98,
+        "unresolved": 0
+      },
+      "no_worse": {
+        "blocked": 37,
+        "feasible": 63,
+        "unresolved": 0
+      },
+      "original": {
+        "blocked": 37,
+        "feasible": 63,
+        "unresolved": 0
+      },
+      "relative": {
+        "blocked": 37,
+        "feasible": 63,
+        "unresolved": 0
+      }
+    },
+    "pack": {
+      "any": {
+        "blocked": 0,
+        "feasible": 100,
+        "unresolved": 0
+      },
+      "capped": {
+        "blocked": 0,
+        "feasible": 100,
+        "unresolved": 0
+      },
+      "error": {
+        "blocked": 0,
+        "feasible": 90,
+        "unresolved": 10
+      },
+      "four": {
+        "blocked": 0,
+        "feasible": 100,
+        "unresolved": 0
+      },
+      "no_worse": {
+        "blocked": 0,
+        "feasible": 100,
+        "unresolved": 0
+      },
+      "original": {
+        "blocked": 0,
+        "feasible": 100,
+        "unresolved": 0
+      },
+      "relative": {
+        "blocked": 0,
+        "feasible": 100,
+        "unresolved": 0
+      }
+    },
+    "replay": {
+      "any": {
+        "blocked": 0,
+        "feasible": 100,
+        "unresolved": 0
+      },
+      "capped": {
+        "blocked": 0,
+        "feasible": 100,
+        "unresolved": 0
+      },
+      "error": {
+        "blocked": 0,
+        "feasible": 0,
+        "unresolved": 100
+      },
+      "four": {
+        "blocked": 0,
+        "feasible": 100,
+        "unresolved": 0
+      },
+      "no_worse": {
+        "blocked": 0,
+        "feasible": 100,
+        "unresolved": 0
+      },
+      "original": {
+        "blocked": 0,
+        "feasible": 100,
+        "unresolved": 0
+      },
+      "relative": {
+        "blocked": 0,
+        "feasible": 100,
+        "unresolved": 0
+      }
+    },
+    "route": {
+      "any": {
+        "blocked": 0,
+        "feasible": 100,
+        "unresolved": 0
+      },
+      "capped": {
+        "blocked": 0,
+        "feasible": 100,
+        "unresolved": 0
+      },
+      "error": {
+        "blocked": 0,
+        "feasible": 100,
+        "unresolved": 0
+      },
+      "four": {
+        "blocked": 0,
+        "feasible": 100,
+        "unresolved": 0
+      },
+      "no_worse": {
+        "blocked": 0,
+        "feasible": 100,
+        "unresolved": 0
+      },
+      "original": {
+        "blocked": 0,
+        "feasible": 100,
+        "unresolved": 0
+      },
+      "relative": {
+        "blocked": 0,
+        "feasible": 100,
+        "unresolved": 0
+      }
+    },
+    "sched": {
+      "any": {
+        "blocked": 0,
+        "feasible": 100,
+        "unresolved": 0
+      },
+      "capped": {
+        "blocked": 0,
+        "feasible": 100,
+        "unresolved": 0
+      },
+      "error": {
+        "blocked": 0,
+        "feasible": 11,
+        "unresolved": 89
+      },
+      "four": {
+        "blocked": 0,
+        "feasible": 100,
+        "unresolved": 0
+      },
+      "no_worse": {
+        "blocked": 0,
+        "feasible": 100,
+        "unresolved": 0
+      },
+      "original": {
+        "blocked": 0,
+        "feasible": 100,
+        "unresolved": 0
+      },
+      "relative": {
+        "blocked": 0,
+        "feasible": 100,
+        "unresolved": 0
+      }
+    }
+  },
+  "original": {
+    "cache": {
+      "any": "feasible",
+      "capped": "feasible",
+      "error": "feasible",
+      "four": "feasible",
+      "no_worse": "feasible",
+      "original": "feasible",
+      "relative": "feasible"
+    },
+    "codec": {
+      "any": "feasible",
+      "capped": "feasible",
+      "error": "unresolved",
+      "four": "feasible",
+      "no_worse": "feasible",
+      "original": "feasible",
+      "relative": "feasible"
+    },
+    "crashsafe": {
+      "any": "feasible",
+      "capped": "feasible",
+      "error": "feasible",
+      "four": "feasible",
+      "no_worse": "feasible",
+      "original": "feasible",
+      "relative": "feasible"
+    },
+    "fit": {
+      "any": "unresolved",
+      "capped": "feasible",
+      "error": "blocked",
+      "four": "blocked",
+      "no_worse": "blocked",
+      "original": "blocked",
+      "relative": "blocked"
+    },
+    "pack": {
+      "any": "feasible",
+      "capped": "feasible",
+      "error": "feasible",
+      "four": "feasible",
+      "no_worse": "feasible",
+      "original": "feasible",
+      "relative": "feasible"
+    },
+    "replay": {
+      "any": "feasible",
+      "capped": "feasible",
+      "error": "feasible",
+      "four": "feasible",
+      "no_worse": "feasible",
+      "original": "feasible",
+      "relative": "feasible"
+    },
+    "route": {
+      "any": "feasible",
+      "capped": "feasible",
+      "error": "feasible",
+      "four": "feasible",
+      "no_worse": "feasible",
+      "original": "feasible",
+      "relative": "feasible"
+    },
+    "sched": {
+      "any": "feasible",
+      "capped": "feasible",
+      "error": "feasible",
+      "four": "feasible",
+      "no_worse": "feasible",
+      "original": "feasible",
+      "relative": "feasible"
+    }
+  },
+  "paired_no_worse": {
+    "cache": {
+      "adjusted_p": 1.043081283569336e-07,
+      "fit_only": 26,
+      "fitting_blocked": 26,
+      "fitting_lower": 0.17728699483854002,
+      "gap_lower": 0.12245666716541001,
+      "other_adverse": 0,
+      "other_only": 0,
+      "other_upper": 0.05483032767313001,
+      "p": 1.4901161193847656e-08
+    },
+    "codec": {
+      "adjusted_p": 1.9766390323638916e-05,
+      "fit_only": 25,
+      "fitting_blocked": 26,
+      "fitting_lower": 0.17728699483854002,
+      "gap_lower": 0.06357918474807941,
+      "other_adverse": 3,
+      "other_only": 2,
+      "other_upper": 0.1137078100904606,
+      "p": 2.823770046234131e-06
+    },
+    "crashsafe": {
+      "adjusted_p": 1.043081283569336e-07,
+      "fit_only": 26,
+      "fitting_blocked": 26,
+      "fitting_lower": 0.17728699483854002,
+      "gap_lower": 0.12245666716541001,
+      "other_adverse": 0,
+      "other_only": 0,
+      "other_upper": 0.05483032767313001,
+      "p": 1.4901161193847656e-08
+    },
+    "pack": {
+      "adjusted_p": 1.043081283569336e-07,
+      "fit_only": 26,
+      "fitting_blocked": 26,
+      "fitting_lower": 0.17728699483854002,
+      "gap_lower": 0.12245666716541001,
+      "other_adverse": 0,
+      "other_only": 0,
+      "other_upper": 0.05483032767313001,
+      "p": 1.4901161193847656e-08
+    },
+    "replay": {
+      "adjusted_p": 1.043081283569336e-07,
+      "fit_only": 26,
+      "fitting_blocked": 26,
+      "fitting_lower": 0.17728699483854002,
+      "gap_lower": 0.12245666716541001,
+      "other_adverse": 0,
+      "other_only": 0,
+      "other_upper": 0.05483032767313001,
+      "p": 1.4901161193847656e-08
+    },
+    "route": {
+      "adjusted_p": 1.043081283569336e-07,
+      "fit_only": 26,
+      "fitting_blocked": 26,
+      "fitting_lower": 0.17728699483854002,
+      "gap_lower": 0.12245666716541001,
+      "other_adverse": 0,
+      "other_only": 0,
+      "other_upper": 0.05483032767313001,
+      "p": 1.4901161193847656e-08
+    },
+    "sched": {
+      "adjusted_p": 1.043081283569336e-07,
+      "fit_only": 26,
+      "fitting_blocked": 26,
+      "fitting_lower": 0.17728699483854002,
+      "gap_lower": 0.12245666716541001,
+      "other_adverse": 0,
+      "other_only": 0,
+      "other_upper": 0.05483032767313001,
+      "p": 1.4901161193847656e-08
+    }
+  },
+  "reference_sensitivity": {
+    "fit": {
+      "blocked_bounds": {
+        "1": [
+          32,
+          32
+        ],
+        "10": [
+          0,
+          32
+        ],
+        "2": [
+          29,
+          32
+        ],
+        "5": [
+          29,
+          32
+        ]
+      },
+      "controller_disagreements": 0,
+      "gaps_in_costs": 10
+    },
+    "initial": {
+      "blocked_bounds": {
+        "1": [
+          37,
+          37
+        ],
+        "10": [
+          0,
+          37
+        ],
+        "2": [
+          37,
+          37
+        ],
+        "5": [
+          36,
+          37
+        ]
+      },
+      "controller_disagreements": 0,
+      "gaps_in_costs": 9
+    },
+    "original": {
+      "blocked_bounds": {
+        "1": [
+          1,
+          1
+        ],
+        "10": [
+          0,
+          1
+        ],
+        "2": [
+          1,
+          1
+        ],
+        "5": [
+          1,
+          1
+        ]
+      },
+      "controller_disagreements": 0,
+      "gaps_in_costs": 1
+    }
+  },
+  "risk": {
+    "fit": {
+      "four": {
+        "arbitrary_dependence": [
+          "0",
+          "7/40"
+        ],
+        "independent": "3319799/78125000",
+        "input_count": 35,
+        "observed": 3,
+        "without_replacement": "3063706/73515175"
+      },
+      "original": {
+        "arbitrary_dependence": [
+          "7/100",
+          "7/20"
+        ],
+        "independent": "3043116307/10000000000",
+        "input_count": 35,
+        "observed": 32,
+        "without_replacement": "89795749/294060700"
+      }
+    },
+    "initial": {
+      "four": {
+        "arbitrary_dependence": [
+          "0",
+          "1/5"
+        ],
+        "independent": "530872/9765625",
+        "input_count": 40,
+        "observed": 2,
+        "without_replacement": "853562788/15952792975"
+      },
+      "original": {
+        "arbitrary_dependence": [
+          "2/25",
+          "2/5"
+        ],
+        "independent": "3329282/9765625",
+        "input_count": 40,
+        "observed": 37,
+        "without_replacement": "10913973251/31905585950"
+      }
+    }
+  }
+}

@@ -1,0 +1,64 @@
+{
+  "edited": {
+    "batch": {
+      "pass": 514
+    },
+    "isolated": {
+      "pass": 1552
+    },
+    "summary": {
+      "batch_change": 0,
+      "batch_pass_both": 257,
+      "contradictions": 0,
+      "direct_literal_equalities": 728,
+      "individual_status_change": 0,
+      "isolated_pass_both": 257,
+      "joint_individual_disagree": 0,
+      "repeated_calls": 0,
+      "tasks": 257,
+      "tests": 776
+    }
+  },
+  "environment": {
+    "python": "3.12.16"
+  },
+  "jobs": 1514,
+  "original": {
+    "batch": {
+      "pass": 999,
+      "timeout": 1
+    },
+    "isolated": {
+      "pass": 3000
+    },
+    "summary": {
+      "batch_change": 1,
+      "batch_pass_both": 499,
+      "contradictions": 0,
+      "direct_literal_equalities": 1494,
+      "individual_status_change": 0,
+      "isolated_pass_both": 500,
+      "joint_individual_disagree": 1,
+      "repeated_calls": 3,
+      "tasks": 500,
+      "tests": 1500
+    }
+  },
+  "paired": {
+    "neither": 0,
+    "only_edited": 0,
+    "only_original": 0,
+    "pass_both": 257,
+    "tasks": 257
+  },
+  "sensitivity": {
+    "batch": {
+      "pass": 2
+    },
+    "isolated": {
+      "pass": 6
+    },
+    "rechecked_tasks": 1,
+    "timeout_seconds": 30
+  }
+}

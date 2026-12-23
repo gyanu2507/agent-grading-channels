@@ -1,0 +1,11 @@
+population,baseline,alternative,count
+T,at_least_five,at_least_five,80
+TSP,at_least_five,at_least_five,19
+TSP,at_least_five,below_one,3
+TSP,at_least_five,one_to_five,27
+U,below_one,at_least_five,8
+U,below_one,one_to_five,12
+U,one_to_five,at_least_five,36
+U,one_to_five,one_to_five,18
+U,tie,at_least_five,5
+U,tie,one_to_five,1

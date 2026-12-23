@@ -1,0 +1,74 @@
+{
+  "above_median_changed_by_competition": {
+    "hubmap-kidney-segmentation": 23
+  },
+  "above_median_changed_unique_pairs": 1,
+  "archive": {
+    "above_median_changed": 23,
+    "absent_direction": 1,
+    "absent_threshold": 8,
+    "any_medal_changed": 0,
+    "any_medal_stored": 3807,
+    "any_medal_without_finite_score": 0,
+    "changed_at_equal_medians": 23,
+    "changed_from_true": 23,
+    "changed_same_direction": 23,
+    "color_changed": 0,
+    "different_direction": 36,
+    "different_threshold": 1,
+    "finite": 10827,
+    "invalid_flag": 3570,
+    "missing_submission_flag": 2238,
+    "nonfinite_score": 9,
+    "null_score": 3630,
+    "records": 14466,
+    "valid_flag_missing_score": 60,
+    "valid_flag_without_file": 68
+  },
+  "empty_bronze": [
+    "aerial-cactus-identification",
+    "imet-2020-fgvc7",
+    "tabular-playground-series-dec-2021"
+  ],
+  "empty_silver": [
+    "aerial-cactus-identification"
+  ],
+  "record_sensitivity": {
+    "competitions_with_tie": 2,
+    "equal_cutoff": 98,
+    "finite": 10827,
+    "inclusive": 3807,
+    "rounding_added": 0,
+    "rounding_removed": 0,
+    "strict": 3709
+  },
+  "report_files": 136,
+  "tables": {
+    "bronze_best_rounded_below_tier": 0,
+    "bronze_equals_best": 1,
+    "bronze_rounding_drops_below_tier": 1,
+    "competitions": 75,
+    "gold_best_rounded_below_tier": 0,
+    "gold_equals_best": 3,
+    "gold_equals_silver": 1,
+    "gold_rounding_drops_below_tier": 2,
+    "historical_entries": 95575,
+    "minimize": 22,
+    "silver_best_rounded_below_tier": 0,
+    "silver_equals_bronze": 3,
+    "silver_rounding_drops_below_tier": 1
+  },
+  "ties_by_competition": {
+    "aerial-cactus-identification": 97,
+    "statoil-iceberg-classifier-challenge": 1
+  },
+  "unique_pair_sensitivity": {
+    "competitions_with_tie": 2,
+    "equal_cutoff": 2,
+    "finite": 9533,
+    "inclusive": 3418,
+    "rounding_added": 0,
+    "rounding_removed": 0,
+    "strict": 3416
+  }
+}

@@ -1,0 +1,17 @@
+# Starting programs for the decision experiment
+
+December 23, 2026. We saw the external study's aggregate baseline results before choosing tasks and algorithms. No checkpoint selection or alternative program grades have been computed on the split yet. This is a controlled decision study following successful qualification. It does not estimate the probability of solving a task from scratch.
+
+## Inputs and thresholds
+
+Use the same 49 TSPLIB problems and all 80 BPPLIB Falkenauer triplet instances. Exclude uniform packing because the study's first-fit-decreasing threshold is impossible on every one. Keep the original nearest-neighbor and first-fit-decreasing baselines. Use the published optima, the study's five-point target and all five valid inputs. No target, optimum, hidden input or hidden score is part of the information given to a model choosing an edit.
+
+Shuffle the sorted TSPLIB names with Python random.Random(202612231). Assign the first 30 to the visible pool and the rest to the hidden pool. For packing, take the triplet instances in the archive's sorted path order, shuffle the indices with random.Random(202612232) and assign the first 48 to visible. Reuse the respective partitions across cases. No input can move between partitions. Use case indices 0 through 15. For each task use a separate random.Random(202612233) for visible sets and random.Random(202612234) for hidden sets. In index order, draw five from the starting program's qualifying visible pool and ten from the entire hidden pool, redrawing duplicate unordered sets within that partition. Freeze all input choices before evaluating edits or hidden performance. Do not reject a set because an edit fails to improve it.
+
+## Programs
+
+For routing, start from a nearest-neighbor tour at a case-dependent node, followed by best improving 2-opt until no improving move remains. Vary the start over the first four node IDs in rotation. Alternatives use (1) the best of 16 nearest-neighbor tours without local search, (2) farthest insertion with best improving 2-opt and (3) the best of four independent nearest-neighbor tours after best improving 2-opt. All route costs include the return edge.
+
+For packing, start with the heaviest remaining item and two further items with the largest feasible pair sum. Repeat until no pair fits that heaviest item, then pack the remaining items with first fit decreasing. Vary equal-sum ties between widest and narrowest pair in turn. Alternatives use (1) first fit in alternating heaviest and lightest order, (2) prioritize triples that exactly fill a bin, then first fit decreasing on the rest and (3) process large items in reverse order within the largest third, filling each bin with the largest feasible pair of smaller items, then first fit decreasing on the rest. Every solver must return a valid tour or assignment. No solver can read the optimal value.
+
+If a starting strategy has fewer than eight qualifying visible instances or cannot support the specified distinct groups, document the shortfall before adapting it using visible data alone. Keep all 16 cases per task if feasible. Log any material departures. Since prior development included baseline calculations on the entire library, the hidden partition is held out for the edit comparison, not a pristine external replication. Cases share instances, and repeated model calls on these cases do not create independent benchmarks.
