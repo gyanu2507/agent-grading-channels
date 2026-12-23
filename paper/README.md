@@ -4,6 +4,8 @@
 
 The replication ended with 103 randomized outcomes across 192 scheduled slots. Six slots reached a service limit before randomization. Two interruptions after assignment left the stopping endpoint intact but prevented grading. See the [accounting notes](../grid/replication/analysis-notes.md) and [registered comparison with available grades](../grid/replication/results.json). The paper reports model agreement only for the field inventory.
 
+[Check a pass rule before collecting trials](repairs.md) and compare three changes on the recorded requests.
+
 ## Rebuild the evidence
 
 From the repository root, run the following commands with Python 3.12. The field scoring, sensitivity analysis and trial analyses use the standard library. The grid command regenerates its two reports.
