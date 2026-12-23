@@ -1,0 +1,16 @@
+{
+  "original_family": {
+    "coding": 0.5336673539055763,
+    "decision": 0.05891272357155776
+  },
+  "raw": {
+    "coding": 0.5336673539055763,
+    "decision": 0.02945636178577888,
+    "live": 1
+  },
+  "three_test_sensitivity": {
+    "coding": 1.0,
+    "decision": 0.08836908535733665,
+    "live": 1.0
+  }
+}

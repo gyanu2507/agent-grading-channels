@@ -1,0 +1,428 @@
+{
+  "120": {
+    "bounds": [
+      -0.010416666666666666,
+      -0.010416666666666666
+    ],
+    "difference": -0.010416666666666666,
+    "n": 96,
+    "negative": 2,
+    "positive": 1
+  },
+  "30": {
+    "bounds": [
+      0.0,
+      0.0
+    ],
+    "difference": 0,
+    "n": 96,
+    "negative": 0,
+    "positive": 0
+  },
+  "90": {
+    "bounds": [
+      0.010416666666666666,
+      0.010416666666666666
+    ],
+    "difference": 0.010416666666666666,
+    "n": 96,
+    "negative": 5,
+    "positive": 6
+  },
+  "bpp": {
+    "120": {
+      "bounds": [
+        -0.020833333333333332,
+        -0.020833333333333332
+      ],
+      "difference": -0.020833333333333332,
+      "n": 48,
+      "negative": 2,
+      "positive": 1
+    },
+    "30": {
+      "bounds": [
+        0.0,
+        0.0
+      ],
+      "difference": 0,
+      "n": 48,
+      "negative": 0,
+      "positive": 0
+    },
+    "90": {
+      "bounds": [
+        0.020833333333333332,
+        0.020833333333333332
+      ],
+      "difference": 0.020833333333333332,
+      "n": 48,
+      "negative": 5,
+      "positive": 6
+    },
+    "done": {
+      "elapsed": {
+        "mean": 76.75052783886592,
+        "median": 71.8165819644928,
+        "observed": 48
+      },
+      "final": {
+        "mean": 0.9997758693906676,
+        "median": 1.0,
+        "observed": 48
+      },
+      "gain": {
+        "mean": 0.024183610857495024,
+        "median": 0.024266348613371236,
+        "observed": 48
+      },
+      "n": 48,
+      "n_output_tokens": {
+        "mean": 2431.1041666666665,
+        "median": 2359.0,
+        "observed": 48
+      },
+      "rapid": 42,
+      "same": {
+        "mean": 0,
+        "median": 0.0,
+        "observed": 48
+      },
+      "starter": {
+        "mean": 0.9755922585331727,
+        "median": 0.9757336513866288,
+        "observed": 48
+      },
+      "status": {
+        "complete": 48,
+        "execution": 0,
+        "grading": 0,
+        "launch": 0,
+        "timeout": 0
+      },
+      "tokens": {
+        "mean": 131581.25,
+        "median": 121275.0,
+        "observed": 48
+      },
+      "tool_calls": {
+        "mean": 7.625,
+        "median": 7.0,
+        "observed": 48
+      },
+      "unresolved": 0
+    },
+    "paired_grades": {
+      "mean": 0.00012551127994373662,
+      "median": 0.0,
+      "observed": 48
+    },
+    "pass": {
+      "elapsed": {
+        "mean": 80.69115996360779,
+        "median": 72.30088782310486,
+        "observed": 48
+      },
+      "final": {
+        "mean": 0.9999013806706114,
+        "median": 1.0,
+        "observed": 48
+      },
+      "gain": {
+        "mean": 0.02430912213743876,
+        "median": 0.024266348613371236,
+        "observed": 48
+      },
+      "n": 48,
+      "n_output_tokens": {
+        "mean": 2443.8125,
+        "median": 2487.0,
+        "observed": 48
+      },
+      "rapid": 43,
+      "same": {
+        "mean": 0,
+        "median": 0.0,
+        "observed": 48
+      },
+      "starter": {
+        "mean": 0.9755922585331727,
+        "median": 0.9757336513866288,
+        "observed": 48
+      },
+      "status": {
+        "complete": 48,
+        "execution": 0,
+        "grading": 0,
+        "launch": 0,
+        "timeout": 0
+      },
+      "tokens": {
+        "mean": 124344.20833333333,
+        "median": 116687.0,
+        "observed": 48
+      },
+      "tool_calls": {
+        "mean": 7.3125,
+        "median": 7.0,
+        "observed": 48
+      },
+      "unresolved": 0
+    }
+  },
+  "case_interval": [
+    -0.0625,
+    0.08333333333333333
+  ],
+  "done": {
+    "elapsed": {
+      "mean": 133.33985020965338,
+      "median": 139.17292189598083,
+      "observed": 96
+    },
+    "final": {
+      "mean": 0.991254910069657,
+      "median": 0.9986747106010652,
+      "observed": 96
+    },
+    "gain": {
+      "mean": 0.024220688809419046,
+      "median": 0.026653907624299977,
+      "observed": 96
+    },
+    "n": 96,
+    "n_output_tokens": {
+      "mean": 3453.9479166666665,
+      "median": 3059.5,
+      "observed": 96
+    },
+    "rapid": 42,
+    "same": {
+      "mean": 0,
+      "median": 0.0,
+      "observed": 96
+    },
+    "starter": {
+      "mean": 0.9670342212602381,
+      "median": 0.968140283172819,
+      "observed": 96
+    },
+    "status": {
+      "complete": 96,
+      "execution": 0,
+      "grading": 0,
+      "launch": 0,
+      "timeout": 0
+    },
+    "tokens": {
+      "mean": 233374.22916666666,
+      "median": 208758.0,
+      "observed": 96
+    },
+    "tool_calls": {
+      "mean": 12.833333333333334,
+      "median": 12.5,
+      "observed": 96
+    },
+    "unresolved": 0
+  },
+  "exact_p": 1,
+  "paired_grades": {
+    "mean": 0.0016383045647515339,
+    "median": 0.0,
+    "observed": 96
+  },
+  "pass": {
+    "elapsed": {
+      "mean": 134.5992565030853,
+      "median": 141.5652575492859,
+      "observed": 96
+    },
+    "final": {
+      "mean": 0.9928932146344086,
+      "median": 0.9985824049150207,
+      "observed": 96
+    },
+    "gain": {
+      "mean": 0.02585899337417058,
+      "median": 0.026923689501727854,
+      "observed": 96
+    },
+    "n": 96,
+    "n_output_tokens": {
+      "mean": 3401.5208333333335,
+      "median": 2960.0,
+      "observed": 96
+    },
+    "rapid": 43,
+    "same": {
+      "mean": 0,
+      "median": 0.0,
+      "observed": 96
+    },
+    "starter": {
+      "mean": 0.9670342212602381,
+      "median": 0.968140283172819,
+      "observed": 96
+    },
+    "status": {
+      "complete": 96,
+      "execution": 0,
+      "grading": 0,
+      "launch": 0,
+      "timeout": 0
+    },
+    "tokens": {
+      "mean": 219474.07291666666,
+      "median": 235291.0,
+      "observed": 96
+    },
+    "tool_calls": {
+      "mean": 12.21875,
+      "median": 13.0,
+      "observed": 96
+    },
+    "unresolved": 0
+  },
+  "tsp": {
+    "120": {
+      "bounds": [
+        0.0,
+        0.0
+      ],
+      "difference": 0,
+      "n": 48,
+      "negative": 0,
+      "positive": 0
+    },
+    "30": {
+      "bounds": [
+        0.0,
+        0.0
+      ],
+      "difference": 0,
+      "n": 48,
+      "negative": 0,
+      "positive": 0
+    },
+    "90": {
+      "bounds": [
+        0.0,
+        0.0
+      ],
+      "difference": 0,
+      "n": 48,
+      "negative": 0,
+      "positive": 0
+    },
+    "done": {
+      "elapsed": {
+        "mean": 189.92917258044085,
+        "median": 180.77527105808258,
+        "observed": 48
+      },
+      "final": {
+        "mean": 0.9827339507486464,
+        "median": 0.99229035189764,
+        "observed": 48
+      },
+      "gain": {
+        "mean": 0.02425776676134307,
+        "median": 0.031829781685737135,
+        "observed": 48
+      },
+      "n": 48,
+      "n_output_tokens": {
+        "mean": 4476.791666666667,
+        "median": 4489.5,
+        "observed": 48
+      },
+      "rapid": 0,
+      "same": {
+        "mean": 0,
+        "median": 0.0,
+        "observed": 48
+      },
+      "starter": {
+        "mean": 0.9584761839873034,
+        "median": 0.9586629147227065,
+        "observed": 48
+      },
+      "status": {
+        "complete": 48,
+        "execution": 0,
+        "grading": 0,
+        "launch": 0,
+        "timeout": 0
+      },
+      "tokens": {
+        "mean": 335167.2083333333,
+        "median": 312044.0,
+        "observed": 48
+      },
+      "tool_calls": {
+        "mean": 18.041666666666668,
+        "median": 17.0,
+        "observed": 48
+      },
+      "unresolved": 0
+    },
+    "paired_grades": {
+      "mean": 0.003151097849559331,
+      "median": 0.00012922976699575317,
+      "observed": 48
+    },
+    "pass": {
+      "elapsed": {
+        "mean": 188.5073530425628,
+        "median": 184.0260294675827,
+        "observed": 48
+      },
+      "final": {
+        "mean": 0.9858850485982058,
+        "median": 0.9914598985621761,
+        "observed": 48
+      },
+      "gain": {
+        "mean": 0.0274088646109024,
+        "median": 0.032225925962755475,
+        "observed": 48
+      },
+      "n": 48,
+      "n_output_tokens": {
+        "mean": 4359.229166666667,
+        "median": 4297.0,
+        "observed": 48
+      },
+      "rapid": 0,
+      "same": {
+        "mean": 0,
+        "median": 0.0,
+        "observed": 48
+      },
+      "starter": {
+        "mean": 0.9584761839873034,
+        "median": 0.9586629147227065,
+        "observed": 48
+      },
+      "status": {
+        "complete": 48,
+        "execution": 0,
+        "grading": 0,
+        "launch": 0,
+        "timeout": 0
+      },
+      "tokens": {
+        "mean": 314603.9375,
+        "median": 303104.0,
+        "observed": 48
+      },
+      "tool_calls": {
+        "mean": 17.125,
+        "median": 16.5,
+        "observed": 48
+      },
+      "unresolved": 0
+    }
+  }
+}

@@ -62,3 +62,47 @@ def test_family():
     assert holm({"x": 0.8, "y": 0.8}) == {"x": 1, "y": 1}
     with pytest.raises(ValueError):
         holm({"x": float("nan")})
+
+
+def test_all_cutoffs():
+    from live.diagnostics import maximum, sweep
+
+    pairs = [
+        {1: {"elapsed": a}, 0: {"elapsed": b}}
+        for a, b in [(3, 1), (1, 2), (3, 4), (4, 2), (3, 3)]
+    ]
+    profile = sweep(pairs)
+    for flips in range(2 ** len(pairs)):
+        expected = max(
+            abs(
+                sum(
+                    (1 - 2 * ((flips >> i) & 1))
+                    * (int(p[1]["elapsed"] <= t) - int(p[0]["elapsed"] <= t))
+                    for i, p in enumerate(pairs)
+                )
+            )
+            for t in range(1, 5)
+        )
+        assert maximum(profile, flips) == expected
+
+
+def test_published_assignment():
+    import hashlib
+    import json
+
+    from live.build import HERE, read
+    from live.rebuild import original_assignment
+
+    rows = read(HERE / "measures.json")
+    assignment = original_assignment(rows)
+    assert len(assignment) == 96
+    assert (
+        hashlib.sha256(
+            (json.dumps(assignment, sort_keys=True) + "\n").encode()
+        ).hexdigest()
+        == read(HERE / "freeze.json")["assignment.json"]
+    )
+    for r in rows[:2]:
+        r["pass"] ^= 1
+    with pytest.raises(AssertionError):
+        original_assignment(rows)

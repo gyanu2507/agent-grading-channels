@@ -8,7 +8,7 @@ Does a pass message make a coding agent stop sooner? We randomized the message w
 
 An [offline checker](thresholds/README.md) tests whether cost targets can be reached. Applying our rule to [209 public optimization problems](external/README.md) showed how changing the baseline can exclude entire sets. We separately [replayed native grading decisions](field_validation/README.md) on MLE-bench and MBPP.
 
-The [fixed-program study](decision/results.md) randomized feedback across 1,152 trajectories with four instruction models. The [free coding replication](grid/confirm/results.md) recorded 175 assignments in 224 scheduled attempts. A pass message produced 75/83 rapid finishes and validity alone produced 88/92 (conditional p = 0.534). The two experiments have separate outcomes.
+The [fixed-program study](decision/results.md) randomized feedback across 1,152 trajectories with four instruction models. The [free coding replication](grid/confirm/results.md) recorded 175 assignments in 224 scheduled attempts. A pass message produced 75/83 rapid finishes and validity alone produced 88/92 (conditional p = 0.534). The [external live editing study](live/results.md) then compared a pass with a neutral completion message in 96 matched pairs. Of 192 attempts, 189 improved a starter that already passed. Rapid completion was similar under the two messages (43/96 versus 42/96). The studies answer different questions.
 
 ## Original study
 
