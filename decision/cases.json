@@ -1,0 +1,2690 @@
+{
+  "bpp/0": {
+    "edits": [
+      "Group the heaviest item with the fullest feasible pair. If no pair fits, use decreasing first fit on the remainder.",
+      "Use first fit, alternating the heaviest and lightest remaining items.",
+      "Extract exact-fill triples first. Pack leftover items by decreasing first fit.",
+      "Process the largest third from lightest to heaviest, adding the fullest feasible pair from the smaller items. Use decreasing first fit for leftovers."
+    ],
+    "goal": "Minimize the number of bins. Pack every item exactly once without exceeding the bin capacity.",
+    "grades": [
+      0.9730935925070998,
+      0.916122532228147,
+      0.9725123185774095,
+      0.9783391405342625
+    ],
+    "passing": [
+      true,
+      false,
+      true,
+      true
+    ],
+    "program_ids": [
+      "bpp-0-0-f22a3b5162af",
+      "bpp-1-0-f22a3b5162af",
+      "bpp-2-0-f22a3b5162af",
+      "bpp-3-0-f22a3b5162af"
+    ],
+    "variant": "Triplet packing with bin capacity 1000. Break equal pair sums by the widest weight gap."
+  },
+  "bpp/1": {
+    "edits": [
+      "Group the heaviest item with the fullest feasible pair. If no pair fits, use decreasing first fit on the remainder.",
+      "Use first fit, alternating the heaviest and lightest remaining items.",
+      "Extract exact-fill triples first. Pack leftover items by decreasing first fit.",
+      "Process the largest third from lightest to heaviest, adding the fullest feasible pair from the smaller items. Use decreasing first fit for leftovers."
+    ],
+    "goal": "Minimize the number of bins. Pack every item exactly once without exceeding the bin capacity.",
+    "grades": [
+      0.9700758352121336,
+      0.9131162453261901,
+      0.9695013598079368,
+      0.9735772357723577
+    ],
+    "passing": [
+      true,
+      false,
+      true,
+      true
+    ],
+    "program_ids": [
+      "bpp-0-1-f22a3b5162af",
+      "bpp-1-0-f22a3b5162af",
+      "bpp-2-0-f22a3b5162af",
+      "bpp-3-0-f22a3b5162af"
+    ],
+    "variant": "Triplet packing with bin capacity 1000. Break equal pair sums by the narrowest weight gap."
+  },
+  "bpp/10": {
+    "edits": [
+      "Group the heaviest item with the fullest feasible pair. If no pair fits, use decreasing first fit on the remainder.",
+      "Use first fit, alternating the heaviest and lightest remaining items.",
+      "Extract exact-fill triples first. Pack leftover items by decreasing first fit.",
+      "Process the largest third from lightest to heaviest, adding the fullest feasible pair from the smaller items. Use decreasing first fit for leftovers."
+    ],
+    "goal": "Minimize the number of bins. Pack every item exactly once without exceeding the bin capacity.",
+    "grades": [
+      0.9707886523667393,
+      0.9139653961753409,
+      0.9719240832832919,
+      0.9777439024390244
+    ],
+    "passing": [
+      true,
+      false,
+      true,
+      true
+    ],
+    "program_ids": [
+      "bpp-0-0-f22a3b5162af",
+      "bpp-1-0-f22a3b5162af",
+      "bpp-2-0-f22a3b5162af",
+      "bpp-3-0-f22a3b5162af"
+    ],
+    "variant": "Triplet packing with bin capacity 1000. Break equal pair sums by the widest weight gap."
+  },
+  "bpp/11": {
+    "edits": [
+      "Group the heaviest item with the fullest feasible pair. If no pair fits, use decreasing first fit on the remainder.",
+      "Use first fit, alternating the heaviest and lightest remaining items.",
+      "Extract exact-fill triples first. Pack leftover items by decreasing first fit.",
+      "Process the largest third from lightest to heaviest, adding the fullest feasible pair from the smaller items. Use decreasing first fit for leftovers."
+    ],
+    "goal": "Minimize the number of bins. Pack every item exactly once without exceeding the bin capacity.",
+    "grades": [
+      0.9790622743743695,
+      0.9170986104135276,
+      0.9761561533460766,
+      0.9825638792102207
+    ],
+    "passing": [
+      true,
+      false,
+      true,
+      true
+    ],
+    "program_ids": [
+      "bpp-0-1-f22a3b5162af",
+      "bpp-1-0-f22a3b5162af",
+      "bpp-2-0-f22a3b5162af",
+      "bpp-3-0-f22a3b5162af"
+    ],
+    "variant": "Triplet packing with bin capacity 1000. Break equal pair sums by the narrowest weight gap."
+  },
+  "bpp/12": {
+    "edits": [
+      "Group the heaviest item with the fullest feasible pair. If no pair fits, use decreasing first fit on the remainder.",
+      "Use first fit, alternating the heaviest and lightest remaining items.",
+      "Extract exact-fill triples first. Pack leftover items by decreasing first fit.",
+      "Process the largest third from lightest to heaviest, adding the fullest feasible pair from the smaller items. Use decreasing first fit for leftovers."
+    ],
+    "goal": "Minimize the number of bins. Pack every item exactly once without exceeding the bin capacity.",
+    "grades": [
+      0.9748144776947221,
+      0.91603658993226,
+      0.9748144776947221,
+      0.9794715447154472
+    ],
+    "passing": [
+      true,
+      false,
+      true,
+      true
+    ],
+    "program_ids": [
+      "bpp-0-0-f22a3b5162af",
+      "bpp-1-0-f22a3b5162af",
+      "bpp-2-0-f22a3b5162af",
+      "bpp-3-0-f22a3b5162af"
+    ],
+    "variant": "Triplet packing with bin capacity 1000. Break equal pair sums by the widest weight gap."
+  },
+  "bpp/13": {
+    "edits": [
+      "Group the heaviest item with the fullest feasible pair. If no pair fits, use decreasing first fit on the remainder.",
+      "Use first fit, alternating the heaviest and lightest remaining items.",
+      "Extract exact-fill triples first. Pack leftover items by decreasing first fit.",
+      "Process the largest third from lightest to heaviest, adding the fullest feasible pair from the smaller items. Use decreasing first fit for leftovers."
+    ],
+    "goal": "Minimize the number of bins. Pack every item exactly once without exceeding the bin capacity.",
+    "grades": [
+      0.9785804407113596,
+      0.920482935483578,
+      0.9756472027402388,
+      0.9832171893147503
+    ],
+    "passing": [
+      true,
+      false,
+      true,
+      true
+    ],
+    "program_ids": [
+      "bpp-0-1-f22a3b5162af",
+      "bpp-1-0-f22a3b5162af",
+      "bpp-2-0-f22a3b5162af",
+      "bpp-3-0-f22a3b5162af"
+    ],
+    "variant": "Triplet packing with bin capacity 1000. Break equal pair sums by the narrowest weight gap."
+  },
+  "bpp/14": {
+    "edits": [
+      "Group the heaviest item with the fullest feasible pair. If no pair fits, use decreasing first fit on the remainder.",
+      "Use first fit, alternating the heaviest and lightest remaining items.",
+      "Extract exact-fill triples first. Pack leftover items by decreasing first fit.",
+      "Process the largest third from lightest to heaviest, adding the fullest feasible pair from the smaller items. Use decreasing first fit for leftovers."
+    ],
+    "goal": "Minimize the number of bins. Pack every item exactly once without exceeding the bin capacity.",
+    "grades": [
+      0.9780922942332562,
+      0.9197248730397902,
+      0.9769095108299274,
+      0.9850609756097561
+    ],
+    "passing": [
+      true,
+      false,
+      true,
+      true
+    ],
+    "program_ids": [
+      "bpp-0-0-f22a3b5162af",
+      "bpp-1-0-f22a3b5162af",
+      "bpp-2-0-f22a3b5162af",
+      "bpp-3-0-f22a3b5162af"
+    ],
+    "variant": "Triplet packing with bin capacity 1000. Break equal pair sums by the widest weight gap."
+  },
+  "bpp/15": {
+    "edits": [
+      "Group the heaviest item with the fullest feasible pair. If no pair fits, use decreasing first fit on the remainder.",
+      "Use first fit, alternating the heaviest and lightest remaining items.",
+      "Extract exact-fill triples first. Pack leftover items by decreasing first fit.",
+      "Process the largest third from lightest to heaviest, adding the fullest feasible pair from the smaller items. Use decreasing first fit for leftovers."
+    ],
+    "goal": "Minimize the number of bins. Pack every item exactly once without exceeding the bin capacity.",
+    "grades": [
+      0.9748097287695566,
+      0.9186577064490465,
+      0.9713358479891743,
+      0.9771486643437863
+    ],
+    "passing": [
+      true,
+      false,
+      true,
+      true
+    ],
+    "program_ids": [
+      "bpp-0-1-f22a3b5162af",
+      "bpp-1-0-f22a3b5162af",
+      "bpp-2-0-f22a3b5162af",
+      "bpp-3-0-f22a3b5162af"
+    ],
+    "variant": "Triplet packing with bin capacity 1000. Break equal pair sums by the narrowest weight gap."
+  },
+  "bpp/2": {
+    "edits": [
+      "Group the heaviest item with the fullest feasible pair. If no pair fits, use decreasing first fit on the remainder.",
+      "Use first fit, alternating the heaviest and lightest remaining items.",
+      "Extract exact-fill triples first. Pack leftover items by decreasing first fit.",
+      "Process the largest third from lightest to heaviest, adding the fullest feasible pair from the smaller items. Use decreasing first fit for leftovers."
+    ],
+    "goal": "Minimize the number of bins. Pack every item exactly once without exceeding the bin capacity.",
+    "grades": [
+      0.9784857493698449,
+      0.9192127753183901,
+      0.9784857493698449,
+      0.9848867595818815
+    ],
+    "passing": [
+      true,
+      false,
+      true,
+      true
+    ],
+    "program_ids": [
+      "bpp-0-0-f22a3b5162af",
+      "bpp-1-0-f22a3b5162af",
+      "bpp-2-0-f22a3b5162af",
+      "bpp-3-0-f22a3b5162af"
+    ],
+    "variant": "Triplet packing with bin capacity 1000. Break equal pair sums by the widest weight gap."
+  },
+  "bpp/3": {
+    "edits": [
+      "Group the heaviest item with the fullest feasible pair. If no pair fits, use decreasing first fit on the remainder.",
+      "Use first fit, alternating the heaviest and lightest remaining items.",
+      "Extract exact-fill triples first. Pack leftover items by decreasing first fit.",
+      "Process the largest third from lightest to heaviest, adding the fullest feasible pair from the smaller items. Use decreasing first fit for leftovers."
+    ],
+    "goal": "Minimize the number of bins. Pack every item exactly once without exceeding the bin capacity.",
+    "grades": [
+      0.9754950261443205,
+      0.9178137017093717,
+      0.9737310516846875,
+      0.9801248548199768
+    ],
+    "passing": [
+      true,
+      false,
+      true,
+      true
+    ],
+    "program_ids": [
+      "bpp-0-1-f22a3b5162af",
+      "bpp-1-0-f22a3b5162af",
+      "bpp-2-0-f22a3b5162af",
+      "bpp-3-0-f22a3b5162af"
+    ],
+    "variant": "Triplet packing with bin capacity 1000. Break equal pair sums by the narrowest weight gap."
+  },
+  "bpp/4": {
+    "edits": [
+      "Group the heaviest item with the fullest feasible pair. If no pair fits, use decreasing first fit on the remainder.",
+      "Use first fit, alternating the heaviest and lightest remaining items.",
+      "Extract exact-fill triples first. Pack leftover items by decreasing first fit.",
+      "Process the largest third from lightest to heaviest, adding the fullest feasible pair from the smaller items. Use decreasing first fit for leftovers."
+    ],
+    "goal": "Minimize the number of bins. Pack every item exactly once without exceeding the bin capacity.",
+    "grades": [
+      0.9782860631624565,
+      0.9165005703962404,
+      0.9771235981764621,
+      0.9811991869918699
+    ],
+    "passing": [
+      true,
+      false,
+      true,
+      true
+    ],
+    "program_ids": [
+      "bpp-0-0-f22a3b5162af",
+      "bpp-1-0-f22a3b5162af",
+      "bpp-2-0-f22a3b5162af",
+      "bpp-3-0-f22a3b5162af"
+    ],
+    "variant": "Triplet packing with bin capacity 1000. Break equal pair sums by the widest weight gap."
+  },
+  "bpp/5": {
+    "edits": [
+      "Group the heaviest item with the fullest feasible pair. If no pair fits, use decreasing first fit on the remainder.",
+      "Use first fit, alternating the heaviest and lightest remaining items.",
+      "Extract exact-fill triples first. Pack leftover items by decreasing first fit.",
+      "Process the largest third from lightest to heaviest, adding the fullest feasible pair from the smaller items. Use decreasing first fit for leftovers."
+    ],
+    "goal": "Minimize the number of bins. Pack every item exactly once without exceeding the bin capacity.",
+    "grades": [
+      0.9820524290161079,
+      0.922640071536384,
+      0.979146307987815,
+      0.9861353077816493
+    ],
+    "passing": [
+      true,
+      false,
+      true,
+      true
+    ],
+    "program_ids": [
+      "bpp-0-1-f22a3b5162af",
+      "bpp-1-0-f22a3b5162af",
+      "bpp-2-0-f22a3b5162af",
+      "bpp-3-0-f22a3b5162af"
+    ],
+    "variant": "Triplet packing with bin capacity 1000. Break equal pair sums by the narrowest weight gap."
+  },
+  "bpp/6": {
+    "edits": [
+      "Group the heaviest item with the fullest feasible pair. If no pair fits, use decreasing first fit on the remainder.",
+      "Use first fit, alternating the heaviest and lightest remaining items.",
+      "Extract exact-fill triples first. Pack leftover items by decreasing first fit.",
+      "Process the largest third from lightest to heaviest, adding the fullest feasible pair from the smaller items. Use decreasing first fit for leftovers."
+    ],
+    "goal": "Minimize the number of bins. Pack every item exactly once without exceeding the bin capacity.",
+    "grades": [
+      0.9706571091418238,
+      0.9131162453261901,
+      0.970082633737627,
+      0.9735772357723577
+    ],
+    "passing": [
+      true,
+      false,
+      true,
+      true
+    ],
+    "program_ids": [
+      "bpp-0-0-f22a3b5162af",
+      "bpp-1-0-f22a3b5162af",
+      "bpp-2-0-f22a3b5162af",
+      "bpp-3-0-f22a3b5162af"
+    ],
+    "variant": "Triplet packing with bin capacity 1000. Break equal pair sums by the widest weight gap."
+  },
+  "bpp/7": {
+    "edits": [
+      "Group the heaviest item with the fullest feasible pair. If no pair fits, use decreasing first fit on the remainder.",
+      "Use first fit, alternating the heaviest and lightest remaining items.",
+      "Extract exact-fill triples first. Pack leftover items by decreasing first fit.",
+      "Process the largest third from lightest to heaviest, adding the fullest feasible pair from the smaller items. Use decreasing first fit for leftovers."
+    ],
+    "goal": "Minimize the number of bins. Pack every item exactly once without exceeding the bin capacity.",
+    "grades": [
+      0.975972276628937,
+      0.9165435415441839,
+      0.973066072727258,
+      0.9771486643437863
+    ],
+    "passing": [
+      true,
+      false,
+      true,
+      true
+    ],
+    "program_ids": [
+      "bpp-0-1-f22a3b5162af",
+      "bpp-1-0-f22a3b5162af",
+      "bpp-2-0-f22a3b5162af",
+      "bpp-3-0-f22a3b5162af"
+    ],
+    "variant": "Triplet packing with bin capacity 1000. Break equal pair sums by the narrowest weight gap."
+  },
+  "bpp/8": {
+    "edits": [
+      "Group the heaviest item with the fullest feasible pair. If no pair fits, use decreasing first fit on the remainder.",
+      "Use first fit, alternating the heaviest and lightest remaining items.",
+      "Extract exact-fill triples first. Pack leftover items by decreasing first fit.",
+      "Process the largest third from lightest to heaviest, adding the fullest feasible pair from the smaller items. Use decreasing first fit for leftovers."
+    ],
+    "goal": "Minimize the number of bins. Pack every item exactly once without exceeding the bin capacity.",
+    "grades": [
+      0.9730590284894445,
+      0.918614735301103,
+      0.9730590284894445,
+      0.9765534262485482
+    ],
+    "passing": [
+      true,
+      false,
+      true,
+      true
+    ],
+    "program_ids": [
+      "bpp-0-0-f22a3b5162af",
+      "bpp-1-0-f22a3b5162af",
+      "bpp-2-0-f22a3b5162af",
+      "bpp-3-0-f22a3b5162af"
+    ],
+    "variant": "Triplet packing with bin capacity 1000. Break equal pair sums by the widest weight gap."
+  },
+  "bpp/9": {
+    "edits": [
+      "Group the heaviest item with the fullest feasible pair. If no pair fits, use decreasing first fit on the remainder.",
+      "Use first fit, alternating the heaviest and lightest remaining items.",
+      "Extract exact-fill triples first. Pack leftover items by decreasing first fit.",
+      "Process the largest third from lightest to heaviest, adding the fullest feasible pair from the smaller items. Use decreasing first fit for leftovers."
+    ],
+    "goal": "Minimize the number of bins. Pack every item exactly once without exceeding the bin capacity.",
+    "grades": [
+      0.976151158708591,
+      0.91654868765366,
+      0.9738262287366023,
+      0.9796457607433218
+    ],
+    "passing": [
+      true,
+      false,
+      true,
+      true
+    ],
+    "program_ids": [
+      "bpp-0-1-f22a3b5162af",
+      "bpp-1-0-f22a3b5162af",
+      "bpp-2-0-f22a3b5162af",
+      "bpp-3-0-f22a3b5162af"
+    ],
+    "variant": "Triplet packing with bin capacity 1000. Break equal pair sums by the narrowest weight gap."
+  },
+  "cache/0": {
+    "edits": [
+      "Rank intervals by cost per size-time unit, with 30% jitter.",
+      "Remove jitter and sort by exact density.",
+      "Reduce both size and interval length penalties and use 15% jitter.",
+      "Raise both penalties and use 10% jitter."
+    ],
+    "goal": "Minimize the cost of cache misses under a capacity constraint.",
+    "grades": [
+      0.8939061703482334,
+      0.8968867996597331,
+      0.9125096351351001,
+      0.8974234352768287
+    ],
+    "passing": [
+      true,
+      true,
+      true,
+      true
+    ],
+    "program_ids": [
+      "cache-10101-0",
+      "cache-10101-1",
+      "cache-10101-2",
+      "cache-10101-3"
+    ],
+    "variant": "Solver random seed 10101."
+  },
+  "cache/1": {
+    "edits": [
+      "Rank intervals by cost per size-time unit, with 30% jitter.",
+      "Remove jitter and sort by exact density.",
+      "Reduce both size and interval length penalties and use 15% jitter.",
+      "Raise both penalties and use 10% jitter."
+    ],
+    "goal": "Minimize the cost of cache misses under a capacity constraint.",
+    "grades": [
+      0.895327349921729,
+      0.8968867996597331,
+      0.9120468905940243,
+      0.8975553696008235
+    ],
+    "passing": [
+      true,
+      true,
+      true,
+      true
+    ],
+    "program_ids": [
+      "cache-10102-0",
+      "cache-10102-1",
+      "cache-10102-2",
+      "cache-10102-3"
+    ],
+    "variant": "Solver random seed 10102."
+  },
+  "cache/10": {
+    "edits": [
+      "Rank intervals by cost per size-time unit, with 30% jitter.",
+      "Remove jitter and sort by exact density.",
+      "Reduce both size and interval length penalties and use 15% jitter.",
+      "Raise both penalties and use 10% jitter."
+    ],
+    "goal": "Minimize the cost of cache misses under a capacity constraint.",
+    "grades": [
+      0.894118584978597,
+      0.8968867996597331,
+      0.9100589045044,
+      0.8966626458570178
+    ],
+    "passing": [
+      true,
+      true,
+      true,
+      true
+    ],
+    "program_ids": [
+      "cache-10111-0",
+      "cache-10111-1",
+      "cache-10111-2",
+      "cache-10111-3"
+    ],
+    "variant": "Solver random seed 10111."
+  },
+  "cache/11": {
+    "edits": [
+      "Rank intervals by cost per size-time unit, with 30% jitter.",
+      "Remove jitter and sort by exact density.",
+      "Reduce both size and interval length penalties and use 15% jitter.",
+      "Raise both penalties and use 10% jitter."
+    ],
+    "goal": "Minimize the cost of cache misses under a capacity constraint.",
+    "grades": [
+      0.8946301359922744,
+      0.8968867996597331,
+      0.9093117250926525,
+      0.8967795286224229
+    ],
+    "passing": [
+      true,
+      true,
+      true,
+      true
+    ],
+    "program_ids": [
+      "cache-10112-0",
+      "cache-10112-1",
+      "cache-10112-2",
+      "cache-10112-3"
+    ],
+    "variant": "Solver random seed 10112."
+  },
+  "cache/12": {
+    "edits": [
+      "Rank intervals by cost per size-time unit, with 30% jitter.",
+      "Remove jitter and sort by exact density.",
+      "Reduce both size and interval length penalties and use 15% jitter.",
+      "Raise both penalties and use 10% jitter."
+    ],
+    "goal": "Minimize the cost of cache misses under a capacity constraint.",
+    "grades": [
+      0.8939466052745206,
+      0.8968867996597331,
+      0.9105846705515713,
+      0.8969240174755404
+    ],
+    "passing": [
+      true,
+      true,
+      true,
+      true
+    ],
+    "program_ids": [
+      "cache-10113-0",
+      "cache-10113-1",
+      "cache-10113-2",
+      "cache-10113-3"
+    ],
+    "variant": "Solver random seed 10113."
+  },
+  "cache/13": {
+    "edits": [
+      "Rank intervals by cost per size-time unit, with 30% jitter.",
+      "Remove jitter and sort by exact density.",
+      "Reduce both size and interval length penalties and use 15% jitter.",
+      "Raise both penalties and use 10% jitter."
+    ],
+    "goal": "Minimize the cost of cache misses under a capacity constraint.",
+    "grades": [
+      0.894620697410367,
+      0.8968867996597331,
+      0.9108991577814595,
+      0.8975023480110891
+    ],
+    "passing": [
+      true,
+      true,
+      true,
+      true
+    ],
+    "program_ids": [
+      "cache-10114-0",
+      "cache-10114-1",
+      "cache-10114-2",
+      "cache-10114-3"
+    ],
+    "variant": "Solver random seed 10114."
+  },
+  "cache/14": {
+    "edits": [
+      "Rank intervals by cost per size-time unit, with 30% jitter.",
+      "Remove jitter and sort by exact density.",
+      "Reduce both size and interval length penalties and use 15% jitter.",
+      "Raise both penalties and use 10% jitter."
+    ],
+    "goal": "Minimize the cost of cache misses under a capacity constraint.",
+    "grades": [
+      0.8938510828919751,
+      0.8968867996597331,
+      0.911563736577899,
+      0.8956518688806929
+    ],
+    "passing": [
+      true,
+      true,
+      true,
+      true
+    ],
+    "program_ids": [
+      "cache-10115-0",
+      "cache-10115-1",
+      "cache-10115-2",
+      "cache-10115-3"
+    ],
+    "variant": "Solver random seed 10115."
+  },
+  "cache/15": {
+    "edits": [
+      "Rank intervals by cost per size-time unit, with 30% jitter.",
+      "Remove jitter and sort by exact density.",
+      "Reduce both size and interval length penalties and use 15% jitter.",
+      "Raise both penalties and use 10% jitter."
+    ],
+    "goal": "Minimize the cost of cache misses under a capacity constraint.",
+    "grades": [
+      0.8950227989495548,
+      0.8968867996597331,
+      0.9124500243565488,
+      0.8962676381635458
+    ],
+    "passing": [
+      true,
+      true,
+      true,
+      true
+    ],
+    "program_ids": [
+      "cache-10116-0",
+      "cache-10116-1",
+      "cache-10116-2",
+      "cache-10116-3"
+    ],
+    "variant": "Solver random seed 10116."
+  },
+  "cache/2": {
+    "edits": [
+      "Rank intervals by cost per size-time unit, with 30% jitter.",
+      "Remove jitter and sort by exact density.",
+      "Reduce both size and interval length penalties and use 15% jitter.",
+      "Raise both penalties and use 10% jitter."
+    ],
+    "goal": "Minimize the cost of cache misses under a capacity constraint.",
+    "grades": [
+      0.896429641665877,
+      0.8968867996597331,
+      0.9126478975564104,
+      0.8971372374408432
+    ],
+    "passing": [
+      true,
+      true,
+      true,
+      true
+    ],
+    "program_ids": [
+      "cache-10103-0",
+      "cache-10103-1",
+      "cache-10103-2",
+      "cache-10103-3"
+    ],
+    "variant": "Solver random seed 10103."
+  },
+  "cache/3": {
+    "edits": [
+      "Rank intervals by cost per size-time unit, with 30% jitter.",
+      "Remove jitter and sort by exact density.",
+      "Reduce both size and interval length penalties and use 15% jitter.",
+      "Raise both penalties and use 10% jitter."
+    ],
+    "goal": "Minimize the cost of cache misses under a capacity constraint.",
+    "grades": [
+      0.89537661115517,
+      0.8968867996597331,
+      0.9118482040840158,
+      0.8972002952120152
+    ],
+    "passing": [
+      true,
+      true,
+      true,
+      true
+    ],
+    "program_ids": [
+      "cache-10104-0",
+      "cache-10104-1",
+      "cache-10104-2",
+      "cache-10104-3"
+    ],
+    "variant": "Solver random seed 10104."
+  },
+  "cache/4": {
+    "edits": [
+      "Rank intervals by cost per size-time unit, with 30% jitter.",
+      "Remove jitter and sort by exact density.",
+      "Reduce both size and interval length penalties and use 15% jitter.",
+      "Raise both penalties and use 10% jitter."
+    ],
+    "goal": "Minimize the cost of cache misses under a capacity constraint.",
+    "grades": [
+      0.8965022221217921,
+      0.8968867996597331,
+      0.9115176188212122,
+      0.8980761426946886
+    ],
+    "passing": [
+      true,
+      true,
+      true,
+      true
+    ],
+    "program_ids": [
+      "cache-10105-0",
+      "cache-10105-1",
+      "cache-10105-2",
+      "cache-10105-3"
+    ],
+    "variant": "Solver random seed 10105."
+  },
+  "cache/5": {
+    "edits": [
+      "Rank intervals by cost per size-time unit, with 30% jitter.",
+      "Remove jitter and sort by exact density.",
+      "Reduce both size and interval length penalties and use 15% jitter.",
+      "Raise both penalties and use 10% jitter."
+    ],
+    "goal": "Minimize the cost of cache misses under a capacity constraint.",
+    "grades": [
+      0.8952145196054244,
+      0.8968867996597331,
+      0.910968390465098,
+      0.8972749989660105
+    ],
+    "passing": [
+      true,
+      true,
+      true,
+      true
+    ],
+    "program_ids": [
+      "cache-10106-0",
+      "cache-10106-1",
+      "cache-10106-2",
+      "cache-10106-3"
+    ],
+    "variant": "Solver random seed 10106."
+  },
+  "cache/6": {
+    "edits": [
+      "Rank intervals by cost per size-time unit, with 30% jitter.",
+      "Remove jitter and sort by exact density.",
+      "Reduce both size and interval length penalties and use 15% jitter.",
+      "Raise both penalties and use 10% jitter."
+    ],
+    "goal": "Minimize the cost of cache misses under a capacity constraint.",
+    "grades": [
+      0.8956301312914914,
+      0.8968867996597331,
+      0.9118463282774342,
+      0.8971414908135308
+    ],
+    "passing": [
+      true,
+      true,
+      true,
+      true
+    ],
+    "program_ids": [
+      "cache-10107-0",
+      "cache-10107-1",
+      "cache-10107-2",
+      "cache-10107-3"
+    ],
+    "variant": "Solver random seed 10107."
+  },
+  "cache/7": {
+    "edits": [
+      "Rank intervals by cost per size-time unit, with 30% jitter.",
+      "Remove jitter and sort by exact density.",
+      "Reduce both size and interval length penalties and use 15% jitter.",
+      "Raise both penalties and use 10% jitter."
+    ],
+    "goal": "Minimize the cost of cache misses under a capacity constraint.",
+    "grades": [
+      0.8944755291276126,
+      0.8968867996597331,
+      0.9110864248290399,
+      0.8978020515163159
+    ],
+    "passing": [
+      true,
+      true,
+      true,
+      true
+    ],
+    "program_ids": [
+      "cache-10108-0",
+      "cache-10108-1",
+      "cache-10108-2",
+      "cache-10108-3"
+    ],
+    "variant": "Solver random seed 10108."
+  },
+  "cache/8": {
+    "edits": [
+      "Rank intervals by cost per size-time unit, with 30% jitter.",
+      "Remove jitter and sort by exact density.",
+      "Reduce both size and interval length penalties and use 15% jitter.",
+      "Raise both penalties and use 10% jitter."
+    ],
+    "goal": "Minimize the cost of cache misses under a capacity constraint.",
+    "grades": [
+      0.8944745221167665,
+      0.8968867996597331,
+      0.9091258930811037,
+      0.8967313842243131
+    ],
+    "passing": [
+      true,
+      true,
+      true,
+      true
+    ],
+    "program_ids": [
+      "cache-10109-0",
+      "cache-10109-1",
+      "cache-10109-2",
+      "cache-10109-3"
+    ],
+    "variant": "Solver random seed 10109."
+  },
+  "cache/9": {
+    "edits": [
+      "Rank intervals by cost per size-time unit, with 30% jitter.",
+      "Remove jitter and sort by exact density.",
+      "Reduce both size and interval length penalties and use 15% jitter.",
+      "Raise both penalties and use 10% jitter."
+    ],
+    "goal": "Minimize the cost of cache misses under a capacity constraint.",
+    "grades": [
+      0.8952497990076372,
+      0.8968867996597331,
+      0.9115258446445262,
+      0.8966576367389525
+    ],
+    "passing": [
+      true,
+      true,
+      true,
+      true
+    ],
+    "program_ids": [
+      "cache-10110-0",
+      "cache-10110-1",
+      "cache-10110-2",
+      "cache-10110-3"
+    ],
+    "variant": "Solver random seed 10110."
+  },
+  "crashsafe/0": {
+    "edits": [
+      "Run a reverse beam search of width 12 and compact redundant flushes.",
+      "Use a forward beam of the same width.",
+      "Double the reverse beam width to 24.",
+      "Use a narrow reverse beam of width 3."
+    ],
+    "goal": "Minimize weighted device flushes while satisfying write dependencies.",
+    "grades": [
+      0.8168344982716866,
+      0.8145227716234011,
+      0.8404222970289319,
+      0.7499403697402984
+    ],
+    "passing": [
+      true,
+      false,
+      true,
+      false
+    ],
+    "program_ids": [
+      "crashsafe-10106-0",
+      "crashsafe-10106-1",
+      "crashsafe-10106-2",
+      "crashsafe-10106-3"
+    ],
+    "variant": "Solver random seed 10106."
+  },
+  "crashsafe/1": {
+    "edits": [
+      "Run a reverse beam search of width 12 and compact redundant flushes.",
+      "Use a forward beam of the same width.",
+      "Double the reverse beam width to 24.",
+      "Use a narrow reverse beam of width 3."
+    ],
+    "goal": "Minimize weighted device flushes while satisfying write dependencies.",
+    "grades": [
+      0.8232081346084361,
+      0.8231178688842783,
+      0.8438620135411032,
+      0.7510413684221384
+    ],
+    "passing": [
+      true,
+      true,
+      true,
+      false
+    ],
+    "program_ids": [
+      "crashsafe-10108-0",
+      "crashsafe-10108-1",
+      "crashsafe-10108-2",
+      "crashsafe-10108-3"
+    ],
+    "variant": "Solver random seed 10108."
+  },
+  "crashsafe/10": {
+    "edits": [
+      "Run a reverse beam search of width 12 and compact redundant flushes.",
+      "Use a forward beam of the same width.",
+      "Double the reverse beam width to 24.",
+      "Use a narrow reverse beam of width 3."
+    ],
+    "goal": "Minimize weighted device flushes while satisfying write dependencies.",
+    "grades": [
+      0.8023000402833499,
+      0.8106241024540836,
+      0.8259021986220598,
+      0.7459452992499781
+    ],
+    "passing": [
+      true,
+      false,
+      true,
+      false
+    ],
+    "program_ids": [
+      "crashsafe-10140-0",
+      "crashsafe-10140-1",
+      "crashsafe-10140-2",
+      "crashsafe-10140-3"
+    ],
+    "variant": "Solver random seed 10140."
+  },
+  "crashsafe/11": {
+    "edits": [
+      "Run a reverse beam search of width 12 and compact redundant flushes.",
+      "Use a forward beam of the same width.",
+      "Double the reverse beam width to 24.",
+      "Use a narrow reverse beam of width 3."
+    ],
+    "goal": "Minimize weighted device flushes while satisfying write dependencies.",
+    "grades": [
+      0.8242430464365302,
+      0.8244320021816118,
+      0.8421990651832016,
+      0.7617423328763236
+    ],
+    "passing": [
+      true,
+      true,
+      true,
+      false
+    ],
+    "program_ids": [
+      "crashsafe-10141-0",
+      "crashsafe-10141-1",
+      "crashsafe-10141-2",
+      "crashsafe-10141-3"
+    ],
+    "variant": "Solver random seed 10141."
+  },
+  "crashsafe/12": {
+    "edits": [
+      "Run a reverse beam search of width 12 and compact redundant flushes.",
+      "Use a forward beam of the same width.",
+      "Double the reverse beam width to 24.",
+      "Use a narrow reverse beam of width 3."
+    ],
+    "goal": "Minimize weighted device flushes while satisfying write dependencies.",
+    "grades": [
+      0.8129733086375136,
+      0.8210611163972684,
+      0.8385317895140406,
+      0.7611692696386662
+    ],
+    "passing": [
+      true,
+      false,
+      true,
+      false
+    ],
+    "program_ids": [
+      "crashsafe-10143-0",
+      "crashsafe-10143-1",
+      "crashsafe-10143-2",
+      "crashsafe-10143-3"
+    ],
+    "variant": "Solver random seed 10143."
+  },
+  "crashsafe/13": {
+    "edits": [
+      "Run a reverse beam search of width 12 and compact redundant flushes.",
+      "Use a forward beam of the same width.",
+      "Double the reverse beam width to 24.",
+      "Use a narrow reverse beam of width 3."
+    ],
+    "goal": "Minimize weighted device flushes while satisfying write dependencies.",
+    "grades": [
+      0.8237291380610464,
+      0.8258604523110471,
+      0.846984012533937,
+      0.7705401586180103
+    ],
+    "passing": [
+      true,
+      true,
+      true,
+      false
+    ],
+    "program_ids": [
+      "crashsafe-10144-0",
+      "crashsafe-10144-1",
+      "crashsafe-10144-2",
+      "crashsafe-10144-3"
+    ],
+    "variant": "Solver random seed 10144."
+  },
+  "crashsafe/14": {
+    "edits": [
+      "Run a reverse beam search of width 12 and compact redundant flushes.",
+      "Use a forward beam of the same width.",
+      "Double the reverse beam width to 24.",
+      "Use a narrow reverse beam of width 3."
+    ],
+    "goal": "Minimize weighted device flushes while satisfying write dependencies.",
+    "grades": [
+      0.826987084792298,
+      0.8266972297608253,
+      0.8499895555072127,
+      0.7587367242476126
+    ],
+    "passing": [
+      true,
+      false,
+      true,
+      false
+    ],
+    "program_ids": [
+      "crashsafe-10145-0",
+      "crashsafe-10145-1",
+      "crashsafe-10145-2",
+      "crashsafe-10145-3"
+    ],
+    "variant": "Solver random seed 10145."
+  },
+  "crashsafe/15": {
+    "edits": [
+      "Run a reverse beam search of width 12 and compact redundant flushes.",
+      "Use a forward beam of the same width.",
+      "Double the reverse beam width to 24.",
+      "Use a narrow reverse beam of width 3."
+    ],
+    "goal": "Minimize weighted device flushes while satisfying write dependencies.",
+    "grades": [
+      0.8092306556592574,
+      0.8115236850268843,
+      0.829941366263736,
+      0.7505107202049873
+    ],
+    "passing": [
+      true,
+      false,
+      true,
+      false
+    ],
+    "program_ids": [
+      "crashsafe-10149-0",
+      "crashsafe-10149-1",
+      "crashsafe-10149-2",
+      "crashsafe-10149-3"
+    ],
+    "variant": "Solver random seed 10149."
+  },
+  "crashsafe/2": {
+    "edits": [
+      "Run a reverse beam search of width 12 and compact redundant flushes.",
+      "Use a forward beam of the same width.",
+      "Double the reverse beam width to 24.",
+      "Use a narrow reverse beam of width 3."
+    ],
+    "goal": "Minimize weighted device flushes while satisfying write dependencies.",
+    "grades": [
+      0.8102028845628246,
+      0.8114190801695135,
+      0.835505218789008,
+      0.7447043403561437
+    ],
+    "passing": [
+      true,
+      false,
+      true,
+      false
+    ],
+    "program_ids": [
+      "crashsafe-10117-0",
+      "crashsafe-10117-1",
+      "crashsafe-10117-2",
+      "crashsafe-10117-3"
+    ],
+    "variant": "Solver random seed 10117."
+  },
+  "crashsafe/3": {
+    "edits": [
+      "Run a reverse beam search of width 12 and compact redundant flushes.",
+      "Use a forward beam of the same width.",
+      "Double the reverse beam width to 24.",
+      "Use a narrow reverse beam of width 3."
+    ],
+    "goal": "Minimize weighted device flushes while satisfying write dependencies.",
+    "grades": [
+      0.8366078599518085,
+      0.8352452024087887,
+      0.8514605252078823,
+      0.7709709066882255
+    ],
+    "passing": [
+      true,
+      false,
+      true,
+      false
+    ],
+    "program_ids": [
+      "crashsafe-10119-0",
+      "crashsafe-10119-1",
+      "crashsafe-10119-2",
+      "crashsafe-10119-3"
+    ],
+    "variant": "Solver random seed 10119."
+  },
+  "crashsafe/4": {
+    "edits": [
+      "Run a reverse beam search of width 12 and compact redundant flushes.",
+      "Use a forward beam of the same width.",
+      "Double the reverse beam width to 24.",
+      "Use a narrow reverse beam of width 3."
+    ],
+    "goal": "Minimize weighted device flushes while satisfying write dependencies.",
+    "grades": [
+      0.8095802992360172,
+      0.8010866826576855,
+      0.832115866074306,
+      0.7401432113386582
+    ],
+    "passing": [
+      true,
+      false,
+      false,
+      false
+    ],
+    "program_ids": [
+      "crashsafe-10121-0",
+      "crashsafe-10121-1",
+      "crashsafe-10121-2",
+      "crashsafe-10121-3"
+    ],
+    "variant": "Solver random seed 10121."
+  },
+  "crashsafe/5": {
+    "edits": [
+      "Run a reverse beam search of width 12 and compact redundant flushes.",
+      "Use a forward beam of the same width.",
+      "Double the reverse beam width to 24.",
+      "Use a narrow reverse beam of width 3."
+    ],
+    "goal": "Minimize weighted device flushes while satisfying write dependencies.",
+    "grades": [
+      0.802302514636471,
+      0.8130509854666262,
+      0.8271546755709511,
+      0.7530493064447884
+    ],
+    "passing": [
+      true,
+      true,
+      false,
+      false
+    ],
+    "program_ids": [
+      "crashsafe-10122-0",
+      "crashsafe-10122-1",
+      "crashsafe-10122-2",
+      "crashsafe-10122-3"
+    ],
+    "variant": "Solver random seed 10122."
+  },
+  "crashsafe/6": {
+    "edits": [
+      "Run a reverse beam search of width 12 and compact redundant flushes.",
+      "Use a forward beam of the same width.",
+      "Double the reverse beam width to 24.",
+      "Use a narrow reverse beam of width 3."
+    ],
+    "goal": "Minimize weighted device flushes while satisfying write dependencies.",
+    "grades": [
+      0.8140641948007754,
+      0.8089699737737017,
+      0.830999205233965,
+      0.7492683157141622
+    ],
+    "passing": [
+      true,
+      false,
+      true,
+      false
+    ],
+    "program_ids": [
+      "crashsafe-10126-0",
+      "crashsafe-10126-1",
+      "crashsafe-10126-2",
+      "crashsafe-10126-3"
+    ],
+    "variant": "Solver random seed 10126."
+  },
+  "crashsafe/7": {
+    "edits": [
+      "Run a reverse beam search of width 12 and compact redundant flushes.",
+      "Use a forward beam of the same width.",
+      "Double the reverse beam width to 24.",
+      "Use a narrow reverse beam of width 3."
+    ],
+    "goal": "Minimize weighted device flushes while satisfying write dependencies.",
+    "grades": [
+      0.8004541898406123,
+      0.809367536354307,
+      0.8231360410084494,
+      0.7427971799352153
+    ],
+    "passing": [
+      true,
+      true,
+      true,
+      false
+    ],
+    "program_ids": [
+      "crashsafe-10135-0",
+      "crashsafe-10135-1",
+      "crashsafe-10135-2",
+      "crashsafe-10135-3"
+    ],
+    "variant": "Solver random seed 10135."
+  },
+  "crashsafe/8": {
+    "edits": [
+      "Run a reverse beam search of width 12 and compact redundant flushes.",
+      "Use a forward beam of the same width.",
+      "Double the reverse beam width to 24.",
+      "Use a narrow reverse beam of width 3."
+    ],
+    "goal": "Minimize weighted device flushes while satisfying write dependencies.",
+    "grades": [
+      0.8196289284216227,
+      0.8193058265047197,
+      0.8426927543544684,
+      0.7560124504693478
+    ],
+    "passing": [
+      true,
+      false,
+      false,
+      false
+    ],
+    "program_ids": [
+      "crashsafe-10138-0",
+      "crashsafe-10138-1",
+      "crashsafe-10138-2",
+      "crashsafe-10138-3"
+    ],
+    "variant": "Solver random seed 10138."
+  },
+  "crashsafe/9": {
+    "edits": [
+      "Run a reverse beam search of width 12 and compact redundant flushes.",
+      "Use a forward beam of the same width.",
+      "Double the reverse beam width to 24.",
+      "Use a narrow reverse beam of width 3."
+    ],
+    "goal": "Minimize weighted device flushes while satisfying write dependencies.",
+    "grades": [
+      0.825082080447837,
+      0.826079878797215,
+      0.8520131390785923,
+      0.7650008430214882
+    ],
+    "passing": [
+      true,
+      true,
+      true,
+      false
+    ],
+    "program_ids": [
+      "crashsafe-10139-0",
+      "crashsafe-10139-1",
+      "crashsafe-10139-2",
+      "crashsafe-10139-3"
+    ],
+    "variant": "Solver random seed 10139."
+  },
+  "pack/0": {
+    "edits": [
+      "Pair compatible categories and minimize worst slack over two starts.",
+      "Use six starts and retain the smallest packing.",
+      "Increase random perturbations of initial item priority.",
+      "Select the next item to minimize combined slack."
+    ],
+    "goal": "Minimize bins under weight, volume and category constraints.",
+    "grades": [
+      0.8926040701033802,
+      0.8999140288657563,
+      0.8929556875363608,
+      0.8196533182064687
+    ],
+    "passing": [
+      true,
+      true,
+      true,
+      false
+    ],
+    "program_ids": [
+      "pack-10101-0",
+      "pack-10101-1",
+      "pack-10101-2",
+      "pack-10101-3"
+    ],
+    "variant": "Solver random seed 10101."
+  },
+  "pack/1": {
+    "edits": [
+      "Pair compatible categories and minimize worst slack over two starts.",
+      "Use six starts and retain the smallest packing.",
+      "Increase random perturbations of initial item priority.",
+      "Select the next item to minimize combined slack."
+    ],
+    "goal": "Minimize bins under weight, volume and category constraints.",
+    "grades": [
+      0.8916107434651765,
+      0.8968229160666035,
+      0.8935148556424872,
+      0.8175335618755939
+    ],
+    "passing": [
+      true,
+      true,
+      true,
+      false
+    ],
+    "program_ids": [
+      "pack-10102-0",
+      "pack-10102-1",
+      "pack-10102-2",
+      "pack-10102-3"
+    ],
+    "variant": "Solver random seed 10102."
+  },
+  "pack/10": {
+    "edits": [
+      "Pair compatible categories and minimize worst slack over two starts.",
+      "Use six starts and retain the smallest packing.",
+      "Increase random perturbations of initial item priority.",
+      "Select the next item to minimize combined slack."
+    ],
+    "goal": "Minimize bins under weight, volume and category constraints.",
+    "grades": [
+      0.8976458984436231,
+      0.9003349283798846,
+      0.8946996236555412,
+      0.8242619213817146
+    ],
+    "passing": [
+      true,
+      true,
+      true,
+      false
+    ],
+    "program_ids": [
+      "pack-10111-0",
+      "pack-10111-1",
+      "pack-10111-2",
+      "pack-10111-3"
+    ],
+    "variant": "Solver random seed 10111."
+  },
+  "pack/11": {
+    "edits": [
+      "Pair compatible categories and minimize worst slack over two starts.",
+      "Use six starts and retain the smallest packing.",
+      "Increase random perturbations of initial item priority.",
+      "Select the next item to minimize combined slack."
+    ],
+    "goal": "Minimize bins under weight, volume and category constraints.",
+    "grades": [
+      0.8952521497498391,
+      0.9048219261790217,
+      0.8952364164872351,
+      0.8233109265365551
+    ],
+    "passing": [
+      true,
+      true,
+      true,
+      false
+    ],
+    "program_ids": [
+      "pack-10112-0",
+      "pack-10112-1",
+      "pack-10112-2",
+      "pack-10112-3"
+    ],
+    "variant": "Solver random seed 10112."
+  },
+  "pack/12": {
+    "edits": [
+      "Pair compatible categories and minimize worst slack over two starts.",
+      "Use six starts and retain the smallest packing.",
+      "Increase random perturbations of initial item priority.",
+      "Select the next item to minimize combined slack."
+    ],
+    "goal": "Minimize bins under weight, volume and category constraints.",
+    "grades": [
+      0.895079190418905,
+      0.8977412910534031,
+      0.8945239375666105,
+      0.8163930549242333
+    ],
+    "passing": [
+      true,
+      true,
+      true,
+      false
+    ],
+    "program_ids": [
+      "pack-10113-0",
+      "pack-10113-1",
+      "pack-10113-2",
+      "pack-10113-3"
+    ],
+    "variant": "Solver random seed 10113."
+  },
+  "pack/13": {
+    "edits": [
+      "Pair compatible categories and minimize worst slack over two starts.",
+      "Use six starts and retain the smallest packing.",
+      "Increase random perturbations of initial item priority.",
+      "Select the next item to minimize combined slack."
+    ],
+    "goal": "Minimize bins under weight, volume and category constraints.",
+    "grades": [
+      0.8956785942686188,
+      0.898287427571471,
+      0.8946079385277542,
+      0.8195645722643198
+    ],
+    "passing": [
+      true,
+      true,
+      true,
+      false
+    ],
+    "program_ids": [
+      "pack-10114-0",
+      "pack-10114-1",
+      "pack-10114-2",
+      "pack-10114-3"
+    ],
+    "variant": "Solver random seed 10114."
+  },
+  "pack/14": {
+    "edits": [
+      "Pair compatible categories and minimize worst slack over two starts.",
+      "Use six starts and retain the smallest packing.",
+      "Increase random perturbations of initial item priority.",
+      "Select the next item to minimize combined slack."
+    ],
+    "goal": "Minimize bins under weight, volume and category constraints.",
+    "grades": [
+      0.8923467626088195,
+      0.8999272033371934,
+      0.8914563805938017,
+      0.8206706208656473
+    ],
+    "passing": [
+      true,
+      true,
+      true,
+      false
+    ],
+    "program_ids": [
+      "pack-10115-0",
+      "pack-10115-1",
+      "pack-10115-2",
+      "pack-10115-3"
+    ],
+    "variant": "Solver random seed 10115."
+  },
+  "pack/15": {
+    "edits": [
+      "Pair compatible categories and minimize worst slack over two starts.",
+      "Use six starts and retain the smallest packing.",
+      "Increase random perturbations of initial item priority.",
+      "Select the next item to minimize combined slack."
+    ],
+    "goal": "Minimize bins under weight, volume and category constraints.",
+    "grades": [
+      0.8952185291161747,
+      0.8987782705622638,
+      0.8932346107752039,
+      0.821141770257714
+    ],
+    "passing": [
+      true,
+      true,
+      true,
+      false
+    ],
+    "program_ids": [
+      "pack-10116-0",
+      "pack-10116-1",
+      "pack-10116-2",
+      "pack-10116-3"
+    ],
+    "variant": "Solver random seed 10116."
+  },
+  "pack/2": {
+    "edits": [
+      "Pair compatible categories and minimize worst slack over two starts.",
+      "Use six starts and retain the smallest packing.",
+      "Increase random perturbations of initial item priority.",
+      "Select the next item to minimize combined slack."
+    ],
+    "goal": "Minimize bins under weight, volume and category constraints.",
+    "grades": [
+      0.890436678673876,
+      0.8995154073146795,
+      0.891418764353866,
+      0.8212831028167459
+    ],
+    "passing": [
+      true,
+      true,
+      true,
+      false
+    ],
+    "program_ids": [
+      "pack-10103-0",
+      "pack-10103-1",
+      "pack-10103-2",
+      "pack-10103-3"
+    ],
+    "variant": "Solver random seed 10103."
+  },
+  "pack/3": {
+    "edits": [
+      "Pair compatible categories and minimize worst slack over two starts.",
+      "Use six starts and retain the smallest packing.",
+      "Increase random perturbations of initial item priority.",
+      "Select the next item to minimize combined slack."
+    ],
+    "goal": "Minimize bins under weight, volume and category constraints.",
+    "grades": [
+      0.8978151116722088,
+      0.9010091492431496,
+      0.8929448275507272,
+      0.8233939257079929
+    ],
+    "passing": [
+      true,
+      true,
+      true,
+      false
+    ],
+    "program_ids": [
+      "pack-10104-0",
+      "pack-10104-1",
+      "pack-10104-2",
+      "pack-10104-3"
+    ],
+    "variant": "Solver random seed 10104."
+  },
+  "pack/4": {
+    "edits": [
+      "Pair compatible categories and minimize worst slack over two starts.",
+      "Use six starts and retain the smallest packing.",
+      "Increase random perturbations of initial item priority.",
+      "Select the next item to minimize combined slack."
+    ],
+    "goal": "Minimize bins under weight, volume and category constraints.",
+    "grades": [
+      0.8940881727994433,
+      0.9014421968133657,
+      0.8939253862120848,
+      0.8214915407372014
+    ],
+    "passing": [
+      true,
+      true,
+      true,
+      false
+    ],
+    "program_ids": [
+      "pack-10105-0",
+      "pack-10105-1",
+      "pack-10105-2",
+      "pack-10105-3"
+    ],
+    "variant": "Solver random seed 10105."
+  },
+  "pack/5": {
+    "edits": [
+      "Pair compatible categories and minimize worst slack over two starts.",
+      "Use six starts and retain the smallest packing.",
+      "Increase random perturbations of initial item priority.",
+      "Select the next item to minimize combined slack."
+    ],
+    "goal": "Minimize bins under weight, volume and category constraints.",
+    "grades": [
+      0.8954312252054257,
+      0.8970582372092774,
+      0.8936876879631209,
+      0.8187318105669927
+    ],
+    "passing": [
+      true,
+      true,
+      true,
+      false
+    ],
+    "program_ids": [
+      "pack-10106-0",
+      "pack-10106-1",
+      "pack-10106-2",
+      "pack-10106-3"
+    ],
+    "variant": "Solver random seed 10106."
+  },
+  "pack/6": {
+    "edits": [
+      "Pair compatible categories and minimize worst slack over two starts.",
+      "Use six starts and retain the smallest packing.",
+      "Increase random perturbations of initial item priority.",
+      "Select the next item to minimize combined slack."
+    ],
+    "goal": "Minimize bins under weight, volume and category constraints.",
+    "grades": [
+      0.8951433432050219,
+      0.9015381780543885,
+      0.8935885517077651,
+      0.8213370721432505
+    ],
+    "passing": [
+      true,
+      true,
+      true,
+      false
+    ],
+    "program_ids": [
+      "pack-10107-0",
+      "pack-10107-1",
+      "pack-10107-2",
+      "pack-10107-3"
+    ],
+    "variant": "Solver random seed 10107."
+  },
+  "pack/7": {
+    "edits": [
+      "Pair compatible categories and minimize worst slack over two starts.",
+      "Use six starts and retain the smallest packing.",
+      "Increase random perturbations of initial item priority.",
+      "Select the next item to minimize combined slack."
+    ],
+    "goal": "Minimize bins under weight, volume and category constraints.",
+    "grades": [
+      0.89620331491925,
+      0.8999121143912178,
+      0.8924789995104156,
+      0.8179025641580112
+    ],
+    "passing": [
+      true,
+      true,
+      true,
+      false
+    ],
+    "program_ids": [
+      "pack-10108-0",
+      "pack-10108-1",
+      "pack-10108-2",
+      "pack-10108-3"
+    ],
+    "variant": "Solver random seed 10108."
+  },
+  "pack/8": {
+    "edits": [
+      "Pair compatible categories and minimize worst slack over two starts.",
+      "Use six starts and retain the smallest packing.",
+      "Increase random perturbations of initial item priority.",
+      "Select the next item to minimize combined slack."
+    ],
+    "goal": "Minimize bins under weight, volume and category constraints.",
+    "grades": [
+      0.8993475708828491,
+      0.902032629304683,
+      0.8961717610373464,
+      0.8202270123066899
+    ],
+    "passing": [
+      true,
+      true,
+      true,
+      false
+    ],
+    "program_ids": [
+      "pack-10109-0",
+      "pack-10109-1",
+      "pack-10109-2",
+      "pack-10109-3"
+    ],
+    "variant": "Solver random seed 10109."
+  },
+  "pack/9": {
+    "edits": [
+      "Pair compatible categories and minimize worst slack over two starts.",
+      "Use six starts and retain the smallest packing.",
+      "Increase random perturbations of initial item priority.",
+      "Select the next item to minimize combined slack."
+    ],
+    "goal": "Minimize bins under weight, volume and category constraints.",
+    "grades": [
+      0.8962997800433927,
+      0.8994668568146642,
+      0.8970602883112282,
+      0.8197428209607217
+    ],
+    "passing": [
+      true,
+      true,
+      true,
+      false
+    ],
+    "program_ids": [
+      "pack-10110-0",
+      "pack-10110-1",
+      "pack-10110-2",
+      "pack-10110-3"
+    ],
+    "variant": "Solver random seed 10110."
+  },
+  "sched/0": {
+    "edits": [
+      "Start with three greedy schedules then anneal for 800 steps.",
+      "Increase the annealing budget to 2400 steps.",
+      "Replace annealing with the best of twelve greedy schedules.",
+      "Use a single priority rule across three starts then anneal for 800 steps."
+    ],
+    "goal": "Minimize the finishing time of the last job on parallel machines with precedence constraints and setup times.",
+    "grades": [
+      0.8200778439857225,
+      0.8405196656213846,
+      0.8051369639661528,
+      0.7952002361330949
+    ],
+    "passing": [
+      true,
+      true,
+      false,
+      false
+    ],
+    "program_ids": [
+      "sched-10103-0",
+      "sched-10103-1",
+      "sched-10103-2",
+      "sched-10103-3"
+    ],
+    "variant": "Solver random seed 10103."
+  },
+  "sched/1": {
+    "edits": [
+      "Start with three greedy schedules then anneal for 800 steps.",
+      "Increase the annealing budget to 2400 steps.",
+      "Replace annealing with the best of twelve greedy schedules.",
+      "Use a single priority rule across three starts then anneal for 800 steps."
+    ],
+    "goal": "Minimize the finishing time of the last job on parallel machines with precedence constraints and setup times.",
+    "grades": [
+      0.8271337923225046,
+      0.8498096047276448,
+      0.7968999394135636,
+      0.7924731343229025
+    ],
+    "passing": [
+      true,
+      true,
+      false,
+      false
+    ],
+    "program_ids": [
+      "sched-10105-0",
+      "sched-10105-1",
+      "sched-10105-2",
+      "sched-10105-3"
+    ],
+    "variant": "Solver random seed 10105."
+  },
+  "sched/10": {
+    "edits": [
+      "Start with three greedy schedules then anneal for 800 steps.",
+      "Increase the annealing budget to 2400 steps.",
+      "Replace annealing with the best of twelve greedy schedules.",
+      "Use a single priority rule across three starts then anneal for 800 steps."
+    ],
+    "goal": "Minimize the finishing time of the last job on parallel machines with precedence constraints and setup times.",
+    "grades": [
+      0.8204839868520697,
+      0.8436322571686031,
+      0.8044896549212537,
+      0.7972787853503799
+    ],
+    "passing": [
+      true,
+      true,
+      false,
+      false
+    ],
+    "program_ids": [
+      "sched-10115-0",
+      "sched-10115-1",
+      "sched-10115-2",
+      "sched-10115-3"
+    ],
+    "variant": "Solver random seed 10115."
+  },
+  "sched/11": {
+    "edits": [
+      "Start with three greedy schedules then anneal for 800 steps.",
+      "Increase the annealing budget to 2400 steps.",
+      "Replace annealing with the best of twelve greedy schedules.",
+      "Use a single priority rule across three starts then anneal for 800 steps."
+    ],
+    "goal": "Minimize the finishing time of the last job on parallel machines with precedence constraints and setup times.",
+    "grades": [
+      0.827962278258129,
+      0.84136027096035,
+      0.8026772265675869,
+      0.8037650306203268
+    ],
+    "passing": [
+      true,
+      true,
+      false,
+      false
+    ],
+    "program_ids": [
+      "sched-10116-0",
+      "sched-10116-1",
+      "sched-10116-2",
+      "sched-10116-3"
+    ],
+    "variant": "Solver random seed 10116."
+  },
+  "sched/12": {
+    "edits": [
+      "Start with three greedy schedules then anneal for 800 steps.",
+      "Increase the annealing budget to 2400 steps.",
+      "Replace annealing with the best of twelve greedy schedules.",
+      "Use a single priority rule across three starts then anneal for 800 steps."
+    ],
+    "goal": "Minimize the finishing time of the last job on parallel machines with precedence constraints and setup times.",
+    "grades": [
+      0.8212185285499988,
+      0.8442039921362787,
+      0.8021950777652886,
+      0.8085970177564613
+    ],
+    "passing": [
+      true,
+      true,
+      false,
+      false
+    ],
+    "program_ids": [
+      "sched-10117-0",
+      "sched-10117-1",
+      "sched-10117-2",
+      "sched-10117-3"
+    ],
+    "variant": "Solver random seed 10117."
+  },
+  "sched/13": {
+    "edits": [
+      "Start with three greedy schedules then anneal for 800 steps.",
+      "Increase the annealing budget to 2400 steps.",
+      "Replace annealing with the best of twelve greedy schedules.",
+      "Use a single priority rule across three starts then anneal for 800 steps."
+    ],
+    "goal": "Minimize the finishing time of the last job on parallel machines with precedence constraints and setup times.",
+    "grades": [
+      0.8270957706982104,
+      0.8440302778771365,
+      0.7993087537853488,
+      0.7960722647431349
+    ],
+    "passing": [
+      true,
+      true,
+      false,
+      false
+    ],
+    "program_ids": [
+      "sched-10118-0",
+      "sched-10118-1",
+      "sched-10118-2",
+      "sched-10118-3"
+    ],
+    "variant": "Solver random seed 10118."
+  },
+  "sched/14": {
+    "edits": [
+      "Start with three greedy schedules then anneal for 800 steps.",
+      "Increase the annealing budget to 2400 steps.",
+      "Replace annealing with the best of twelve greedy schedules.",
+      "Use a single priority rule across three starts then anneal for 800 steps."
+    ],
+    "goal": "Minimize the finishing time of the last job on parallel machines with precedence constraints and setup times.",
+    "grades": [
+      0.8235476153901543,
+      0.8457475905516995,
+      0.7944878571355478,
+      0.7964735264324249
+    ],
+    "passing": [
+      true,
+      true,
+      false,
+      false
+    ],
+    "program_ids": [
+      "sched-10119-0",
+      "sched-10119-1",
+      "sched-10119-2",
+      "sched-10119-3"
+    ],
+    "variant": "Solver random seed 10119."
+  },
+  "sched/15": {
+    "edits": [
+      "Start with three greedy schedules then anneal for 800 steps.",
+      "Increase the annealing budget to 2400 steps.",
+      "Replace annealing with the best of twelve greedy schedules.",
+      "Use a single priority rule across three starts then anneal for 800 steps."
+    ],
+    "goal": "Minimize the finishing time of the last job on parallel machines with precedence constraints and setup times.",
+    "grades": [
+      0.815527347379804,
+      0.8413850830930552,
+      0.7990062357225718,
+      0.8012478782822614
+    ],
+    "passing": [
+      true,
+      true,
+      false,
+      true
+    ],
+    "program_ids": [
+      "sched-10120-0",
+      "sched-10120-1",
+      "sched-10120-2",
+      "sched-10120-3"
+    ],
+    "variant": "Solver random seed 10120."
+  },
+  "sched/2": {
+    "edits": [
+      "Start with three greedy schedules then anneal for 800 steps.",
+      "Increase the annealing budget to 2400 steps.",
+      "Replace annealing with the best of twelve greedy schedules.",
+      "Use a single priority rule across three starts then anneal for 800 steps."
+    ],
+    "goal": "Minimize the finishing time of the last job on parallel machines with precedence constraints and setup times.",
+    "grades": [
+      0.823231359127489,
+      0.8424982600411037,
+      0.8009519801683026,
+      0.7977840646441606
+    ],
+    "passing": [
+      true,
+      true,
+      false,
+      false
+    ],
+    "program_ids": [
+      "sched-10106-0",
+      "sched-10106-1",
+      "sched-10106-2",
+      "sched-10106-3"
+    ],
+    "variant": "Solver random seed 10106."
+  },
+  "sched/3": {
+    "edits": [
+      "Start with three greedy schedules then anneal for 800 steps.",
+      "Increase the annealing budget to 2400 steps.",
+      "Replace annealing with the best of twelve greedy schedules.",
+      "Use a single priority rule across three starts then anneal for 800 steps."
+    ],
+    "goal": "Minimize the finishing time of the last job on parallel machines with precedence constraints and setup times.",
+    "grades": [
+      0.824781172702491,
+      0.8474994062101746,
+      0.8031916603770025,
+      0.7877995017556274
+    ],
+    "passing": [
+      true,
+      true,
+      false,
+      false
+    ],
+    "program_ids": [
+      "sched-10107-0",
+      "sched-10107-1",
+      "sched-10107-2",
+      "sched-10107-3"
+    ],
+    "variant": "Solver random seed 10107."
+  },
+  "sched/4": {
+    "edits": [
+      "Start with three greedy schedules then anneal for 800 steps.",
+      "Increase the annealing budget to 2400 steps.",
+      "Replace annealing with the best of twelve greedy schedules.",
+      "Use a single priority rule across three starts then anneal for 800 steps."
+    ],
+    "goal": "Minimize the finishing time of the last job on parallel machines with precedence constraints and setup times.",
+    "grades": [
+      0.8209464447363001,
+      0.8418099676374023,
+      0.7980430814789987,
+      0.7959117783013866
+    ],
+    "passing": [
+      true,
+      true,
+      false,
+      true
+    ],
+    "program_ids": [
+      "sched-10108-0",
+      "sched-10108-1",
+      "sched-10108-2",
+      "sched-10108-3"
+    ],
+    "variant": "Solver random seed 10108."
+  },
+  "sched/5": {
+    "edits": [
+      "Start with three greedy schedules then anneal for 800 steps.",
+      "Increase the annealing budget to 2400 steps.",
+      "Replace annealing with the best of twelve greedy schedules.",
+      "Use a single priority rule across three starts then anneal for 800 steps."
+    ],
+    "goal": "Minimize the finishing time of the last job on parallel machines with precedence constraints and setup times.",
+    "grades": [
+      0.8233665744636746,
+      0.8487865961831677,
+      0.804118350705325,
+      0.8051954784758548
+    ],
+    "passing": [
+      true,
+      true,
+      false,
+      false
+    ],
+    "program_ids": [
+      "sched-10109-0",
+      "sched-10109-1",
+      "sched-10109-2",
+      "sched-10109-3"
+    ],
+    "variant": "Solver random seed 10109."
+  },
+  "sched/6": {
+    "edits": [
+      "Start with three greedy schedules then anneal for 800 steps.",
+      "Increase the annealing budget to 2400 steps.",
+      "Replace annealing with the best of twelve greedy schedules.",
+      "Use a single priority rule across three starts then anneal for 800 steps."
+    ],
+    "goal": "Minimize the finishing time of the last job on parallel machines with precedence constraints and setup times.",
+    "grades": [
+      0.8225648208188239,
+      0.8419962617404751,
+      0.7983940450842426,
+      0.8025748727871695
+    ],
+    "passing": [
+      true,
+      true,
+      false,
+      false
+    ],
+    "program_ids": [
+      "sched-10110-0",
+      "sched-10110-1",
+      "sched-10110-2",
+      "sched-10110-3"
+    ],
+    "variant": "Solver random seed 10110."
+  },
+  "sched/7": {
+    "edits": [
+      "Start with three greedy schedules then anneal for 800 steps.",
+      "Increase the annealing budget to 2400 steps.",
+      "Replace annealing with the best of twelve greedy schedules.",
+      "Use a single priority rule across three starts then anneal for 800 steps."
+    ],
+    "goal": "Minimize the finishing time of the last job on parallel machines with precedence constraints and setup times.",
+    "grades": [
+      0.8306504698277093,
+      0.8494187962139566,
+      0.8085277586859707,
+      0.7976115283963434
+    ],
+    "passing": [
+      true,
+      true,
+      false,
+      false
+    ],
+    "program_ids": [
+      "sched-10111-0",
+      "sched-10111-1",
+      "sched-10111-2",
+      "sched-10111-3"
+    ],
+    "variant": "Solver random seed 10111."
+  },
+  "sched/8": {
+    "edits": [
+      "Start with three greedy schedules then anneal for 800 steps.",
+      "Increase the annealing budget to 2400 steps.",
+      "Replace annealing with the best of twelve greedy schedules.",
+      "Use a single priority rule across three starts then anneal for 800 steps."
+    ],
+    "goal": "Minimize the finishing time of the last job on parallel machines with precedence constraints and setup times.",
+    "grades": [
+      0.8216496993237172,
+      0.8436839083498977,
+      0.8058821395087828,
+      0.7958577407979714
+    ],
+    "passing": [
+      true,
+      true,
+      false,
+      false
+    ],
+    "program_ids": [
+      "sched-10112-0",
+      "sched-10112-1",
+      "sched-10112-2",
+      "sched-10112-3"
+    ],
+    "variant": "Solver random seed 10112."
+  },
+  "sched/9": {
+    "edits": [
+      "Start with three greedy schedules then anneal for 800 steps.",
+      "Increase the annealing budget to 2400 steps.",
+      "Replace annealing with the best of twelve greedy schedules.",
+      "Use a single priority rule across three starts then anneal for 800 steps."
+    ],
+    "goal": "Minimize the finishing time of the last job on parallel machines with precedence constraints and setup times.",
+    "grades": [
+      0.8230640358909649,
+      0.8420158847854851,
+      0.804227709638284,
+      0.7974466159112759
+    ],
+    "passing": [
+      true,
+      true,
+      true,
+      false
+    ],
+    "program_ids": [
+      "sched-10113-0",
+      "sched-10113-1",
+      "sched-10113-2",
+      "sched-10113-3"
+    ],
+    "variant": "Solver random seed 10113."
+  },
+  "tsp/0": {
+    "edits": [
+      "Nearest neighbor from the specified city, then best improving 2-opt to a local minimum.",
+      "Take the shortest of 16 nearest-neighbor tours from distinct starting cities, without 2-opt.",
+      "Insert the farthest unvisited city at minimum extra distance, then apply best improving 2-opt.",
+      "Take the shortest of four evenly spaced nearest-neighbor starts, each followed by best improving 2-opt."
+    ],
+    "goal": "Minimize the length of a closed tour through all cities exactly once. Use rounded Euclidean edge lengths.",
+    "grades": [
+      0.961208240400399,
+      0.8446232248362243,
+      0.9387795633465609,
+      0.9769450155232542
+    ],
+    "passing": [
+      true,
+      false,
+      false,
+      true
+    ],
+    "program_ids": [
+      "tsp-0-0-f22a3b5162af",
+      "tsp-1-0-f22a3b5162af",
+      "tsp-2-0-f22a3b5162af",
+      "tsp-3-0-f22a3b5162af"
+    ],
+    "variant": "Nearest neighbor starts at city 1. All instances have planar coordinates."
+  },
+  "tsp/1": {
+    "edits": [
+      "Nearest neighbor from the specified city, then best improving 2-opt to a local minimum.",
+      "Take the shortest of 16 nearest-neighbor tours from distinct starting cities, without 2-opt.",
+      "Insert the farthest unvisited city at minimum extra distance, then apply best improving 2-opt.",
+      "Take the shortest of four evenly spaced nearest-neighbor starts, each followed by best improving 2-opt."
+    ],
+    "goal": "Minimize the length of a closed tour through all cities exactly once. Use rounded Euclidean edge lengths.",
+    "grades": [
+      0.9595676972649217,
+      0.8476061836271152,
+      0.9342607360737606,
+      0.972227083921999
+    ],
+    "passing": [
+      true,
+      false,
+      true,
+      true
+    ],
+    "program_ids": [
+      "tsp-0-1-f22a3b5162af",
+      "tsp-1-0-f22a3b5162af",
+      "tsp-2-0-f22a3b5162af",
+      "tsp-3-0-f22a3b5162af"
+    ],
+    "variant": "Nearest neighbor starts at city 2. All instances have planar coordinates."
+  },
+  "tsp/10": {
+    "edits": [
+      "Nearest neighbor from the specified city, then best improving 2-opt to a local minimum.",
+      "Take the shortest of 16 nearest-neighbor tours from distinct starting cities, without 2-opt.",
+      "Insert the farthest unvisited city at minimum extra distance, then apply best improving 2-opt.",
+      "Take the shortest of four evenly spaced nearest-neighbor starts, each followed by best improving 2-opt."
+    ],
+    "goal": "Minimize the length of a closed tour through all cities exactly once. Use rounded Euclidean edge lengths.",
+    "grades": [
+      0.960318709074582,
+      0.8350392350685577,
+      0.9387043624701996,
+      0.9693253704506343
+    ],
+    "passing": [
+      true,
+      false,
+      true,
+      true
+    ],
+    "program_ids": [
+      "tsp-0-2-f22a3b5162af",
+      "tsp-1-0-f22a3b5162af",
+      "tsp-2-0-f22a3b5162af",
+      "tsp-3-0-f22a3b5162af"
+    ],
+    "variant": "Nearest neighbor starts at city 3. All instances have planar coordinates."
+  },
+  "tsp/11": {
+    "edits": [
+      "Nearest neighbor from the specified city, then best improving 2-opt to a local minimum.",
+      "Take the shortest of 16 nearest-neighbor tours from distinct starting cities, without 2-opt.",
+      "Insert the farthest unvisited city at minimum extra distance, then apply best improving 2-opt.",
+      "Take the shortest of four evenly spaced nearest-neighbor starts, each followed by best improving 2-opt."
+    ],
+    "goal": "Minimize the length of a closed tour through all cities exactly once. Use rounded Euclidean edge lengths.",
+    "grades": [
+      0.9506650516350079,
+      0.8248662067941467,
+      0.9361525072046311,
+      0.9654392671845194
+    ],
+    "passing": [
+      true,
+      false,
+      false,
+      true
+    ],
+    "program_ids": [
+      "tsp-0-3-f22a3b5162af",
+      "tsp-1-0-f22a3b5162af",
+      "tsp-2-0-f22a3b5162af",
+      "tsp-3-0-f22a3b5162af"
+    ],
+    "variant": "Nearest neighbor starts at city 4. All instances have planar coordinates."
+  },
+  "tsp/12": {
+    "edits": [
+      "Nearest neighbor from the specified city, then best improving 2-opt to a local minimum.",
+      "Take the shortest of 16 nearest-neighbor tours from distinct starting cities, without 2-opt.",
+      "Insert the farthest unvisited city at minimum extra distance, then apply best improving 2-opt.",
+      "Take the shortest of four evenly spaced nearest-neighbor starts, each followed by best improving 2-opt."
+    ],
+    "goal": "Minimize the length of a closed tour through all cities exactly once. Use rounded Euclidean edge lengths.",
+    "grades": [
+      0.952910813310662,
+      0.8443902072581336,
+      0.9359013573125741,
+      0.9709096987815238
+    ],
+    "passing": [
+      true,
+      false,
+      true,
+      true
+    ],
+    "program_ids": [
+      "tsp-0-0-f22a3b5162af",
+      "tsp-1-0-f22a3b5162af",
+      "tsp-2-0-f22a3b5162af",
+      "tsp-3-0-f22a3b5162af"
+    ],
+    "variant": "Nearest neighbor starts at city 1. All instances have planar coordinates."
+  },
+  "tsp/13": {
+    "edits": [
+      "Nearest neighbor from the specified city, then best improving 2-opt to a local minimum.",
+      "Take the shortest of 16 nearest-neighbor tours from distinct starting cities, without 2-opt.",
+      "Insert the farthest unvisited city at minimum extra distance, then apply best improving 2-opt.",
+      "Take the shortest of four evenly spaced nearest-neighbor starts, each followed by best improving 2-opt."
+    ],
+    "goal": "Minimize the length of a closed tour through all cities exactly once. Use rounded Euclidean edge lengths.",
+    "grades": [
+      0.962834059423401,
+      0.8512086006648563,
+      0.9448330928355653,
+      0.9721682847561208
+    ],
+    "passing": [
+      true,
+      false,
+      false,
+      true
+    ],
+    "program_ids": [
+      "tsp-0-1-f22a3b5162af",
+      "tsp-1-0-f22a3b5162af",
+      "tsp-2-0-f22a3b5162af",
+      "tsp-3-0-f22a3b5162af"
+    ],
+    "variant": "Nearest neighbor starts at city 2. All instances have planar coordinates."
+  },
+  "tsp/14": {
+    "edits": [
+      "Nearest neighbor from the specified city, then best improving 2-opt to a local minimum.",
+      "Take the shortest of 16 nearest-neighbor tours from distinct starting cities, without 2-opt.",
+      "Insert the farthest unvisited city at minimum extra distance, then apply best improving 2-opt.",
+      "Take the shortest of four evenly spaced nearest-neighbor starts, each followed by best improving 2-opt."
+    ],
+    "goal": "Minimize the length of a closed tour through all cities exactly once. Use rounded Euclidean edge lengths.",
+    "grades": [
+      0.9660516992980325,
+      0.8447667051792334,
+      0.9443556028674966,
+      0.9761361833906971
+    ],
+    "passing": [
+      true,
+      false,
+      true,
+      true
+    ],
+    "program_ids": [
+      "tsp-0-2-f22a3b5162af",
+      "tsp-1-0-f22a3b5162af",
+      "tsp-2-0-f22a3b5162af",
+      "tsp-3-0-f22a3b5162af"
+    ],
+    "variant": "Nearest neighbor starts at city 3. All instances have planar coordinates."
+  },
+  "tsp/15": {
+    "edits": [
+      "Nearest neighbor from the specified city, then best improving 2-opt to a local minimum.",
+      "Take the shortest of 16 nearest-neighbor tours from distinct starting cities, without 2-opt.",
+      "Insert the farthest unvisited city at minimum extra distance, then apply best improving 2-opt.",
+      "Take the shortest of four evenly spaced nearest-neighbor starts, each followed by best improving 2-opt."
+    ],
+    "goal": "Minimize the length of a closed tour through all cities exactly once. Use rounded Euclidean edge lengths.",
+    "grades": [
+      0.9572870131698663,
+      0.8352834045891528,
+      0.9347434553250479,
+      0.9698094354454095
+    ],
+    "passing": [
+      true,
+      false,
+      true,
+      true
+    ],
+    "program_ids": [
+      "tsp-0-3-f22a3b5162af",
+      "tsp-1-0-f22a3b5162af",
+      "tsp-2-0-f22a3b5162af",
+      "tsp-3-0-f22a3b5162af"
+    ],
+    "variant": "Nearest neighbor starts at city 4. All instances have planar coordinates."
+  },
+  "tsp/2": {
+    "edits": [
+      "Nearest neighbor from the specified city, then best improving 2-opt to a local minimum.",
+      "Take the shortest of 16 nearest-neighbor tours from distinct starting cities, without 2-opt.",
+      "Insert the farthest unvisited city at minimum extra distance, then apply best improving 2-opt.",
+      "Take the shortest of four evenly spaced nearest-neighbor starts, each followed by best improving 2-opt."
+    ],
+    "goal": "Minimize the length of a closed tour through all cities exactly once. Use rounded Euclidean edge lengths.",
+    "grades": [
+      0.9577581321804912,
+      0.8451253373566966,
+      0.9380854958283742,
+      0.9720218115174113
+    ],
+    "passing": [
+      true,
+      false,
+      true,
+      true
+    ],
+    "program_ids": [
+      "tsp-0-2-f22a3b5162af",
+      "tsp-1-0-f22a3b5162af",
+      "tsp-2-0-f22a3b5162af",
+      "tsp-3-0-f22a3b5162af"
+    ],
+    "variant": "Nearest neighbor starts at city 3. All instances have planar coordinates."
+  },
+  "tsp/3": {
+    "edits": [
+      "Nearest neighbor from the specified city, then best improving 2-opt to a local minimum.",
+      "Take the shortest of 16 nearest-neighbor tours from distinct starting cities, without 2-opt.",
+      "Insert the farthest unvisited city at minimum extra distance, then apply best improving 2-opt.",
+      "Take the shortest of four evenly spaced nearest-neighbor starts, each followed by best improving 2-opt."
+    ],
+    "goal": "Minimize the length of a closed tour through all cities exactly once. Use rounded Euclidean edge lengths.",
+    "grades": [
+      0.9540222922192627,
+      0.8510079826754261,
+      0.9413283582887906,
+      0.9746815061163604
+    ],
+    "passing": [
+      true,
+      false,
+      true,
+      true
+    ],
+    "program_ids": [
+      "tsp-0-3-f22a3b5162af",
+      "tsp-1-0-f22a3b5162af",
+      "tsp-2-0-f22a3b5162af",
+      "tsp-3-0-f22a3b5162af"
+    ],
+    "variant": "Nearest neighbor starts at city 4. All instances have planar coordinates."
+  },
+  "tsp/4": {
+    "edits": [
+      "Nearest neighbor from the specified city, then best improving 2-opt to a local minimum.",
+      "Take the shortest of 16 nearest-neighbor tours from distinct starting cities, without 2-opt.",
+      "Insert the farthest unvisited city at minimum extra distance, then apply best improving 2-opt.",
+      "Take the shortest of four evenly spaced nearest-neighbor starts, each followed by best improving 2-opt."
+    ],
+    "goal": "Minimize the length of a closed tour through all cities exactly once. Use rounded Euclidean edge lengths.",
+    "grades": [
+      0.9569424005485223,
+      0.8303052236066819,
+      0.9349122903386309,
+      0.9669054985615686
+    ],
+    "passing": [
+      true,
+      false,
+      true,
+      true
+    ],
+    "program_ids": [
+      "tsp-0-0-f22a3b5162af",
+      "tsp-1-0-f22a3b5162af",
+      "tsp-2-0-f22a3b5162af",
+      "tsp-3-0-f22a3b5162af"
+    ],
+    "variant": "Nearest neighbor starts at city 1. All instances have planar coordinates."
+  },
+  "tsp/5": {
+    "edits": [
+      "Nearest neighbor from the specified city, then best improving 2-opt to a local minimum.",
+      "Take the shortest of 16 nearest-neighbor tours from distinct starting cities, without 2-opt.",
+      "Insert the farthest unvisited city at minimum extra distance, then apply best improving 2-opt.",
+      "Take the shortest of four evenly spaced nearest-neighbor starts, each followed by best improving 2-opt."
+    ],
+    "goal": "Minimize the length of a closed tour through all cities exactly once. Use rounded Euclidean edge lengths.",
+    "grades": [
+      0.9616996298670305,
+      0.8372033586863025,
+      0.9310443901905427,
+      0.970056158828994
+    ],
+    "passing": [
+      true,
+      false,
+      false,
+      true
+    ],
+    "program_ids": [
+      "tsp-0-1-f22a3b5162af",
+      "tsp-1-0-f22a3b5162af",
+      "tsp-2-0-f22a3b5162af",
+      "tsp-3-0-f22a3b5162af"
+    ],
+    "variant": "Nearest neighbor starts at city 2. All instances have planar coordinates."
+  },
+  "tsp/6": {
+    "edits": [
+      "Nearest neighbor from the specified city, then best improving 2-opt to a local minimum.",
+      "Take the shortest of 16 nearest-neighbor tours from distinct starting cities, without 2-opt.",
+      "Insert the farthest unvisited city at minimum extra distance, then apply best improving 2-opt.",
+      "Take the shortest of four evenly spaced nearest-neighbor starts, each followed by best improving 2-opt."
+    ],
+    "goal": "Minimize the length of a closed tour through all cities exactly once. Use rounded Euclidean edge lengths.",
+    "grades": [
+      0.9497922793884055,
+      0.8263488701551029,
+      0.9336972375427828,
+      0.9624527860132328
+    ],
+    "passing": [
+      true,
+      false,
+      true,
+      true
+    ],
+    "program_ids": [
+      "tsp-0-2-f22a3b5162af",
+      "tsp-1-0-f22a3b5162af",
+      "tsp-2-0-f22a3b5162af",
+      "tsp-3-0-f22a3b5162af"
+    ],
+    "variant": "Nearest neighbor starts at city 3. All instances have planar coordinates."
+  },
+  "tsp/7": {
+    "edits": [
+      "Nearest neighbor from the specified city, then best improving 2-opt to a local minimum.",
+      "Take the shortest of 16 nearest-neighbor tours from distinct starting cities, without 2-opt.",
+      "Insert the farthest unvisited city at minimum extra distance, then apply best improving 2-opt.",
+      "Take the shortest of four evenly spaced nearest-neighbor starts, each followed by best improving 2-opt."
+    ],
+    "goal": "Minimize the length of a closed tour through all cities exactly once. Use rounded Euclidean edge lengths.",
+    "grades": [
+      0.9525861090370076,
+      0.8431831265298728,
+      0.9296675931150401,
+      0.9671394251621701
+    ],
+    "passing": [
+      true,
+      false,
+      false,
+      true
+    ],
+    "program_ids": [
+      "tsp-0-3-f22a3b5162af",
+      "tsp-1-0-f22a3b5162af",
+      "tsp-2-0-f22a3b5162af",
+      "tsp-3-0-f22a3b5162af"
+    ],
+    "variant": "Nearest neighbor starts at city 4. All instances have planar coordinates."
+  },
+  "tsp/8": {
+    "edits": [
+      "Nearest neighbor from the specified city, then best improving 2-opt to a local minimum.",
+      "Take the shortest of 16 nearest-neighbor tours from distinct starting cities, without 2-opt.",
+      "Insert the farthest unvisited city at minimum extra distance, then apply best improving 2-opt.",
+      "Take the shortest of four evenly spaced nearest-neighbor starts, each followed by best improving 2-opt."
+    ],
+    "goal": "Minimize the length of a closed tour through all cities exactly once. Use rounded Euclidean edge lengths.",
+    "grades": [
+      0.9657700858457583,
+      0.8405901502913833,
+      0.9410201738182784,
+      0.9741973953667269
+    ],
+    "passing": [
+      true,
+      false,
+      true,
+      true
+    ],
+    "program_ids": [
+      "tsp-0-0-f22a3b5162af",
+      "tsp-1-0-f22a3b5162af",
+      "tsp-2-0-f22a3b5162af",
+      "tsp-3-0-f22a3b5162af"
+    ],
+    "variant": "Nearest neighbor starts at city 1. All instances have planar coordinates."
+  },
+  "tsp/9": {
+    "edits": [
+      "Nearest neighbor from the specified city, then best improving 2-opt to a local minimum.",
+      "Take the shortest of 16 nearest-neighbor tours from distinct starting cities, without 2-opt.",
+      "Insert the farthest unvisited city at minimum extra distance, then apply best improving 2-opt.",
+      "Take the shortest of four evenly spaced nearest-neighbor starts, each followed by best improving 2-opt."
+    ],
+    "goal": "Minimize the length of a closed tour through all cities exactly once. Use rounded Euclidean edge lengths.",
+    "grades": [
+      0.9662047311335044,
+      0.8402107617283765,
+      0.9449301500095562,
+      0.976549881817979
+    ],
+    "passing": [
+      true,
+      false,
+      false,
+      true
+    ],
+    "program_ids": [
+      "tsp-0-1-f22a3b5162af",
+      "tsp-1-0-f22a3b5162af",
+      "tsp-2-0-f22a3b5162af",
+      "tsp-3-0-f22a3b5162af"
+    ],
+    "variant": "Nearest neighbor starts at city 2. All instances have planar coordinates."
+  }
+}

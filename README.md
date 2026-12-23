@@ -4,6 +4,14 @@
 
 Does a pass message make a coding agent stop sooner? We randomized the message when a program first met the visible targets. Of 103 eligible attempts, 39/49 offered the message and 38/54 controls finished within 90 seconds. The exact test accounting for task and system gave p = 0.750. The study leaves the effect uncertain. See the [replication protocol](grid/replication/README.md) and [trial accounting](grid/replication/analysis-notes.md).
 
+## Extensions after the preprint
+
+An [offline checker](thresholds/README.md) tests whether cost targets can be reached. Applying our rule to [209 public optimization problems](external/README.md) showed how changing the baseline can exclude entire sets. We separately [replayed native grading decisions](field_validation/README.md) on MLE-bench and MBPP.
+
+The [fixed-program study](decision/results.md) randomized feedback across 1,152 trajectories with four instruction models. The [additional free coding study](grid/confirm/README.md) uses 224 scheduled attempts with capture of the program at qualification. The two experiments have separate outcomes.
+
+## Original study
+
 Agent benchmarks grade work with hidden tests, reference outputs and scorers. Information about that grade often reaches the agent during the run. This study sorts the ways it gets there into six channels, counts them in real task-building records, and compares how agents behave under different checker settings. A follow-up isolates the offer of a pass message.
 
 | Channel | The agent can... |

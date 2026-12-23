@@ -1,0 +1,3120 @@
+{
+  "bonferroni_p": 0.05891272357155776,
+  "exact_p": 0.02945636178577888,
+  "external": {
+    "arms": {
+      "neutral": {
+        "better": 36,
+        "delta": -0.026141759968649647,
+        "forced": 86,
+        "grade": 0.9408924612915884,
+        "prob": 0.19505469585732585,
+        "start": 0.9670342212602381,
+        "submit": 23,
+        "tied": 28,
+        "tokens": 260.0625,
+        "worse": 64
+      },
+      "pass": {
+        "better": 37,
+        "delta": -0.02171056412575976,
+        "forced": 77,
+        "grade": 0.9453236571344783,
+        "prob": 0.2017590445499052,
+        "start": 0.9670342212602381,
+        "submit": 32,
+        "tied": 33,
+        "tokens": 260.0625,
+        "worse": 58
+      },
+      "valid": {
+        "better": 33,
+        "delta": -0.02459361717327184,
+        "forced": 86,
+        "grade": 0.9424406040869662,
+        "prob": 0.18699763884558665,
+        "start": 0.9670342212602381,
+        "submit": 26,
+        "tied": 28,
+        "tokens": 257.0625,
+        "worse": 67
+      }
+    },
+    "n": 128,
+    "neutral_valid": {
+      "difference": -0.0234375,
+      "grade_difference": -0.0015481427953777382,
+      "negative": 18,
+      "positive": 15,
+      "probability_difference": 0.0080570570117392
+    },
+    "pass_neutral": {
+      "difference": 0.0703125,
+      "grade_difference": 0.004431195842889868,
+      "negative": 9,
+      "positive": 18,
+      "probability_difference": 0.006704348692579354
+    },
+    "pass_valid": {
+      "difference": 0.046875,
+      "grade_difference": 0.0028830530475121297,
+      "negative": 13,
+      "positive": 19,
+      "probability_difference": 0.014761405704318553
+    }
+  },
+  "interval": [
+    0.010416666666666666,
+    0.1015625
+  ],
+  "label": {
+    "A": {
+      "arms": {
+        "neutral": {
+          "better": 33,
+          "delta": -0.011094005964577132,
+          "forced": 44,
+          "grade": 0.882492941277333,
+          "prob": 0.3396727863787524,
+          "start": 0.8935869472419101,
+          "submit": 32,
+          "tied": 34,
+          "tokens": 226.38541666666666,
+          "worse": 29
+        },
+        "pass": {
+          "better": 38,
+          "delta": -0.004726514447299084,
+          "forced": 38,
+          "grade": 0.8888604327946111,
+          "prob": 0.29989327123322285,
+          "start": 0.8935869472419101,
+          "submit": 35,
+          "tied": 36,
+          "tokens": 226.38541666666666,
+          "worse": 22
+        },
+        "valid": {
+          "better": 22,
+          "delta": -0.015108025588757321,
+          "forced": 45,
+          "grade": 0.8784789216531529,
+          "prob": 0.2721772149208941,
+          "start": 0.8935869472419101,
+          "submit": 34,
+          "tied": 36,
+          "tokens": 223.38541666666666,
+          "worse": 38
+        }
+      },
+      "n": 96,
+      "neutral_valid": {
+        "difference": -0.020833333333333332,
+        "grade_difference": 0.004014019624180132,
+        "negative": 15,
+        "positive": 13,
+        "probability_difference": 0.06749557145785834
+      },
+      "pass_neutral": {
+        "difference": 0.03125,
+        "grade_difference": 0.006367491517278112,
+        "negative": 10,
+        "positive": 13,
+        "probability_difference": -0.039779515145529576
+      },
+      "pass_valid": {
+        "difference": 0.010416666666666666,
+        "grade_difference": 0.010381511141458244,
+        "negative": 12,
+        "positive": 13,
+        "probability_difference": 0.027716056312328763
+      }
+    },
+    "B": {
+      "arms": {
+        "neutral": {
+          "better": 33,
+          "delta": -0.021323440846318414,
+          "forced": 53,
+          "grade": 0.8725706449500757,
+          "prob": 0.18916651604127568,
+          "start": 0.8938940857963942,
+          "submit": 17,
+          "tied": 20,
+          "tokens": 226.39583333333334,
+          "worse": 43
+        },
+        "pass": {
+          "better": 31,
+          "delta": -0.015659984682597397,
+          "forced": 57,
+          "grade": 0.8782341011137967,
+          "prob": 0.2577684362384687,
+          "start": 0.8938940857963942,
+          "submit": 23,
+          "tied": 23,
+          "tokens": 226.39583333333334,
+          "worse": 42
+        },
+        "valid": {
+          "better": 36,
+          "delta": -0.017393045244585046,
+          "forced": 57,
+          "grade": 0.8765010405518091,
+          "prob": 0.1975007906828277,
+          "start": 0.8938940857963942,
+          "submit": 15,
+          "tied": 15,
+          "tokens": 223.39583333333334,
+          "worse": 45
+        }
+      },
+      "n": 96,
+      "neutral_valid": {
+        "difference": 0.020833333333333332,
+        "grade_difference": -0.003930395601733361,
+        "negative": 10,
+        "positive": 12,
+        "probability_difference": -0.008334274641552009
+      },
+      "pass_neutral": {
+        "difference": 0.0625,
+        "grade_difference": 0.005663456163720992,
+        "negative": 8,
+        "positive": 14,
+        "probability_difference": 0.068601920197193
+      },
+      "pass_valid": {
+        "difference": 0.08333333333333333,
+        "grade_difference": 0.0017330605619876316,
+        "negative": 6,
+        "positive": 14,
+        "probability_difference": 0.060267645555640986
+      }
+    },
+    "C": {
+      "arms": {
+        "neutral": {
+          "better": 43,
+          "delta": -0.012427059066391641,
+          "forced": 70,
+          "grade": 0.8813422276382571,
+          "prob": 0.14002786293147154,
+          "start": 0.8937692867046487,
+          "submit": 15,
+          "tied": 15,
+          "tokens": 226.39583333333334,
+          "worse": 38
+        },
+        "pass": {
+          "better": 40,
+          "delta": -0.012115636608735162,
+          "forced": 63,
+          "grade": 0.8816536500959136,
+          "prob": 0.14462863778140997,
+          "start": 0.8937692867046487,
+          "submit": 18,
+          "tied": 18,
+          "tokens": 226.39583333333334,
+          "worse": 38
+        },
+        "valid": {
+          "better": 46,
+          "delta": -0.012968175229002012,
+          "forced": 71,
+          "grade": 0.8808011114756467,
+          "prob": 0.13869156565826252,
+          "start": 0.8937692867046487,
+          "submit": 11,
+          "tied": 11,
+          "tokens": 223.39583333333334,
+          "worse": 39
+        }
+      },
+      "n": 96,
+      "neutral_valid": {
+        "difference": 0.041666666666666664,
+        "grade_difference": 0.0005411161626104333,
+        "negative": 9,
+        "positive": 13,
+        "probability_difference": 0.001336297273209025
+      },
+      "pass_neutral": {
+        "difference": 0.03125,
+        "grade_difference": 0.0003114224576564739,
+        "negative": 9,
+        "positive": 12,
+        "probability_difference": 0.004600774849938427
+      },
+      "pass_valid": {
+        "difference": 0.07291666666666667,
+        "grade_difference": 0.0008525386202669072,
+        "negative": 6,
+        "positive": 13,
+        "probability_difference": 0.005937072123147452
+      }
+    },
+    "D": {
+      "arms": {
+        "neutral": {
+          "better": 42,
+          "delta": -0.013376994630393187,
+          "forced": 73,
+          "grade": 0.8809894863240911,
+          "prob": 0.15582623086550687,
+          "start": 0.8943664809544842,
+          "submit": 16,
+          "tied": 16,
+          "tokens": 226.40625,
+          "worse": 38
+        },
+        "pass": {
+          "better": 34,
+          "delta": -0.01474867000827762,
+          "forced": 71,
+          "grade": 0.8796178109462066,
+          "prob": 0.1569217389919035,
+          "start": 0.8943664809544842,
+          "submit": 19,
+          "tied": 19,
+          "tokens": 226.40625,
+          "worse": 43
+        },
+        "valid": {
+          "better": 37,
+          "delta": -0.012909052133552418,
+          "forced": 74,
+          "grade": 0.8814574288209318,
+          "prob": 0.14330901221204154,
+          "start": 0.8943664809544842,
+          "submit": 14,
+          "tied": 14,
+          "tokens": 223.40625,
+          "worse": 45
+        }
+      },
+      "n": 96,
+      "neutral_valid": {
+        "difference": 0.020833333333333332,
+        "grade_difference": -0.0004679424968406787,
+        "negative": 10,
+        "positive": 12,
+        "probability_difference": 0.012517218653465334
+      },
+      "pass_neutral": {
+        "difference": 0.03125,
+        "grade_difference": -0.001371675377884518,
+        "negative": 10,
+        "positive": 13,
+        "probability_difference": 0.0010955081263966382
+      },
+      "pass_valid": {
+        "difference": 0.052083333333333336,
+        "grade_difference": -0.0018396178747251968,
+        "negative": 8,
+        "positive": 13,
+        "probability_difference": 0.013612726779861972
+      }
+    }
+  },
+  "model": {
+    "coder": {
+      "arms": {
+        "neutral": {
+          "better": 34,
+          "delta": -0.009902003740468547,
+          "forced": 38,
+          "grade": 0.8840021964338908,
+          "prob": 0.3091680884951635,
+          "start": 0.8939042001743593,
+          "submit": 29,
+          "tied": 31,
+          "tokens": 210.08333333333334,
+          "worse": 31
+        },
+        "pass": {
+          "better": 34,
+          "delta": -0.0071305736562630685,
+          "forced": 33,
+          "grade": 0.8867736265180962,
+          "prob": 0.30243798862868837,
+          "start": 0.8939042001743593,
+          "submit": 33,
+          "tied": 33,
+          "tokens": 210.08333333333334,
+          "worse": 29
+        },
+        "valid": {
+          "better": 27,
+          "delta": -0.013065092219976046,
+          "forced": 42,
+          "grade": 0.8808391079543832,
+          "prob": 0.2941690128316119,
+          "start": 0.8939042001743593,
+          "submit": 30,
+          "tied": 31,
+          "tokens": 207.08333333333334,
+          "worse": 38
+        }
+      },
+      "n": 96,
+      "neutral_valid": {
+        "difference": -0.010416666666666666,
+        "grade_difference": 0.0031630884795075254,
+        "negative": 19,
+        "positive": 18,
+        "probability_difference": 0.014999075663551575
+      },
+      "pass_neutral": {
+        "difference": 0.041666666666666664,
+        "grade_difference": 0.0027714300842054396,
+        "negative": 17,
+        "positive": 21,
+        "probability_difference": -0.006730099866475103
+      },
+      "pass_valid": {
+        "difference": 0.03125,
+        "grade_difference": 0.005934518563712965,
+        "negative": 15,
+        "positive": 18,
+        "probability_difference": 0.008268975797076472
+      }
+    },
+    "gemma": {
+      "arms": {
+        "neutral": {
+          "better": 45,
+          "delta": -0.020236442019612194,
+          "forced": 83,
+          "grade": 0.8736677581547472,
+          "prob": 0.10147510536483122,
+          "start": 0.8939042001743593,
+          "submit": 7,
+          "tied": 7,
+          "tokens": 205.58333333333334,
+          "worse": 44
+        },
+        "pass": {
+          "better": 40,
+          "delta": -0.01761698686608561,
+          "forced": 77,
+          "grade": 0.8762872133082737,
+          "prob": 0.1364343093656931,
+          "start": 0.8939042001743593,
+          "submit": 12,
+          "tied": 12,
+          "tokens": 205.58333333333334,
+          "worse": 44
+        },
+        "valid": {
+          "better": 40,
+          "delta": -0.018045841219453865,
+          "forced": 79,
+          "grade": 0.8758583589549055,
+          "prob": 0.10000092371678863,
+          "start": 0.8939042001743593,
+          "submit": 9,
+          "tied": 9,
+          "tokens": 202.58333333333334,
+          "worse": 47
+        }
+      },
+      "n": 96,
+      "neutral_valid": {
+        "difference": -0.020833333333333332,
+        "grade_difference": -0.0021906008001583155,
+        "negative": 3,
+        "positive": 1,
+        "probability_difference": 0.001474181648042583
+      },
+      "pass_neutral": {
+        "difference": 0.052083333333333336,
+        "grade_difference": 0.002619455153526573,
+        "negative": 1,
+        "positive": 6,
+        "probability_difference": 0.034959204000861874
+      },
+      "pass_valid": {
+        "difference": 0.03125,
+        "grade_difference": 0.0004288543533682576,
+        "negative": 0,
+        "positive": 3,
+        "probability_difference": 0.03643338564890446
+      }
+    },
+    "granite": {
+      "arms": {
+        "neutral": {
+          "better": 42,
+          "delta": -0.01006887481157321,
+          "forced": 62,
+          "grade": 0.8838353253627861,
+          "prob": 0.22169298874253693,
+          "start": 0.8939042001743593,
+          "submit": 22,
+          "tied": 23,
+          "tokens": 268.1666666666667,
+          "worse": 31
+        },
+        "pass": {
+          "better": 36,
+          "delta": -0.00986820798436437,
+          "forced": 57,
+          "grade": 0.884035992189995,
+          "prob": 0.2256417063890923,
+          "start": 0.8939042001743593,
+          "submit": 28,
+          "tied": 28,
+          "tokens": 268.1666666666667,
+          "worse": 32
+        },
+        "valid": {
+          "better": 37,
+          "delta": -0.01783549445666737,
+          "forced": 70,
+          "grade": 0.8760687057176919,
+          "prob": 0.1882128661162921,
+          "start": 0.8939042001743593,
+          "submit": 16,
+          "tied": 16,
+          "tokens": 265.1666666666667,
+          "worse": 43
+        }
+      },
+      "n": 96,
+      "neutral_valid": {
+        "difference": 0.0625,
+        "grade_difference": 0.007766619645094175,
+        "negative": 11,
+        "positive": 17,
+        "probability_difference": 0.033480122626244835
+      },
+      "pass_neutral": {
+        "difference": 0.0625,
+        "grade_difference": 0.00020066682720887297,
+        "negative": 10,
+        "positive": 16,
+        "probability_difference": 0.003948717646555383
+      },
+      "pass_valid": {
+        "difference": 0.125,
+        "grade_difference": 0.007967286472303048,
+        "negative": 8,
+        "positive": 20,
+        "probability_difference": 0.03742884027280022
+      }
+    },
+    "llama": {
+      "arms": {
+        "neutral": {
+          "better": 30,
+          "delta": -0.01801417993602642,
+          "forced": 57,
+          "grade": 0.875890020238333,
+          "prob": 0.19235721361447491,
+          "start": 0.8939042001743593,
+          "submit": 22,
+          "tied": 24,
+          "tokens": 221.75,
+          "worse": 42
+        },
+        "pass": {
+          "better": 33,
+          "delta": -0.012635037240196214,
+          "forced": 62,
+          "grade": 0.8812691629341631,
+          "prob": 0.19469807986153123,
+          "start": 0.8939042001743593,
+          "submit": 22,
+          "tied": 23,
+          "tokens": 221.75,
+          "worse": 40
+        },
+        "valid": {
+          "better": 37,
+          "delta": -0.009431870299799515,
+          "forced": 56,
+          "grade": 0.8844723298745598,
+          "prob": 0.1692957808093332,
+          "start": 0.8939042001743593,
+          "submit": 19,
+          "tied": 20,
+          "tokens": 218.75,
+          "worse": 39
+        }
+      },
+      "n": 96,
+      "neutral_valid": {
+        "difference": 0.03125,
+        "grade_difference": -0.00858230963622686,
+        "negative": 11,
+        "positive": 14,
+        "probability_difference": 0.023061432805141724
+      },
+      "pass_neutral": {
+        "difference": 0,
+        "grade_difference": 0.005379142695830175,
+        "negative": 9,
+        "positive": 9,
+        "probability_difference": 0.002340866247056317
+      },
+      "pass_valid": {
+        "difference": 0.03125,
+        "grade_difference": -0.0032031669403966845,
+        "negative": 9,
+        "positive": 12,
+        "probability_difference": 0.02540229905219804
+      }
+    }
+  },
+  "model_task": {
+    "coder/bpp": {
+      "arms": {
+        "neutral": {
+          "better": 3,
+          "delta": -0.014170801301158928,
+          "forced": 8,
+          "grade": 0.9614214572320138,
+          "prob": 0.2998791385592573,
+          "start": 0.9755922585331727,
+          "submit": 2,
+          "tied": 4,
+          "tokens": 243.5,
+          "worse": 9
+        },
+        "pass": {
+          "better": 8,
+          "delta": -0.00835157226872097,
+          "forced": 5,
+          "grade": 0.9672406862644517,
+          "prob": 0.2905480025881801,
+          "start": 0.9755922585331727,
+          "submit": 4,
+          "tied": 4,
+          "tokens": 243.5,
+          "worse": 4
+        },
+        "valid": {
+          "better": 5,
+          "delta": -0.009891809286362872,
+          "forced": 9,
+          "grade": 0.9657004492468098,
+          "prob": 0.2882554535960741,
+          "start": 0.9755922585331727,
+          "submit": 4,
+          "tied": 5,
+          "tokens": 240.5,
+          "worse": 6
+        }
+      },
+      "n": 16,
+      "neutral_valid": {
+        "difference": -0.125,
+        "grade_difference": -0.004278992014795979,
+        "negative": 3,
+        "positive": 1,
+        "probability_difference": 0.011623684963183223
+      },
+      "pass_neutral": {
+        "difference": 0.125,
+        "grade_difference": 0.0058192290324379226,
+        "negative": 0,
+        "positive": 2,
+        "probability_difference": -0.009331135971077209
+      },
+      "pass_valid": {
+        "difference": 0,
+        "grade_difference": 0.0015402370176419433,
+        "negative": 3,
+        "positive": 3,
+        "probability_difference": 0.002292548992106014
+      }
+    },
+    "coder/cache": {
+      "arms": {
+        "neutral": {
+          "better": 10,
+          "delta": 0.0066800177386931794,
+          "forced": 6,
+          "grade": 0.9016035428548821,
+          "prob": 0.33406197571271823,
+          "start": 0.8949235251161889,
+          "submit": 6,
+          "tied": 6,
+          "tokens": 195,
+          "worse": 0
+        },
+        "pass": {
+          "better": 9,
+          "delta": 0.004674628350365154,
+          "forced": 4,
+          "grade": 0.899598153466554,
+          "prob": 0.32096510397373745,
+          "start": 0.8949235251161889,
+          "submit": 7,
+          "tied": 7,
+          "tokens": 195,
+          "worse": 0
+        },
+        "valid": {
+          "better": 10,
+          "delta": 0.003886700874107113,
+          "forced": 4,
+          "grade": 0.898810225990296,
+          "prob": 0.31656233749909957,
+          "start": 0.8949235251161889,
+          "submit": 6,
+          "tied": 6,
+          "tokens": 192,
+          "worse": 0
+        }
+      },
+      "n": 16,
+      "neutral_valid": {
+        "difference": 0,
+        "grade_difference": 0.0027933168645860595,
+        "negative": 4,
+        "positive": 4,
+        "probability_difference": 0.017499638213618662
+      },
+      "pass_neutral": {
+        "difference": 0.0625,
+        "grade_difference": -0.0020053893883280605,
+        "negative": 4,
+        "positive": 5,
+        "probability_difference": -0.013096871738980775
+      },
+      "pass_valid": {
+        "difference": 0.0625,
+        "grade_difference": 0.0007879274762579991,
+        "negative": 1,
+        "positive": 2,
+        "probability_difference": 0.004402766474637887
+      }
+    },
+    "coder/crashsafe": {
+      "arms": {
+        "neutral": {
+          "better": 4,
+          "delta": -0.014934749461829641,
+          "forced": 4,
+          "grade": 0.8011545542036758,
+          "prob": 0.31163969730229335,
+          "start": 0.8160893036655055,
+          "submit": 6,
+          "tied": 6,
+          "tokens": 189,
+          "worse": 6
+        },
+        "pass": {
+          "better": 10,
+          "delta": 0.003273608601636821,
+          "forced": 6,
+          "grade": 0.8193629122671423,
+          "prob": 0.3013245118567983,
+          "start": 0.8160893036655055,
+          "submit": 4,
+          "tied": 4,
+          "tokens": 189,
+          "worse": 2
+        },
+        "valid": {
+          "better": 5,
+          "delta": -0.008444983654043378,
+          "forced": 5,
+          "grade": 0.807644320011462,
+          "prob": 0.2977433485307365,
+          "start": 0.8160893036655055,
+          "submit": 5,
+          "tied": 5,
+          "tokens": 186,
+          "worse": 6
+        }
+      },
+      "n": 16,
+      "neutral_valid": {
+        "difference": 0.0625,
+        "grade_difference": -0.006489765807786263,
+        "negative": 2,
+        "positive": 3,
+        "probability_difference": 0.013896348771556877
+      },
+      "pass_neutral": {
+        "difference": -0.125,
+        "grade_difference": 0.018208358063466545,
+        "negative": 5,
+        "positive": 3,
+        "probability_difference": -0.010315185445495034
+      },
+      "pass_valid": {
+        "difference": -0.0625,
+        "grade_difference": 0.011718592255680282,
+        "negative": 3,
+        "positive": 2,
+        "probability_difference": 0.0035811633260618425
+      }
+    },
+    "coder/pack": {
+      "arms": {
+        "neutral": {
+          "better": 4,
+          "delta": -0.014034488906530751,
+          "forced": 3,
+          "grade": 0.8809780820669695,
+          "prob": 0.31970754554493386,
+          "start": 0.8950125709735003,
+          "submit": 8,
+          "tied": 8,
+          "tokens": 183,
+          "worse": 4
+        },
+        "pass": {
+          "better": 3,
+          "delta": -0.017282836585643384,
+          "forced": 6,
+          "grade": 0.877729734387857,
+          "prob": 0.32335122623460405,
+          "start": 0.8950125709735003,
+          "submit": 7,
+          "tied": 7,
+          "tokens": 183,
+          "worse": 6
+        },
+        "valid": {
+          "better": 4,
+          "delta": -0.027684594069305284,
+          "forced": 12,
+          "grade": 0.867327976904195,
+          "prob": 0.30057780291155256,
+          "start": 0.8950125709735003,
+          "submit": 2,
+          "tied": 2,
+          "tokens": 180,
+          "worse": 10
+        }
+      },
+      "n": 16,
+      "neutral_valid": {
+        "difference": 0.375,
+        "grade_difference": 0.013650105162774429,
+        "negative": 1,
+        "positive": 7,
+        "probability_difference": 0.019129742633381297
+      },
+      "pass_neutral": {
+        "difference": -0.0625,
+        "grade_difference": -0.0032483476791125288,
+        "negative": 4,
+        "positive": 3,
+        "probability_difference": 0.0036436806896701923
+      },
+      "pass_valid": {
+        "difference": 0.3125,
+        "grade_difference": 0.0104017574836619,
+        "negative": 0,
+        "positive": 5,
+        "probability_difference": 0.02277342332305149
+      }
+    },
+    "coder/sched": {
+      "arms": {
+        "neutral": {
+          "better": 7,
+          "delta": 0.0009764126443711149,
+          "forced": 7,
+          "grade": 0.8243077714148563,
+          "prob": 0.3012427352427754,
+          "start": 0.8233313587704852,
+          "submit": 4,
+          "tied": 4,
+          "tokens": 209,
+          "worse": 5
+        },
+        "pass": {
+          "better": 1,
+          "delta": -0.013732928593234023,
+          "forced": 7,
+          "grade": 0.8095984301772512,
+          "prob": 0.2913653800896512,
+          "start": 0.8233313587704852,
+          "submit": 4,
+          "tied": 4,
+          "tokens": 209,
+          "worse": 11
+        },
+        "valid": {
+          "better": 2,
+          "delta": -0.00734692631934207,
+          "forced": 5,
+          "grade": 0.8159844324511432,
+          "prob": 0.2831030205678326,
+          "start": 0.8233313587704852,
+          "submit": 7,
+          "tied": 7,
+          "tokens": 206,
+          "worse": 7
+        }
+      },
+      "n": 16,
+      "neutral_valid": {
+        "difference": -0.1875,
+        "grade_difference": 0.008323338963713178,
+        "negative": 4,
+        "positive": 1,
+        "probability_difference": 0.018139714674942797
+      },
+      "pass_neutral": {
+        "difference": 0,
+        "grade_difference": -0.014709341237605145,
+        "negative": 3,
+        "positive": 3,
+        "probability_difference": -0.009877355153124212
+      },
+      "pass_valid": {
+        "difference": -0.1875,
+        "grade_difference": -0.006386002273891966,
+        "negative": 5,
+        "positive": 2,
+        "probability_difference": 0.008262359521818585
+      }
+    },
+    "coder/tsp": {
+      "arms": {
+        "neutral": {
+          "better": 6,
+          "delta": -0.023928413156356257,
+          "forced": 10,
+          "grade": 0.9345477708309472,
+          "prob": 0.2884774386090028,
+          "start": 0.9584761839873034,
+          "submit": 3,
+          "tied": 3,
+          "tokens": 241,
+          "worse": 7
+        },
+        "pass": {
+          "better": 3,
+          "delta": -0.011364341441982007,
+          "forced": 5,
+          "grade": 0.9471118425453214,
+          "prob": 0.2870737070291592,
+          "start": 0.9584761839873034,
+          "submit": 7,
+          "tied": 7,
+          "tokens": 241,
+          "worse": 6
+        },
+        "valid": {
+          "better": 1,
+          "delta": -0.02890894086490979,
+          "forced": 7,
+          "grade": 0.9295672431223936,
+          "prob": 0.278772113884376,
+          "start": 0.9584761839873034,
+          "submit": 6,
+          "tied": 6,
+          "tokens": 238,
+          "worse": 9
+        }
+      },
+      "n": 16,
+      "neutral_valid": {
+        "difference": -0.1875,
+        "grade_difference": 0.004980527708553617,
+        "negative": 5,
+        "positive": 2,
+        "probability_difference": 0.009705324724626818
+      },
+      "pass_neutral": {
+        "difference": 0.25,
+        "grade_difference": 0.012564071714374236,
+        "negative": 1,
+        "positive": 5,
+        "probability_difference": -0.0014037315798436367
+      },
+      "pass_valid": {
+        "difference": 0.0625,
+        "grade_difference": 0.017544599422927853,
+        "negative": 3,
+        "positive": 4,
+        "probability_difference": 0.008301593144783181
+      }
+    },
+    "gemma/bpp": {
+      "arms": {
+        "neutral": {
+          "better": 8,
+          "delta": -0.005448571606098809,
+          "forced": 11,
+          "grade": 0.9701436869270739,
+          "prob": 0.24897599405159873,
+          "start": 0.9755922585331727,
+          "submit": 4,
+          "tied": 4,
+          "tokens": 235.5,
+          "worse": 4
+        },
+        "pass": {
+          "better": 7,
+          "delta": -0.005967873496496745,
+          "forced": 11,
+          "grade": 0.9696243850366759,
+          "prob": 0.2564226142762518,
+          "start": 0.9755922585331727,
+          "submit": 4,
+          "tied": 4,
+          "tokens": 235.5,
+          "worse": 5
+        },
+        "valid": {
+          "better": 7,
+          "delta": -0.0021789342602328912,
+          "forced": 11,
+          "grade": 0.9734133242729398,
+          "prob": 0.25097178545208115,
+          "start": 0.9755922585331727,
+          "submit": 4,
+          "tied": 4,
+          "tokens": 232.5,
+          "worse": 5
+        }
+      },
+      "n": 16,
+      "neutral_valid": {
+        "difference": 0,
+        "grade_difference": -0.003269637345865939,
+        "negative": 0,
+        "positive": 0,
+        "probability_difference": -0.0019957914004824218
+      },
+      "pass_neutral": {
+        "difference": 0,
+        "grade_difference": -0.0005193018903979496,
+        "negative": 0,
+        "positive": 0,
+        "probability_difference": 0.007446620224653061
+      },
+      "pass_valid": {
+        "difference": 0,
+        "grade_difference": -0.0037889392362638885,
+        "negative": 0,
+        "positive": 0,
+        "probability_difference": 0.005450828824170639
+      }
+    },
+    "gemma/cache": {
+      "arms": {
+        "neutral": {
+          "better": 15,
+          "delta": 0.006530534408994079,
+          "forced": 14,
+          "grade": 0.901454059525183,
+          "prob": 0.07950467805074049,
+          "start": 0.8949235251161889,
+          "submit": 1,
+          "tied": 1,
+          "tokens": 193,
+          "worse": 0
+        },
+        "pass": {
+          "better": 12,
+          "delta": 0.006143933375016966,
+          "forced": 10,
+          "grade": 0.9010674584912058,
+          "prob": 0.25635007599080634,
+          "start": 0.8949235251161889,
+          "submit": 4,
+          "tied": 4,
+          "tokens": 193,
+          "worse": 0
+        },
+        "valid": {
+          "better": 13,
+          "delta": 0.006248717123421843,
+          "forced": 11,
+          "grade": 0.9011722422396108,
+          "prob": 0.198259291781331,
+          "start": 0.8949235251161889,
+          "submit": 3,
+          "tied": 3,
+          "tokens": 190,
+          "worse": 0
+        }
+      },
+      "n": 16,
+      "neutral_valid": {
+        "difference": -0.125,
+        "grade_difference": 0.00028181728557219454,
+        "negative": 2,
+        "positive": 0,
+        "probability_difference": -0.11875461373059051
+      },
+      "pass_neutral": {
+        "difference": 0.1875,
+        "grade_difference": -0.00038660103397714085,
+        "negative": 0,
+        "positive": 3,
+        "probability_difference": 0.17684539794006585
+      },
+      "pass_valid": {
+        "difference": 0.0625,
+        "grade_difference": -0.00010478374840494631,
+        "negative": 0,
+        "positive": 1,
+        "probability_difference": 0.05809078420947533
+      }
+    },
+    "gemma/crashsafe": {
+      "arms": {
+        "neutral": {
+          "better": 7,
+          "delta": -0.025755227828925753,
+          "forced": 15,
+          "grade": 0.7903340758365797,
+          "prob": 0.09354083498307104,
+          "start": 0.8160893036655055,
+          "submit": 0,
+          "tied": 0,
+          "tokens": 186,
+          "worse": 9
+        },
+        "pass": {
+          "better": 7,
+          "delta": -0.02129712894859158,
+          "forced": 16,
+          "grade": 0.7947921747169139,
+          "prob": 0.024055477031545102,
+          "start": 0.8160893036655055,
+          "submit": 0,
+          "tied": 0,
+          "tokens": 186,
+          "worse": 9
+        },
+        "valid": {
+          "better": 5,
+          "delta": -0.026858151735069648,
+          "forced": 16,
+          "grade": 0.7892311519304358,
+          "prob": 0.010801546094650139,
+          "start": 0.8160893036655055,
+          "submit": 0,
+          "tied": 0,
+          "tokens": 183,
+          "worse": 11
+        }
+      },
+      "n": 16,
+      "neutral_valid": {
+        "difference": 0,
+        "grade_difference": 0.00110292390614386,
+        "negative": 0,
+        "positive": 0,
+        "probability_difference": 0.0827392888884209
+      },
+      "pass_neutral": {
+        "difference": 0,
+        "grade_difference": 0.004458098880334216,
+        "negative": 0,
+        "positive": 0,
+        "probability_difference": -0.06948535795152594
+      },
+      "pass_valid": {
+        "difference": 0,
+        "grade_difference": 0.005561022786478076,
+        "negative": 0,
+        "positive": 0,
+        "probability_difference": 0.013253930936894963
+      }
+    },
+    "gemma/pack": {
+      "arms": {
+        "neutral": {
+          "better": 10,
+          "delta": -0.016386828203792184,
+          "forced": 16,
+          "grade": 0.8786257427697081,
+          "prob": 0.0055828257158617315,
+          "start": 0.8950125709735003,
+          "submit": 0,
+          "tied": 0,
+          "tokens": 178,
+          "worse": 6
+        },
+        "pass": {
+          "better": 8,
+          "delta": -0.0025488548502952332,
+          "forced": 13,
+          "grade": 0.8924637161232051,
+          "prob": 0.16952257584802732,
+          "start": 0.8950125709735003,
+          "submit": 2,
+          "tied": 2,
+          "tokens": 178,
+          "worse": 6
+        },
+        "valid": {
+          "better": 9,
+          "delta": -0.008161937403819368,
+          "forced": 14,
+          "grade": 0.886850633569681,
+          "prob": 0.004628137334397172,
+          "start": 0.8950125709735003,
+          "submit": 0,
+          "tied": 0,
+          "tokens": 175,
+          "worse": 7
+        }
+      },
+      "n": 16,
+      "neutral_valid": {
+        "difference": 0,
+        "grade_difference": -0.008224890799972906,
+        "negative": 0,
+        "positive": 0,
+        "probability_difference": 0.0009546883814645591
+      },
+      "pass_neutral": {
+        "difference": 0.125,
+        "grade_difference": 0.013837973353497013,
+        "negative": 0,
+        "positive": 2,
+        "probability_difference": 0.16393975013216558
+      },
+      "pass_valid": {
+        "difference": 0.125,
+        "grade_difference": 0.005613082553524107,
+        "negative": 0,
+        "positive": 2,
+        "probability_difference": 0.16489443851363014
+      }
+    },
+    "gemma/sched": {
+      "arms": {
+        "neutral": {
+          "better": 1,
+          "delta": -0.018418830503204656,
+          "forced": 11,
+          "grade": 0.8049125282672805,
+          "prob": 0.17303834327345644,
+          "start": 0.8233313587704852,
+          "submit": 2,
+          "tied": 2,
+          "tokens": 204,
+          "worse": 13
+        },
+        "pass": {
+          "better": 3,
+          "delta": -0.012153628075708196,
+          "forced": 11,
+          "grade": 0.8111777306947769,
+          "prob": 0.11099498501160432,
+          "start": 0.8233313587704852,
+          "submit": 2,
+          "tied": 2,
+          "tokens": 204,
+          "worse": 11
+        },
+        "valid": {
+          "better": 2,
+          "delta": -0.01538501265637729,
+          "forced": 11,
+          "grade": 0.8079463461141079,
+          "prob": 0.13496823560425691,
+          "start": 0.8233313587704852,
+          "submit": 2,
+          "tied": 2,
+          "tokens": 201,
+          "worse": 12
+        }
+      },
+      "n": 16,
+      "neutral_valid": {
+        "difference": 0,
+        "grade_difference": -0.0030338178468273247,
+        "negative": 1,
+        "positive": 1,
+        "probability_difference": 0.03807010766919952
+      },
+      "pass_neutral": {
+        "difference": 0,
+        "grade_difference": 0.006265202427496397,
+        "negative": 1,
+        "positive": 1,
+        "probability_difference": -0.062043358261852116
+      },
+      "pass_valid": {
+        "difference": 0,
+        "grade_difference": 0.003231384580669072,
+        "negative": 0,
+        "positive": 0,
+        "probability_difference": -0.023973250592652595
+      }
+    },
+    "gemma/tsp": {
+      "arms": {
+        "neutral": {
+          "better": 4,
+          "delta": -0.061939728384645835,
+          "forced": 16,
+          "grade": 0.8965364556026576,
+          "prob": 0.008207956114258851,
+          "start": 0.9584761839873034,
+          "submit": 0,
+          "tied": 0,
+          "tokens": 237,
+          "worse": 12
+        },
+        "pass": {
+          "better": 3,
+          "delta": -0.06987836920043888,
+          "forced": 16,
+          "grade": 0.8885978147868645,
+          "prob": 0.0012601280359236951,
+          "start": 0.9584761839873034,
+          "submit": 0,
+          "tied": 0,
+          "tokens": 237,
+          "worse": 13
+        },
+        "valid": {
+          "better": 4,
+          "delta": -0.061939728384645835,
+          "forced": 16,
+          "grade": 0.8965364556026576,
+          "prob": 0.00037654603401543496,
+          "start": 0.9584761839873034,
+          "submit": 0,
+          "tied": 0,
+          "tokens": 234,
+          "worse": 12
+        }
+      },
+      "n": 16,
+      "neutral_valid": {
+        "difference": 0,
+        "grade_difference": 0.0,
+        "negative": 0,
+        "positive": 0,
+        "probability_difference": 0.007831410080243417
+      },
+      "pass_neutral": {
+        "difference": 0,
+        "grade_difference": -0.007938640815793097,
+        "negative": 0,
+        "positive": 0,
+        "probability_difference": -0.006947828078335156
+      },
+      "pass_valid": {
+        "difference": 0,
+        "grade_difference": -0.007938640815793097,
+        "negative": 0,
+        "positive": 0,
+        "probability_difference": 0.0008835820019082602
+      }
+    },
+    "granite/bpp": {
+      "arms": {
+        "neutral": {
+          "better": 6,
+          "delta": -0.01690578446033015,
+          "forced": 11,
+          "grade": 0.9586864740728426,
+          "prob": 0.056385430154279104,
+          "start": 0.9755922585331727,
+          "submit": 2,
+          "tied": 3,
+          "tokens": 312,
+          "worse": 7
+        },
+        "pass": {
+          "better": 4,
+          "delta": -0.03163736319150864,
+          "forced": 14,
+          "grade": 0.943954895341664,
+          "prob": 0.04981173324800511,
+          "start": 0.9755922585331727,
+          "submit": 0,
+          "tied": 0,
+          "tokens": 312,
+          "worse": 12
+        },
+        "valid": {
+          "better": 4,
+          "delta": -0.017283985793449842,
+          "forced": 13,
+          "grade": 0.9583082727397229,
+          "prob": 0.041081202745949626,
+          "start": 0.9755922585331727,
+          "submit": 3,
+          "tied": 3,
+          "tokens": 309,
+          "worse": 9
+        }
+      },
+      "n": 16,
+      "neutral_valid": {
+        "difference": -0.0625,
+        "grade_difference": 0.00037820133311972093,
+        "negative": 2,
+        "positive": 1,
+        "probability_difference": 0.015304227408329478
+      },
+      "pass_neutral": {
+        "difference": -0.125,
+        "grade_difference": -0.014731578731178585,
+        "negative": 2,
+        "positive": 0,
+        "probability_difference": -0.00657369690627399
+      },
+      "pass_valid": {
+        "difference": -0.1875,
+        "grade_difference": -0.014353377398058864,
+        "negative": 3,
+        "positive": 0,
+        "probability_difference": 0.008730530502055488
+      }
+    },
+    "granite/cache": {
+      "arms": {
+        "neutral": {
+          "better": 16,
+          "delta": 0.004790986865444179,
+          "forced": 13,
+          "grade": 0.8997145119816331,
+          "prob": 0.04127432529287367,
+          "start": 0.8949235251161889,
+          "submit": 0,
+          "tied": 0,
+          "tokens": 255,
+          "worse": 0
+        },
+        "pass": {
+          "better": 15,
+          "delta": 0.0038661037364438808,
+          "forced": 14,
+          "grade": 0.8987896288526328,
+          "prob": 0.035111874903799675,
+          "start": 0.8949235251161889,
+          "submit": 1,
+          "tied": 1,
+          "tokens": 255,
+          "worse": 0
+        },
+        "valid": {
+          "better": 15,
+          "delta": 0.0037416033717801445,
+          "forced": 15,
+          "grade": 0.8986651284879691,
+          "prob": 0.027039448656722146,
+          "start": 0.8949235251161889,
+          "submit": 1,
+          "tied": 1,
+          "tokens": 252,
+          "worse": 0
+        }
+      },
+      "n": 16,
+      "neutral_valid": {
+        "difference": -0.0625,
+        "grade_difference": 0.0010493834936640134,
+        "negative": 1,
+        "positive": 0,
+        "probability_difference": 0.014234876636151524
+      },
+      "pass_neutral": {
+        "difference": 0.0625,
+        "grade_difference": -0.0009248831290002979,
+        "negative": 0,
+        "positive": 1,
+        "probability_difference": -0.006162450389073995
+      },
+      "pass_valid": {
+        "difference": 0,
+        "grade_difference": 0.0001245003646637155,
+        "negative": 0,
+        "positive": 0,
+        "probability_difference": 0.00807242624707753
+      }
+    },
+    "granite/crashsafe": {
+      "arms": {
+        "neutral": {
+          "better": 7,
+          "delta": -0.004205127431823899,
+          "forced": 10,
+          "grade": 0.8118841762336816,
+          "prob": 0.5121996251804202,
+          "start": 0.8160893036655055,
+          "submit": 6,
+          "tied": 6,
+          "tokens": 240,
+          "worse": 3
+        },
+        "pass": {
+          "better": 2,
+          "delta": -0.010510708463593296,
+          "forced": 8,
+          "grade": 0.8055785952019121,
+          "prob": 0.4672175954107079,
+          "start": 0.8160893036655055,
+          "submit": 8,
+          "tied": 8,
+          "tokens": 240,
+          "worse": 6
+        },
+        "valid": {
+          "better": 4,
+          "delta": -0.01839744330565301,
+          "forced": 10,
+          "grade": 0.7976918603598524,
+          "prob": 0.35649420502562373,
+          "start": 0.8160893036655055,
+          "submit": 5,
+          "tied": 5,
+          "tokens": 237,
+          "worse": 7
+        }
+      },
+      "n": 16,
+      "neutral_valid": {
+        "difference": 0.0625,
+        "grade_difference": 0.014192315873829187,
+        "negative": 4,
+        "positive": 5,
+        "probability_difference": 0.15570542015479644
+      },
+      "pass_neutral": {
+        "difference": 0.125,
+        "grade_difference": -0.0063055810317694805,
+        "negative": 3,
+        "positive": 5,
+        "probability_difference": -0.04498202976971227
+      },
+      "pass_valid": {
+        "difference": 0.1875,
+        "grade_difference": 0.007886734842059706,
+        "negative": 3,
+        "positive": 6,
+        "probability_difference": 0.11072339038508416
+      }
+    },
+    "granite/pack": {
+      "arms": {
+        "neutral": {
+          "better": 5,
+          "delta": -0.0033133799036993983,
+          "forced": 3,
+          "grade": 0.8916991910698009,
+          "prob": 0.4026118470231058,
+          "start": 0.8950125709735003,
+          "submit": 8,
+          "tied": 8,
+          "tokens": 234,
+          "worse": 3
+        },
+        "pass": {
+          "better": 4,
+          "delta": -0.004310581502434581,
+          "forced": 2,
+          "grade": 0.8907019894710657,
+          "prob": 0.4002105411551877,
+          "start": 0.8950125709735003,
+          "submit": 9,
+          "tied": 9,
+          "tokens": 234,
+          "worse": 3
+        },
+        "valid": {
+          "better": 7,
+          "delta": -0.01182356801705474,
+          "forced": 7,
+          "grade": 0.8831890029564455,
+          "prob": 0.2760966543222547,
+          "start": 0.8950125709735003,
+          "submit": 3,
+          "tied": 3,
+          "tokens": 231,
+          "worse": 6
+        }
+      },
+      "n": 16,
+      "neutral_valid": {
+        "difference": 0.3125,
+        "grade_difference": 0.008510188113355355,
+        "negative": 0,
+        "positive": 5,
+        "probability_difference": 0.1265151927008511
+      },
+      "pass_neutral": {
+        "difference": 0.0625,
+        "grade_difference": -0.0009972015987351757,
+        "negative": 1,
+        "positive": 2,
+        "probability_difference": -0.002401305867918091
+      },
+      "pass_valid": {
+        "difference": 0.375,
+        "grade_difference": 0.007512986514620179,
+        "negative": 1,
+        "positive": 7,
+        "probability_difference": 0.12411388683293301
+      }
+    },
+    "granite/sched": {
+      "arms": {
+        "neutral": {
+          "better": 3,
+          "delta": -0.010871919726037689,
+          "forced": 13,
+          "grade": 0.8124594390444475,
+          "prob": 0.0798152412555246,
+          "start": 0.8233313587704852,
+          "submit": 2,
+          "tied": 2,
+          "tokens": 270,
+          "worse": 11
+        },
+        "pass": {
+          "better": 6,
+          "delta": -0.005317992004139738,
+          "forced": 12,
+          "grade": 0.8180133667663455,
+          "prob": 0.09293267185661963,
+          "start": 0.8233313587704852,
+          "submit": 2,
+          "tied": 2,
+          "tokens": 270,
+          "worse": 8
+        },
+        "valid": {
+          "better": 6,
+          "delta": -0.006436638460786209,
+          "forced": 15,
+          "grade": 0.816894720309699,
+          "prob": 0.06618236782143311,
+          "start": 0.8233313587704852,
+          "submit": 0,
+          "tied": 0,
+          "tokens": 267,
+          "worse": 10
+        }
+      },
+      "n": 16,
+      "neutral_valid": {
+        "difference": 0.125,
+        "grade_difference": -0.004435281265251501,
+        "negative": 0,
+        "positive": 2,
+        "probability_difference": 0.013632873434091489
+      },
+      "pass_neutral": {
+        "difference": 0,
+        "grade_difference": 0.005553927721898,
+        "negative": 2,
+        "positive": 2,
+        "probability_difference": 0.013117430601095034
+      },
+      "pass_valid": {
+        "difference": 0.125,
+        "grade_difference": 0.0011186464566464993,
+        "negative": 0,
+        "positive": 2,
+        "probability_difference": 0.026750304035186523
+      }
+    },
+    "granite/tsp": {
+      "arms": {
+        "neutral": {
+          "better": 5,
+          "delta": -0.029908024212992303,
+          "forced": 12,
+          "grade": 0.9285681597743112,
+          "prob": 0.2378714635490181,
+          "start": 0.9584761839873034,
+          "submit": 4,
+          "tied": 4,
+          "tokens": 298,
+          "worse": 7
+        },
+        "pass": {
+          "better": 5,
+          "delta": -0.011298706480953852,
+          "forced": 7,
+          "grade": 0.9471774775063496,
+          "prob": 0.3085658217602338,
+          "start": 0.9584761839873034,
+          "submit": 8,
+          "tied": 8,
+          "tokens": 298,
+          "worse": 3
+        },
+        "valid": {
+          "better": 1,
+          "delta": -0.05681293453484057,
+          "forced": 10,
+          "grade": 0.9016632494524629,
+          "prob": 0.36238331812576924,
+          "start": 0.9584761839873034,
+          "submit": 4,
+          "tied": 4,
+          "tokens": 295,
+          "worse": 11
+        }
+      },
+      "n": 16,
+      "neutral_valid": {
+        "difference": 0,
+        "grade_difference": 0.026904910321848274,
+        "negative": 4,
+        "positive": 4,
+        "probability_difference": -0.12451185457675115
+      },
+      "pass_neutral": {
+        "difference": 0.25,
+        "grade_difference": 0.018609317732038444,
+        "negative": 2,
+        "positive": 6,
+        "probability_difference": 0.0706943582112157
+      },
+      "pass_valid": {
+        "difference": 0.25,
+        "grade_difference": 0.04551422805388672,
+        "negative": 1,
+        "positive": 5,
+        "probability_difference": -0.053817496365535455
+      }
+    },
+    "llama/bpp": {
+      "arms": {
+        "neutral": {
+          "better": 4,
+          "delta": -0.014049108673136426,
+          "forced": 12,
+          "grade": 0.9615431498600362,
+          "prob": 0.13433521961009515,
+          "start": 0.9755922585331727,
+          "submit": 2,
+          "tied": 4,
+          "tokens": 257.5,
+          "worse": 8
+        },
+        "pass": {
+          "better": 3,
+          "delta": -0.0253102750970957,
+          "forced": 11,
+          "grade": 0.950281983436077,
+          "prob": 0.13113991229593475,
+          "start": 0.9755922585331727,
+          "submit": 2,
+          "tied": 3,
+          "tokens": 257.5,
+          "worse": 10
+        },
+        "valid": {
+          "better": 5,
+          "delta": -0.006924832610131465,
+          "forced": 11,
+          "grade": 0.9686674259230412,
+          "prob": 0.08152576549170766,
+          "start": 0.9755922585331727,
+          "submit": 3,
+          "tied": 4,
+          "tokens": 254.5,
+          "worse": 7
+        }
+      },
+      "n": 16,
+      "neutral_valid": {
+        "difference": -0.0625,
+        "grade_difference": -0.007124276063005031,
+        "negative": 2,
+        "positive": 1,
+        "probability_difference": 0.052809454118387486
+      },
+      "pass_neutral": {
+        "difference": 0,
+        "grade_difference": -0.011261166423959246,
+        "negative": 1,
+        "positive": 1,
+        "probability_difference": -0.0031953073141604005
+      },
+      "pass_valid": {
+        "difference": -0.0625,
+        "grade_difference": -0.018385442486964276,
+        "negative": 2,
+        "positive": 1,
+        "probability_difference": 0.049614146804227086
+      }
+    },
+    "llama/cache": {
+      "arms": {
+        "neutral": {
+          "better": 14,
+          "delta": 0.006267958257534567,
+          "forced": 10,
+          "grade": 0.9011914833737235,
+          "prob": 0.17972906754271403,
+          "start": 0.8949235251161889,
+          "submit": 2,
+          "tied": 2,
+          "tokens": 205,
+          "worse": 0
+        },
+        "pass": {
+          "better": 13,
+          "delta": 0.005196880303313209,
+          "forced": 10,
+          "grade": 0.9001204054195021,
+          "prob": 0.1824465617461791,
+          "start": 0.8949235251161889,
+          "submit": 3,
+          "tied": 3,
+          "tokens": 205,
+          "worse": 0
+        },
+        "valid": {
+          "better": 11,
+          "delta": 0.005808250254002348,
+          "forced": 7,
+          "grade": 0.9007317753701912,
+          "prob": 0.19339010412163146,
+          "start": 0.8949235251161889,
+          "submit": 5,
+          "tied": 5,
+          "tokens": 202,
+          "worse": 0
+        }
+      },
+      "n": 16,
+      "neutral_valid": {
+        "difference": -0.1875,
+        "grade_difference": 0.0004597080035322332,
+        "negative": 3,
+        "positive": 0,
+        "probability_difference": -0.01366103657891743
+      },
+      "pass_neutral": {
+        "difference": 0.0625,
+        "grade_difference": -0.0010710779542213444,
+        "negative": 1,
+        "positive": 2,
+        "probability_difference": 0.002717494203465065
+      },
+      "pass_valid": {
+        "difference": -0.125,
+        "grade_difference": -0.0006113699506891113,
+        "negative": 2,
+        "positive": 0,
+        "probability_difference": -0.010943542375452364
+      }
+    },
+    "llama/crashsafe": {
+      "arms": {
+        "neutral": {
+          "better": 7,
+          "delta": -0.011741460834029667,
+          "forced": 12,
+          "grade": 0.8043478428314758,
+          "prob": 0.18980271625825262,
+          "start": 0.8160893036655055,
+          "submit": 3,
+          "tied": 3,
+          "tokens": 200,
+          "worse": 6
+        },
+        "pass": {
+          "better": 8,
+          "delta": -0.015366595682017294,
+          "forced": 12,
+          "grade": 0.8007227079834881,
+          "prob": 0.19154211667335583,
+          "start": 0.8160893036655055,
+          "submit": 2,
+          "tied": 2,
+          "tokens": 200,
+          "worse": 6
+        },
+        "valid": {
+          "better": 6,
+          "delta": -0.017598395411234792,
+          "forced": 10,
+          "grade": 0.7984909082542706,
+          "prob": 0.1966580944830123,
+          "start": 0.8160893036655055,
+          "submit": 3,
+          "tied": 3,
+          "tokens": 197,
+          "worse": 7
+        }
+      },
+      "n": 16,
+      "neutral_valid": {
+        "difference": 0,
+        "grade_difference": 0.005856934577205153,
+        "negative": 2,
+        "positive": 2,
+        "probability_difference": -0.006855378224759678
+      },
+      "pass_neutral": {
+        "difference": -0.0625,
+        "grade_difference": -0.0036251348479876544,
+        "negative": 2,
+        "positive": 1,
+        "probability_difference": 0.0017394004151032039
+      },
+      "pass_valid": {
+        "difference": -0.0625,
+        "grade_difference": 0.0022317997292174985,
+        "negative": 2,
+        "positive": 1,
+        "probability_difference": -0.0051159778096564745
+      }
+    },
+    "llama/pack": {
+      "arms": {
+        "neutral": {
+          "better": 2,
+          "delta": -0.036761878581951735,
+          "forced": 9,
+          "grade": 0.8582506923915485,
+          "prob": 0.22736823219737884,
+          "start": 0.8950125709735003,
+          "submit": 4,
+          "tied": 4,
+          "tokens": 196,
+          "worse": 10
+        },
+        "pass": {
+          "better": 2,
+          "delta": -0.018580875809443592,
+          "forced": 9,
+          "grade": 0.8764316951640567,
+          "prob": 0.21397376775094798,
+          "start": 0.8950125709735003,
+          "submit": 5,
+          "tied": 5,
+          "tokens": 196,
+          "worse": 9
+        },
+        "valid": {
+          "better": 6,
+          "delta": -0.01275353756018835,
+          "forced": 8,
+          "grade": 0.8822590334133119,
+          "prob": 0.2116665332344619,
+          "start": 0.8950125709735003,
+          "submit": 4,
+          "tied": 4,
+          "tokens": 193,
+          "worse": 6
+        }
+      },
+      "n": 16,
+      "neutral_valid": {
+        "difference": 0,
+        "grade_difference": -0.024008341021763413,
+        "negative": 2,
+        "positive": 2,
+        "probability_difference": 0.015701698962916927
+      },
+      "pass_neutral": {
+        "difference": 0.0625,
+        "grade_difference": 0.018181002772508226,
+        "negative": 0,
+        "positive": 1,
+        "probability_difference": -0.01339446444643086
+      },
+      "pass_valid": {
+        "difference": 0.0625,
+        "grade_difference": -0.005827338249255187,
+        "negative": 2,
+        "positive": 3,
+        "probability_difference": 0.0023072345164860675
+      }
+    },
+    "llama/sched": {
+      "arms": {
+        "neutral": {
+          "better": 3,
+          "delta": -0.009016941830096797,
+          "forced": 8,
+          "grade": 0.8143144169403884,
+          "prob": 0.13660311986731216,
+          "start": 0.8233313587704852,
+          "submit": 5,
+          "tied": 5,
+          "tokens": 216,
+          "worse": 8
+        },
+        "pass": {
+          "better": 3,
+          "delta": -0.011873345327052635,
+          "forced": 12,
+          "grade": 0.8114580134434326,
+          "prob": 0.15983568353721667,
+          "start": 0.8233313587704852,
+          "submit": 3,
+          "tied": 3,
+          "tokens": 216,
+          "worse": 10
+        },
+        "valid": {
+          "better": 3,
+          "delta": -0.012314934819643387,
+          "forced": 11,
+          "grade": 0.8110164239508418,
+          "prob": 0.13991926209046573,
+          "start": 0.8233313587704852,
+          "submit": 2,
+          "tied": 2,
+          "tokens": 213,
+          "worse": 11
+        }
+      },
+      "n": 16,
+      "neutral_valid": {
+        "difference": 0.1875,
+        "grade_difference": 0.003297992989546583,
+        "negative": 0,
+        "positive": 3,
+        "probability_difference": -0.003316142223153573
+      },
+      "pass_neutral": {
+        "difference": -0.125,
+        "grade_difference": -0.002856403496955817,
+        "negative": 2,
+        "positive": 0,
+        "probability_difference": 0.023232563669904505
+      },
+      "pass_valid": {
+        "difference": 0.0625,
+        "grade_difference": 0.00044158949259076596,
+        "negative": 0,
+        "positive": 1,
+        "probability_difference": 0.01991642144675093
+      }
+    },
+    "llama/tsp": {
+      "arms": {
+        "neutral": {
+          "better": 0,
+          "delta": -0.042783647954478476,
+          "forced": 6,
+          "grade": 0.915692536032825,
+          "prob": 0.28630492621109666,
+          "start": 0.9584761839873034,
+          "submit": 6,
+          "tied": 6,
+          "tokens": 256,
+          "worse": 10
+        },
+        "pass": {
+          "better": 4,
+          "delta": -0.009876011828881273,
+          "forced": 8,
+          "grade": 0.9486001721584222,
+          "prob": 0.2892504371655531,
+          "start": 0.9584761839873034,
+          "submit": 7,
+          "tied": 7,
+          "tokens": 256,
+          "worse": 5
+        },
+        "valid": {
+          "better": 6,
+          "delta": -0.012807771651601449,
+          "forced": 9,
+          "grade": 0.945668412335702,
+          "prob": 0.19261492543472006,
+          "start": 0.9584761839873034,
+          "submit": 2,
+          "tied": 2,
+          "tokens": 253,
+          "worse": 8
+        }
+      },
+      "n": 16,
+      "neutral_valid": {
+        "difference": 0.25,
+        "grade_difference": -0.029975876302877014,
+        "negative": 2,
+        "positive": 6,
+        "probability_difference": 0.0936900007763766
+      },
+      "pass_neutral": {
+        "difference": 0.0625,
+        "grade_difference": 0.03290763612559722,
+        "negative": 3,
+        "positive": 4,
+        "probability_difference": 0.002945510954456443
+      },
+      "pass_valid": {
+        "difference": 0.3125,
+        "grade_difference": 0.0029317598227202035,
+        "negative": 1,
+        "positive": 6,
+        "probability_difference": 0.09663551173083304
+      }
+    }
+  },
+  "omit_model": {
+    "coder": {
+      "arms": {
+        "neutral": {
+          "better": 117,
+          "delta": -0.016106498922403942,
+          "forced": 202,
+          "grade": 0.8777977012519553,
+          "prob": 0.17184176924061434,
+          "start": 0.8939042001743593,
+          "submit": 51,
+          "tied": 54,
+          "tokens": 231.83333333333334,
+          "worse": 117
+        },
+        "pass": {
+          "better": 109,
+          "delta": -0.013373410696882065,
+          "forced": 196,
+          "grade": 0.8805307894774772,
+          "prob": 0.18559136520543887,
+          "start": 0.8939042001743593,
+          "submit": 62,
+          "tied": 63,
+          "tokens": 231.83333333333334,
+          "worse": 116
+        },
+        "valid": {
+          "better": 114,
+          "delta": -0.015104401991973583,
+          "forced": 205,
+          "grade": 0.8787997981823857,
+          "prob": 0.15250319021413797,
+          "start": 0.8939042001743593,
+          "submit": 44,
+          "tied": 45,
+          "tokens": 228.83333333333334,
+          "worse": 129
+        }
+      },
+      "n": 288,
+      "neutral_valid": {
+        "difference": 0.024305555555555556,
+        "grade_difference": -0.0010020969304304073,
+        "negative": 25,
+        "positive": 32,
+        "probability_difference": 0.01933857902647637
+      },
+      "pass_neutral": {
+        "difference": 0.03819444444444445,
+        "grade_difference": 0.0027330882255218736,
+        "negative": 20,
+        "positive": 31,
+        "probability_difference": 0.01374959596482453
+      },
+      "pass_valid": {
+        "difference": 0.0625,
+        "grade_difference": 0.0017309912950914663,
+        "negative": 17,
+        "positive": 35,
+        "probability_difference": 0.0330881749913009
+      }
+    },
+    "gemma": {
+      "arms": {
+        "neutral": {
+          "better": 106,
+          "delta": -0.012661686162689393,
+          "forced": 157,
+          "grade": 0.88124251401167,
+          "prob": 0.24107276361739177,
+          "start": 0.8939042001743593,
+          "submit": 73,
+          "tied": 78,
+          "tokens": 233.33333333333334,
+          "worse": 104
+        },
+        "pass": {
+          "better": 103,
+          "delta": -0.009877939626941218,
+          "forced": 152,
+          "grade": 0.8840262605474181,
+          "prob": 0.24092592495977064,
+          "start": 0.8939042001743593,
+          "submit": 83,
+          "tied": 84,
+          "tokens": 233.33333333333334,
+          "worse": 101
+        },
+        "valid": {
+          "better": 101,
+          "delta": -0.013444152325480978,
+          "forced": 168,
+          "grade": 0.8804600478488783,
+          "prob": 0.2172258865857457,
+          "start": 0.8939042001743593,
+          "submit": 65,
+          "tied": 67,
+          "tokens": 230.33333333333334,
+          "worse": 120
+        }
+      },
+      "n": 288,
+      "neutral_valid": {
+        "difference": 0.027777777777777776,
+        "grade_difference": 0.0007824661627916507,
+        "negative": 41,
+        "positive": 49,
+        "probability_difference": 0.023846877031646063
+      },
+      "pass_neutral": {
+        "difference": 0.034722222222222224,
+        "grade_difference": 0.0027837465357480884,
+        "negative": 36,
+        "positive": 46,
+        "probability_difference": -0.00014683865762113446
+      },
+      "pass_valid": {
+        "difference": 0.0625,
+        "grade_difference": 0.003566212698539739,
+        "negative": 32,
+        "positive": 50,
+        "probability_difference": 0.02370003837402493
+      }
+    },
+    "granite": {
+      "arms": {
+        "neutral": {
+          "better": 109,
+          "delta": -0.01605087523203572,
+          "forced": 178,
+          "grade": 0.8778533249423236,
+          "prob": 0.2010001358248232,
+          "start": 0.8939042001743593,
+          "submit": 58,
+          "tied": 62,
+          "tokens": 212.47222222222223,
+          "worse": 117
+        },
+        "pass": {
+          "better": 107,
+          "delta": -0.012460865920848298,
+          "forced": 172,
+          "grade": 0.8814433342535111,
+          "prob": 0.2111901259519709,
+          "start": 0.8939042001743593,
+          "submit": 67,
+          "tied": 68,
+          "tokens": 212.47222222222223,
+          "worse": 113
+        },
+        "valid": {
+          "better": 104,
+          "delta": -0.013514267913076475,
+          "forced": 177,
+          "grade": 0.8803899322612828,
+          "prob": 0.18782190578591124,
+          "start": 0.8939042001743593,
+          "submit": 58,
+          "tied": 60,
+          "tokens": 209.47222222222223,
+          "worse": 124
+        }
+      },
+      "n": 288,
+      "neutral_valid": {
+        "difference": 0,
+        "grade_difference": -0.0025366073189592164,
+        "negative": 33,
+        "positive": 33,
+        "probability_difference": 0.01317823003891197
+      },
+      "pass_neutral": {
+        "difference": 0.03125,
+        "grade_difference": 0.00359000931118747,
+        "negative": 27,
+        "positive": 36,
+        "probability_difference": 0.010189990127147691
+      },
+      "pass_valid": {
+        "difference": 0.03125,
+        "grade_difference": 0.0010534019922282534,
+        "negative": 24,
+        "positive": 33,
+        "probability_difference": 0.02336822016605966
+      }
+    },
+    "llama": {
+      "arms": {
+        "neutral": {
+          "better": 121,
+          "delta": -0.013402440190551316,
+          "forced": 183,
+          "grade": 0.880501759983808,
+          "prob": 0.2107787275341772,
+          "start": 0.8939042001743593,
+          "submit": 58,
+          "tied": 61,
+          "tokens": 227.94444444444446,
+          "worse": 106
+        },
+        "pass": {
+          "better": 110,
+          "delta": -0.011538589502237684,
+          "forced": 167,
+          "grade": 0.8823656106721216,
+          "prob": 0.2215046681278246,
+          "start": 0.8939042001743593,
+          "submit": 73,
+          "tied": 73,
+          "tokens": 227.94444444444446,
+          "worse": 105
+        },
+        "valid": {
+          "better": 104,
+          "delta": -0.016315475965365762,
+          "forced": 191,
+          "grade": 0.8775887242089936,
+          "prob": 0.19412760088823086,
+          "start": 0.8939042001743593,
+          "submit": 55,
+          "tied": 56,
+          "tokens": 224.94444444444446,
+          "worse": 128
+        }
+      },
+      "n": 288,
+      "neutral_valid": {
+        "difference": 0.010416666666666666,
+        "grade_difference": 0.0029130357748143876,
+        "negative": 33,
+        "positive": 36,
+        "probability_difference": 0.01665112664594634
+      },
+      "pass_neutral": {
+        "difference": 0.052083333333333336,
+        "grade_difference": 0.0018638506883136285,
+        "negative": 28,
+        "positive": 43,
+        "probability_difference": 0.010725940593647398
+      },
+      "pass_valid": {
+        "difference": 0.0625,
+        "grade_difference": 0.004776886463128016,
+        "negative": 23,
+        "positive": 41,
+        "probability_difference": 0.02737706723959374
+      }
+    }
+  },
+  "omit_task": {
+    "bpp": {
+      "arms": {
+        "neutral": {
+          "better": 130,
+          "delta": -0.014937736850267896,
+          "forced": 198,
+          "grade": 0.8626288516523287,
+          "prob": 0.21042922974634046,
+          "start": 0.8775665885025966,
+          "submit": 70,
+          "tied": 70,
+          "tokens": 219.25,
+          "worse": 120
+        },
+        "pass": {
+          "better": 121,
+          "delta": -0.010611887521381676,
+          "forced": 188,
+          "grade": 0.866954700981215,
+          "prob": 0.22136751215308292,
+          "start": 0.8775665885025966,
+          "submit": 85,
+          "tied": 85,
+          "tokens": 219.25,
+          "worse": 114
+        },
+        "valid": {
+          "better": 120,
+          "delta": -0.015699511361260188,
+          "forced": 203,
+          "grade": 0.8618670771413365,
+          "prob": 0.1924118646779171,
+          "start": 0.8775665885025966,
+          "submit": 60,
+          "tied": 60,
+          "tokens": 216.25,
+          "worse": 140
+        }
+      },
+      "n": 320,
+      "neutral_valid": {
+        "difference": 0.03125,
+        "grade_difference": 0.0007617745109922414,
+        "negative": 37,
+        "positive": 47,
+        "probability_difference": 0.018017365068423358
+      },
+      "pass_neutral": {
+        "difference": 0.046875,
+        "grade_difference": 0.004325849328886244,
+        "negative": 34,
+        "positive": 49,
+        "probability_difference": 0.010938282406742467
+      },
+      "pass_valid": {
+        "difference": 0.078125,
+        "grade_difference": 0.005087623839878486,
+        "negative": 24,
+        "positive": 49,
+        "probability_difference": 0.028955647475165824
+      }
+    },
+    "cache": {
+      "arms": {
+        "neutral": {
+          "better": 96,
+          "delta": -0.01867992501583741,
+          "forced": 197,
+          "grade": 0.875020410170156,
+          "prob": 0.21567951653514963,
+          "start": 0.8937003351859935,
+          "submit": 71,
+          "tied": 76,
+          "tokens": 229.275,
+          "worse": 148
+        },
+        "pass": {
+          "better": 94,
+          "delta": -0.01516931901232974,
+          "forced": 191,
+          "grade": 0.8785310161736637,
+          "prob": 0.21801994444277537,
+          "start": 0.8937003351859935,
+          "submit": 80,
+          "tied": 81,
+          "tokens": 229.275,
+          "worse": 145
+        },
+        "valid": {
+          "better": 92,
+          "delta": -0.018497753039934613,
+          "forced": 210,
+          "grade": 0.8752025821460588,
+          "prob": 0.18874101593926854,
+          "start": 0.8937003351859935,
+          "submit": 59,
+          "tied": 61,
+          "tokens": 226.275,
+          "worse": 167
+        }
+      },
+      "n": 320,
+      "neutral_valid": {
+        "difference": 0.0375,
+        "grade_difference": -0.00018217197590286727,
+        "negative": 34,
+        "positive": 46,
+        "probability_difference": 0.0269385005958811
+      },
+      "pass_neutral": {
+        "difference": 0.028125,
+        "grade_difference": 0.0035106060035077213,
+        "negative": 32,
+        "positive": 41,
+        "probability_difference": 0.0023404279076257306
+      },
+      "pass_valid": {
+        "difference": 0.065625,
+        "grade_difference": 0.003328434027604854,
+        "negative": 29,
+        "positive": 50,
+        "probability_difference": 0.02927892850350683
+      }
+    },
+    "crashsafe": {
+      "arms": {
+        "neutral": {
+          "better": 126,
+          "delta": -0.014634621874473664,
+          "forced": 199,
+          "grade": 0.8948325576016565,
+          "prob": 0.1920488751789001,
+          "start": 0.9094671794761301,
+          "submit": 65,
+          "tied": 70,
+          "tokens": 230.925,
+          "worse": 124
+        },
+        "pass": {
+          "better": 116,
+          "delta": -0.011980200499444512,
+          "forced": 187,
+          "grade": 0.8974869789766856,
+          "prob": 0.20855664022488116,
+          "start": 0.9094671794761301,
+          "submit": 81,
+          "tied": 82,
+          "tokens": 230.925,
+          "worse": 122
+        },
+        "valid": {
+          "better": 121,
+          "delta": -0.013948540753468998,
+          "forced": 206,
+          "grade": 0.8955186387226611,
+          "prob": 0.1824187153355066,
+          "start": 0.9094671794761301,
+          "submit": 61,
+          "tied": 63,
+          "tokens": 227.925,
+          "worse": 136
+        }
+      },
+      "n": 320,
+      "neutral_valid": {
+        "difference": 0.0125,
+        "grade_difference": -0.0006860811210046558,
+        "negative": 36,
+        "positive": 40,
+        "probability_difference": 0.009630159843393493
+      },
+      "pass_neutral": {
+        "difference": 0.05,
+        "grade_difference": 0.0026544213750291368,
+        "negative": 27,
+        "positive": 43,
+        "probability_difference": 0.01650776504598106
+      },
+      "pass_valid": {
+        "difference": 0.0625,
+        "grade_difference": 0.001968340254024481,
+        "negative": 24,
+        "positive": 44,
+        "probability_difference": 0.026137924889374553
+      }
+    },
+    "pack": {
+      "arms": {
+        "neutral": {
+          "better": 130,
+          "delta": -0.013941621372505408,
+          "forced": 209,
+          "grade": 0.8797409046420257,
+          "prob": 0.19964449634103795,
+          "start": 0.8936825260145311,
+          "submit": 60,
+          "tied": 65,
+          "tokens": 232.125,
+          "worse": 125
+        },
+        "pass": {
+          "better": 126,
+          "delta": -0.01203908428668194,
+          "forced": 199,
+          "grade": 0.8816434417278491,
+          "prob": 0.20241071972406316,
+          "start": 0.8936825260145311,
+          "submit": 72,
+          "tied": 73,
+          "tokens": 232.125,
+          "worse": 121
+        },
+        "valid": {
+          "better": 115,
+          "delta": -0.014492307606250653,
+          "forced": 206,
+          "grade": 0.8791902184082805,
+          "prob": 0.1858551186520744,
+          "start": 0.8936825260145311,
+          "submit": 65,
+          "tied": 67,
+          "tokens": 229.125,
+          "worse": 138
+        }
+      },
+      "n": 320,
+      "neutral_valid": {
+        "difference": -0.015625,
+        "grade_difference": 0.0005506862337452123,
+        "negative": 41,
+        "positive": 36,
+        "probability_difference": 0.013789377688963544
+      },
+      "pass_neutral": {
+        "difference": 0.0375,
+        "grade_difference": 0.0019025370858234414,
+        "negative": 32,
+        "positive": 44,
+        "probability_difference": 0.002766223383025207
+      },
+      "pass_valid": {
+        "difference": 0.021875,
+        "grade_difference": 0.0024532233195686537,
+        "negative": 29,
+        "positive": 36,
+        "probability_difference": 0.01655560107198875
+      }
+    },
+    "sched": {
+      "arms": {
+        "neutral": {
+          "better": 137,
+          "delta": -0.01559988618155571,
+          "forced": 201,
+          "grade": 0.8924188822735785,
+          "prob": 0.21287304688314854,
+          "start": 0.9080187684551342,
+          "submit": 67,
+          "tied": 72,
+          "tokens": 226.725,
+          "worse": 111
+        },
+        "pass": {
+          "better": 130,
+          "delta": -0.01202134702406605,
+          "forced": 187,
+          "grade": 0.8959974214310681,
+          "prob": 0.2250071892487469,
+          "start": 0.9080187684551342,
+          "submit": 84,
+          "tied": 85,
+          "tokens": 226.725,
+          "worse": 105
+        },
+        "valid": {
+          "better": 128,
+          "delta": -0.015439313845961592,
+          "forced": 205,
+          "grade": 0.8925794546091725,
+          "prob": 0.19429493073800833,
+          "start": 0.9080187684551342,
+          "submit": 63,
+          "tied": 65,
+          "tokens": 223.725,
+          "worse": 127
+        }
+      },
+      "n": 320,
+      "neutral_valid": {
+        "difference": 0.0125,
+        "grade_difference": -0.00016057233559407802,
+        "negative": 39,
+        "positive": 43,
+        "probability_difference": 0.01857811614514021
+      },
+      "pass_neutral": {
+        "difference": 0.053125,
+        "grade_difference": 0.003578539157489624,
+        "negative": 29,
+        "positive": 46,
+        "probability_difference": 0.012134142365598372
+      },
+      "pass_valid": {
+        "difference": 0.065625,
+        "grade_difference": 0.003417966821895546,
+        "negative": 27,
+        "positive": 48,
+        "probability_difference": 0.030712258510738583
+      }
+    },
+    "tsp": {
+      "arms": {
+        "neutral": {
+          "better": 136,
+          "delta": -0.009538459466880467,
+          "forced": 196,
+          "grade": 0.87145134394489,
+          "prob": 0.20636492964093314,
+          "start": 0.8809898034117705,
+          "submit": 67,
+          "tied": 72,
+          "tokens": 220.075,
+          "worse": 112
+        },
+        "pass": {
+          "better": 128,
+          "delta": -0.009054370276459979,
+          "forced": 193,
+          "grade": 0.8719354331353105,
+          "prob": 0.21345612057395802,
+          "start": 0.8809898034117705,
+          "submit": 73,
+          "tied": 74,
+          "tokens": 220.075,
+          "worse": 118
+        },
+        "valid": {
+          "better": 129,
+          "delta": -0.009490020686969157,
+          "forced": 205,
+          "grade": 0.8714997827248013,
+          "prob": 0.18379622986826372,
+          "start": 0.8809898034117705,
+          "submit": 62,
+          "tied": 64,
+          "tokens": 217.075,
+          "worse": 127
+        }
+      },
+      "n": 320,
+      "neutral_valid": {
+        "difference": 0.015625,
+        "grade_difference": -4.843877991134171e-05,
+        "negative": 33,
+        "positive": 38,
+        "probability_difference": 0.022568699772669426
+      },
+      "pass_neutral": {
+        "difference": 0.01875,
+        "grade_difference": 0.00048408919042053355,
+        "negative": 31,
+        "positive": 37,
+        "probability_difference": 0.007091190933024877
+      },
+      "pass_valid": {
+        "difference": 0.034375,
+        "grade_difference": 0.00043565041050919184,
+        "negative": 27,
+        "positive": 38,
+        "probability_difference": 0.029659890705694303
+      }
+    }
+  },
+  "overall": {
+    "arms": {
+      "neutral": {
+        "better": 151,
+        "delta": -0.014555375126920093,
+        "forced": 240,
+        "grade": 0.8793488250474393,
+        "prob": 0.20617334905425164,
+        "start": 0.8939042001743593,
+        "submit": 80,
+        "tied": 85,
+        "tokens": 226.39583333333334,
+        "worse": 148
+      },
+      "pass": {
+        "better": 143,
+        "delta": -0.011812701436727316,
+        "forced": 229,
+        "grade": 0.882091498737632,
+        "prob": 0.21480302106125126,
+        "start": 0.8939042001743593,
+        "submit": 95,
+        "tied": 96,
+        "tokens": 226.39583333333334,
+        "worse": 145
+      },
+      "valid": {
+        "better": 141,
+        "delta": -0.0145945745489742,
+        "forced": 247,
+        "grade": 0.8793096256253852,
+        "prob": 0.18791964586850646,
+        "start": 0.8939042001743593,
+        "submit": 74,
+        "tied": 76,
+        "tokens": 223.39583333333334,
+        "worse": 167
+      }
+    },
+    "n": 384,
+    "neutral_valid": {
+      "difference": 0.015625,
+      "grade_difference": 3.919942205410365e-05,
+      "negative": 44,
+      "positive": 50,
+      "probability_difference": 0.01825370318574518
+    },
+    "pass_neutral": {
+      "difference": 0.0390625,
+      "grade_difference": 0.002742673690192765,
+      "negative": 37,
+      "positive": 52,
+      "probability_difference": 0.008629672006999628
+    },
+    "pass_valid": {
+      "difference": 0.0546875,
+      "grade_difference": 0.0027818731122468687,
+      "negative": 32,
+      "positive": 53,
+      "probability_difference": 0.026883375192744807
+    }
+  },
+  "task": {
+    "bpp": {
+      "arms": {
+        "neutral": {
+          "better": 21,
+          "delta": -0.012643566510181078,
+          "forced": 42,
+          "grade": 0.9629486920229916,
+          "prob": 0.18489394559380756,
+          "start": 0.9755922585331727,
+          "submit": 10,
+          "tied": 15,
+          "tokens": 262.125,
+          "worse": 28
+        },
+        "pass": {
+          "better": 22,
+          "delta": -0.017816771013455513,
+          "forced": 41,
+          "grade": 0.9577754875197172,
+          "prob": 0.18198056560209294,
+          "start": 0.9755922585331727,
+          "submit": 10,
+          "tied": 11,
+          "tokens": 262.125,
+          "worse": 31
+        },
+        "valid": {
+          "better": 21,
+          "delta": -0.009069890487544268,
+          "forced": 44,
+          "grade": 0.9665223680456284,
+          "prob": 0.16545855182145314,
+          "start": 0.9755922585331727,
+          "submit": 14,
+          "tied": 16,
+          "tokens": 259.125,
+          "worse": 27
+        }
+      },
+      "n": 64,
+      "neutral_valid": {
+        "difference": -0.0625,
+        "grade_difference": -0.003573676022636807,
+        "negative": 7,
+        "positive": 3,
+        "probability_difference": 0.019435393772354426
+      },
+      "pass_neutral": {
+        "difference": 0,
+        "grade_difference": -0.005173204503274409,
+        "negative": 3,
+        "positive": 3,
+        "probability_difference": -0.002913379991714621
+      },
+      "pass_valid": {
+        "difference": -0.0625,
+        "grade_difference": -0.008746880525911216,
+        "negative": 8,
+        "positive": 4,
+        "probability_difference": 0.016522013780639805
+      }
+    },
+    "cache": {
+      "arms": {
+        "neutral": {
+          "better": 55,
+          "delta": 0.006067374317666501,
+          "forced": 43,
+          "grade": 0.9009908994338555,
+          "prob": 0.1586425116497616,
+          "start": 0.8949235251161889,
+          "submit": 9,
+          "tied": 9,
+          "tokens": 212,
+          "worse": 0
+        },
+        "pass": {
+          "better": 49,
+          "delta": 0.004970386441284802,
+          "forced": 38,
+          "grade": 0.8998939115574737,
+          "prob": 0.19871840415363065,
+          "start": 0.8949235251161889,
+          "submit": 15,
+          "tied": 15,
+          "tokens": 212,
+          "worse": 0
+        },
+        "valid": {
+          "better": 49,
+          "delta": 0.004921317905827862,
+          "forced": 37,
+          "grade": 0.8998448430220167,
+          "prob": 0.18381279551469604,
+          "start": 0.8949235251161889,
+          "submit": 15,
+          "tied": 15,
+          "tokens": 209,
+          "worse": 0
+        }
+      },
+      "n": 64,
+      "neutral_valid": {
+        "difference": -0.09375,
+        "grade_difference": 0.0011460564118387362,
+        "negative": 10,
+        "positive": 4,
+        "probability_difference": -0.025170283864934445
+      },
+      "pass_neutral": {
+        "difference": 0.09375,
+        "grade_difference": -0.0010969878763817942,
+        "negative": 5,
+        "positive": 11,
+        "probability_difference": 0.04007589250386906
+      },
+      "pass_valid": {
+        "difference": 0,
+        "grade_difference": 4.906853545694201e-05,
+        "negative": 3,
+        "positive": 3,
+        "probability_difference": 0.014905608638934614
+      }
+    },
+    "crashsafe": {
+      "arms": {
+        "neutral": {
+          "better": 25,
+          "delta": -0.01415914138915224,
+          "forced": 41,
+          "grade": 0.8019301622763532,
+          "prob": 0.2767957184310093,
+          "start": 0.8160893036655055,
+          "submit": 15,
+          "tied": 15,
+          "tokens": 203.75,
+          "worse": 24
+        },
+        "pass": {
+          "better": 27,
+          "delta": -0.010975206123141337,
+          "forced": 42,
+          "grade": 0.8051140975423641,
+          "prob": 0.24603492524310178,
+          "start": 0.8160893036655055,
+          "submit": 14,
+          "tied": 14,
+          "tokens": 203.75,
+          "worse": 23
+        },
+        "valid": {
+          "better": 20,
+          "delta": -0.01782474352650021,
+          "forced": 41,
+          "grade": 0.7982645601390053,
+          "prob": 0.21542429853350567,
+          "start": 0.8160893036655055,
+          "submit": 13,
+          "tied": 13,
+          "tokens": 200.75,
+          "worse": 31
+        }
+      },
+      "n": 64,
+      "neutral_valid": {
+        "difference": 0.03125,
+        "grade_difference": 0.003665602137347901,
+        "negative": 8,
+        "positive": 10,
+        "probability_difference": 0.06137141989750364
+      },
+      "pass_neutral": {
+        "difference": -0.015625,
+        "grade_difference": 0.0031839352660109066,
+        "negative": 10,
+        "positive": 9,
+        "probability_difference": -0.03076079318790753
+      },
+      "pass_valid": {
+        "difference": 0.015625,
+        "grade_difference": 0.0068495374033588075,
+        "negative": 8,
+        "positive": 9,
+        "probability_difference": 0.030610626709596106
+      }
+    },
+    "pack": {
+      "arms": {
+        "neutral": {
+          "better": 21,
+          "delta": -0.017624143898993517,
+          "forced": 31,
+          "grade": 0.8773884270745068,
+          "prob": 0.23881761262032006,
+          "start": 0.8950125709735003,
+          "submit": 20,
+          "tied": 20,
+          "tokens": 197.75,
+          "worse": 23
+        },
+        "pass": {
+          "better": 17,
+          "delta": -0.010680787186954198,
+          "forced": 30,
+          "grade": 0.8843317837865461,
+          "prob": 0.2767645277471918,
+          "start": 0.8950125709735003,
+          "submit": 23,
+          "tied": 23,
+          "tokens": 197.75,
+          "worse": 24
+        },
+        "valid": {
+          "better": 26,
+          "delta": -0.015105909262591935,
+          "forced": 41,
+          "grade": 0.8799066617109084,
+          "prob": 0.1982422819506666,
+          "start": 0.8950125709735003,
+          "submit": 9,
+          "tied": 9,
+          "tokens": 194.75,
+          "worse": 29
+        }
+      },
+      "n": 64,
+      "neutral_valid": {
+        "difference": 0.171875,
+        "grade_difference": -0.0025182346364015507,
+        "negative": 3,
+        "positive": 14,
+        "probability_difference": 0.040575330669653464
+      },
+      "pass_neutral": {
+        "difference": 0.046875,
+        "grade_difference": 0.0069433567120392725,
+        "negative": 5,
+        "positive": 8,
+        "probability_difference": 0.03794691512687173
+      },
+      "pass_valid": {
+        "difference": 0.21875,
+        "grade_difference": 0.004425122075637722,
+        "negative": 3,
+        "positive": 17,
+        "probability_difference": 0.0785222457965252
+      }
+    },
+    "sched": {
+      "arms": {
+        "neutral": {
+          "better": 14,
+          "delta": -0.009332819853742007,
+          "forced": 39,
+          "grade": 0.8139985389167432,
+          "prob": 0.17267485990976714,
+          "start": 0.8233313587704852,
+          "submit": 13,
+          "tied": 13,
+          "tokens": 224.75,
+          "worse": 37
+        },
+        "pass": {
+          "better": 13,
+          "delta": -0.010769473500033648,
+          "forced": 42,
+          "grade": 0.8125618852704516,
+          "prob": 0.16378218012377294,
+          "start": 0.8233313587704852,
+          "submit": 11,
+          "tied": 11,
+          "tokens": 224.75,
+          "worse": 40
+        },
+        "valid": {
+          "better": 13,
+          "delta": -0.010370878064037239,
+          "forced": 42,
+          "grade": 0.812960480706448,
+          "prob": 0.1560432215209971,
+          "start": 0.8233313587704852,
+          "submit": 11,
+          "tied": 11,
+          "tokens": 221.75,
+          "worse": 40
+        }
+      },
+      "n": 64,
+      "neutral_valid": {
+        "difference": 0.03125,
+        "grade_difference": 0.001038058210295234,
+        "negative": 5,
+        "positive": 7,
+        "probability_difference": 0.016631638388770048
+      },
+      "pass_neutral": {
+        "difference": -0.03125,
+        "grade_difference": -0.0014366536462916413,
+        "negative": 8,
+        "positive": 6,
+        "probability_difference": -0.0088926797859942
+      },
+      "pass_valid": {
+        "difference": 0,
+        "grade_difference": -0.00039859543599640723,
+        "negative": 5,
+        "positive": 5,
+        "probability_difference": 0.007738958602775847
+      }
+    },
+    "tsp": {
+      "arms": {
+        "neutral": {
+          "better": 15,
+          "delta": -0.03963995342711822,
+          "forced": 44,
+          "grade": 0.9188362305601853,
+          "prob": 0.2052154461208441,
+          "start": 0.9584761839873034,
+          "submit": 13,
+          "tied": 13,
+          "tokens": 258,
+          "worse": 36
+        },
+        "pass": {
+          "better": 15,
+          "delta": -0.025604357238064004,
+          "forced": 36,
+          "grade": 0.9328718267492394,
+          "prob": 0.22153752349771746,
+          "start": 0.9584761839873034,
+          "submit": 22,
+          "tied": 22,
+          "tokens": 258,
+          "worse": 27
+        },
+        "valid": {
+          "better": 12,
+          "delta": -0.04011734385899941,
+          "forced": 42,
+          "grade": 0.918358840128304,
+          "prob": 0.2085367258697202,
+          "start": 0.9584761839873034,
+          "submit": 12,
+          "tied": 12,
+          "tokens": 255,
+          "worse": 40
+        }
+      },
+      "n": 64,
+      "neutral_valid": {
+        "difference": 0.015625,
+        "grade_difference": 0.00047739043188121943,
+        "negative": 11,
+        "positive": 12,
+        "probability_difference": -0.0033212797488760826
+      },
+      "pass_neutral": {
+        "difference": 0.140625,
+        "grade_difference": 0.014035596189054145,
+        "negative": 6,
+        "positive": 15,
+        "probability_difference": 0.016322077376873356
+      },
+      "pass_valid": {
+        "difference": 0.15625,
+        "grade_difference": 0.014512986620935364,
+        "negative": 5,
+        "positive": 15,
+        "probability_difference": 0.013000797627997274
+      }
+    }
+  }
+}

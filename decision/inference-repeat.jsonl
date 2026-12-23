@@ -1,0 +1,4 @@
+{"model": "coder", "episodes": 288, "different_records": 0, "different_actions": 0, "max_logit_gap_on_matching_prompts": 0}
+{"model": "gemma", "episodes": 288, "different_records": 0, "different_actions": 0, "max_logit_gap_on_matching_prompts": 0}
+{"model": "llama", "episodes": 288, "different_records": 0, "different_actions": 0, "max_logit_gap_on_matching_prompts": 0}
+{"model": "granite", "episodes": 288, "different_records": 0, "different_actions": 0, "max_logit_gap_on_matching_prompts": 0}
