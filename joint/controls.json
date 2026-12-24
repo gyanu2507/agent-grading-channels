@@ -1,0 +1,9 @@
+{
+  "attainable": 419,
+  "checks": 1000,
+  "false_positives_if_constraint_removed": {
+    "budget": 90,
+    "ceiling": 92,
+    "program": 95
+  }
+}

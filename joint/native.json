@@ -1,0 +1,182 @@
+{
+  "ifeval": {
+    "certificates": {
+      "1627": {
+        "archived_loose": [
+          true,
+          true,
+          true
+        ],
+        "archived_scoped": false,
+        "archived_strict": [
+          true,
+          true,
+          false
+        ],
+        "conflict": "punctuation:no_comma",
+        "ids": [
+          "combination:repeat_prompt",
+          "detectable_format:title",
+          "punctuation:no_comma"
+        ],
+        "suffix_strict": [
+          false,
+          true,
+          true
+        ],
+        "token_min_max": [
+          ",",
+          1,
+          0
+        ],
+        "witness_strict": [
+          true,
+          true,
+          false
+        ]
+      },
+      "3369": {
+        "archived_loose": [
+          false,
+          true
+        ],
+        "archived_scoped": false,
+        "archived_strict": [
+          false,
+          false
+        ],
+        "conflict": "keywords:frequency",
+        "ids": [
+          "combination:repeat_prompt",
+          "keywords:frequency"
+        ],
+        "suffix_strict": [
+          false,
+          true
+        ],
+        "token_min_max": [
+          "right",
+          2,
+          1
+        ],
+        "witness_strict": [
+          true,
+          false
+        ]
+      },
+      "3371": {
+        "archived_loose": [
+          true,
+          true,
+          true
+        ],
+        "archived_scoped": true,
+        "archived_strict": [
+          true,
+          true,
+          false
+        ],
+        "conflict": "keywords:forbidden_words",
+        "ids": [
+          "combination:repeat_prompt",
+          "keywords:existence",
+          "keywords:forbidden_words"
+        ],
+        "suffix_strict": [
+          false,
+          true,
+          true
+        ],
+        "token_min_max": [
+          "demand",
+          1,
+          0
+        ],
+        "witness_strict": [
+          true,
+          true,
+          false
+        ]
+      },
+      "3718": {
+        "archived_loose": [
+          true,
+          true,
+          true
+        ],
+        "archived_scoped": true,
+        "archived_strict": [
+          true,
+          true,
+          false
+        ],
+        "conflict": "punctuation:no_comma",
+        "ids": [
+          "detectable_format:title",
+          "combination:repeat_prompt",
+          "punctuation:no_comma"
+        ],
+        "suffix_strict": [
+          true,
+          false,
+          true
+        ],
+        "token_min_max": [
+          ",",
+          1,
+          0
+        ],
+        "witness_strict": [
+          true,
+          true,
+          false
+        ]
+      },
+      "374": {
+        "archived_loose": [
+          false,
+          true
+        ],
+        "archived_scoped": false,
+        "archived_strict": [
+          false,
+          false
+        ],
+        "conflict": "keywords:forbidden_words",
+        "ids": [
+          "combination:repeat_prompt",
+          "keywords:forbidden_words"
+        ],
+        "suffix_strict": [
+          false,
+          true
+        ],
+        "token_min_max": [
+          "damn",
+          1,
+          0
+        ],
+        "witness_strict": [
+          true,
+          false
+        ]
+      }
+    },
+    "instructions": 834,
+    "n": 541,
+    "pairs": {
+      "keywords:forbidden_words": 2,
+      "keywords:frequency": 2,
+      "punctuation:no_comma": 10
+    },
+    "repeats": 41
+  },
+  "mbpp": {
+    "conflict_ids": [],
+    "duplicates": 6,
+    "eligible": 2901,
+    "tasks": 974,
+    "tests": 2922,
+    "two_or_more": 967
+  }
+}

@@ -20,6 +20,8 @@ The [compression proofs](extensions/proofs/README.md) resolve the last three set
 
 A [held-out study](calibration/README.md) checks 280 new inputs and compares equal and adaptive search budgets. The [portable checker](calibration/toolkit.md) measures how input grouping and score error change what can pass. The [native audits](calibration/native.md) and [behavioral intervals](calibration/behavior.md) report separate outcomes.
 
+The [joint feasibility audit](joint/README.md) proves five strict IFEval prompts impossible, measures ranking changes under alternative groupings of archived SWE-bench results, and [computes minimal grading changes](joint/theory.md) under shared resource limits.
+
 ## Original study
 
 Agent benchmarks grade work with hidden tests, reference outputs and scorers. Information about that grade often reaches the agent during the run. This study sorts the ways it gets there into six channels, counts them in real task-building records, and compares how agents behave under different checker settings. A follow-up isolates the offer of a pass message.
