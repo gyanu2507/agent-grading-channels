@@ -1,0 +1,96 @@
+{
+  "humaneval": {
+    "comparable": 7656,
+    "decreased": 122,
+    "increased": 0,
+    "mean_change_points": -4.9664,
+    "missing": 0,
+    "n": 125,
+    "pairs": {
+      "both_tied": 7,
+      "first_tied": 43,
+      "reversed": 114,
+      "same": 7542,
+      "second_tied": 44
+    },
+    "reversed_beyond_rounding": 114,
+    "unchanged": 3
+  },
+  "lite": {
+    "comparable": 3468,
+    "complete_rosters": 18,
+    "distinct_sets": 84,
+    "largest_repository": 114,
+    "leave_largest_out": {
+      "comparable": 3430,
+      "mean_change_points": -4.337686,
+      "n": 84,
+      "pairs": {
+        "both_tied": 1,
+        "first_tied": 17,
+        "reversed": 126,
+        "same": 3304,
+        "second_tied": 38
+      }
+    },
+    "mean_change_points": -3.313843,
+    "missing_log_flags": 153,
+    "n": 84,
+    "no_generation_flags": 810,
+    "pairs": {
+      "first_tied": 18,
+      "reversed": 224,
+      "same": 3244
+    },
+    "partial_rosters": 7,
+    "reports_without_generation_lists": 59,
+    "roster": 300
+  },
+  "mbpp": {
+    "comparable": 3883,
+    "decreased": 89,
+    "increased": 0,
+    "mean_change_points": -11.291011,
+    "missing": 36,
+    "n": 89,
+    "pairs": {
+      "both_tied": 1,
+      "first_tied": 18,
+      "reversed": 125,
+      "same": 3758,
+      "second_tied": 14
+    },
+    "reversed_beyond_rounding": 124,
+    "unchanged": 0
+  },
+  "verified": {
+    "comparable": 9008,
+    "complete_rosters": 7,
+    "distinct_sets": 135,
+    "largest_repository": 231,
+    "leave_largest_out": {
+      "comparable": 8959,
+      "mean_change_points": -2.910841,
+      "n": 135,
+      "pairs": {
+        "both_tied": 3,
+        "first_tied": 34,
+        "reversed": 260,
+        "same": 8699,
+        "second_tied": 49
+      }
+    },
+    "mean_change_points": -1.952637,
+    "missing_log_flags": 216,
+    "n": 135,
+    "no_generation_flags": 1113,
+    "pairs": {
+      "first_tied": 37,
+      "reversed": 492,
+      "same": 8516
+    },
+    "partial_rosters": 6,
+    "reports_without_generation_lists": 122,
+    "roster": 500
+  }
+}

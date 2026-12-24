@@ -1,0 +1,32 @@
+{
+  "both": {
+    "graded": 23,
+    "inputs": 11481122,
+    "known": 21,
+    "outputs": 210759,
+    "seconds": 12917.087,
+    "slots": 24,
+    "with_checks": 21
+  },
+  "composer": {
+    "graded": 11,
+    "inputs": 7916191,
+    "known": 9,
+    "outputs": 165721,
+    "seconds": 10936.913,
+    "slots": 12,
+    "with_checks": 9
+  },
+  "net_serial_s": 12913.018,
+  "one_off_s": 4.069,
+  "retained_trial_savings_s": 0,
+  "sol": {
+    "graded": 12,
+    "inputs": 3564931,
+    "known": 12,
+    "outputs": 45038,
+    "seconds": 1980.174,
+    "slots": 12,
+    "with_checks": 12
+  }
+}

@@ -14,6 +14,8 @@ A [December 24 audit](live/robustness/README.md) found the same routing coordina
 
 An [offline analysis](offline/README.md) tests grading margins on 800 matched sets and measures gains across the saved live attempts. It gives [conditions for a strict improvement](offline/guarantees.md) and [sample sizes for detecting small wording effects](offline/power.md).
 
+A [fresh evaluation](extensions/README.md) compares eight rules on 1,040 inputs. It also checks ranking changes in the saved trials, EvalPlus and SWE-bench archives, and estimates how much execution time a feasibility check could have avoided in the original follow-up.
+
 ## Original study
 
 Agent benchmarks grade work with hidden tests, reference outputs and scorers. Information about that grade often reaches the agent during the run. This study sorts the ways it gets there into six channels, counts them in real task-building records, and compares how agents behave under different checker settings. A follow-up isolates the offer of a pass message.
