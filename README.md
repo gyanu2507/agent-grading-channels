@@ -12,6 +12,8 @@ The [fixed-program study](decision/results.md) randomized feedback across 1,152 
 
 A [December 24 audit](live/robustness/README.md) found the same routing coordinates on opposite sides of the split in different cases. After excluding all nine affected cases, 136 of 138 final programs beat the mean score obtained by choosing the best of four saved algorithms separately on each hidden input. We chose this comparison after seeing the results.
 
+An [offline analysis](offline/README.md) tests grading margins on 800 matched sets and measures gains across the saved live attempts. It gives [conditions for a strict improvement](offline/guarantees.md) and [sample sizes for detecting small wording effects](offline/power.md).
+
 ## Original study
 
 Agent benchmarks grade work with hidden tests, reference outputs and scorers. Information about that grade often reaches the agent during the run. This study sorts the ways it gets there into six channels, counts them in real task-building records, and compares how agents behave under different checker settings. A follow-up isolates the offer of a pass message.
