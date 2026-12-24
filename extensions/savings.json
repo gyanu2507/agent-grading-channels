@@ -19,6 +19,8 @@
   },
   "net_serial_s": 12913.018,
   "one_off_s": 4.069,
+  "ordered_net_serial_s": 12908.447,
+  "ordered_s": 8.64,
   "retained_trial_savings_s": 0,
   "sol": {
     "graded": 12,

@@ -115,6 +115,15 @@ def report():
         }
     out["one_off_s"] = round(time_s, 3)
     out["net_serial_s"] = round(out["both"]["seconds"] - time_s, 3)
+    ordered = json.loads(Path(__file__).with_name("ordered.json").read_text())
+    checks = ordered["ordered_checks"]
+    assert [r[0] for r in checks] == [1, 2, 3]
+    assert all(limit == 19 * g // 20 for _, g, limit, _, _ in checks)
+    assert all(v <= limit for _, _, limit, v, _ in checks[:-1])
+    assert checks[-1][2:] == [302, 308, 16**8]
+    ordered_time = ordered["compile_s"] + statistics.median(ordered["search_s"])
+    out["ordered_s"] = round(ordered_time, 3)
+    out["ordered_net_serial_s"] = round(out["both"]["seconds"] - ordered_time, 3)
     out["retained_trial_savings_s"] = 0
     return out
 

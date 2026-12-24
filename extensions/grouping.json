@@ -1,0 +1,158 @@
+{
+  "0": {
+    "assignment": {
+      "adaptive": 71.74334570088031,
+      "difference": -16.775184638162084,
+      "fixed": 88.5185303390424,
+      "partition_sd": 1.6493713550894218
+    },
+    "cover": {
+      "adaptive": 24.21045430212511,
+      "difference": 0.0,
+      "fixed": 24.21045430212511,
+      "partition_sd": 2.898191956474208
+    },
+    "pmed": {
+      "adaptive": 6.102564102564102,
+      "difference": 6.102564102564102,
+      "fixed": 0.0,
+      "partition_sd": 0.30338870682562136
+    },
+    "pooled": {
+      "adaptive": 102.05636410556953,
+      "difference": -10.67262053559798,
+      "fixed": 112.72898464116751,
+      "partition_sd": 3.3484305563936423
+    }
+  },
+  "1": {
+    "assignment": {
+      "adaptive": 69.46353286923414,
+      "difference": -19.05499746980826,
+      "fixed": 88.5185303390424,
+      "partition_sd": 1.7626954444458978
+    },
+    "cover": {
+      "adaptive": 22.0335817183135,
+      "difference": -2.176872583811613,
+      "fixed": 24.21045430212511,
+      "partition_sd": 2.892771357381485
+    },
+    "pmed": {
+      "adaptive": 7.2947441368494e-05,
+      "difference": 7.2947441368494e-05,
+      "fixed": 0.0,
+      "partition_sd": 0.008540615905149452
+    },
+    "pooled": {
+      "adaptive": 91.49718753498901,
+      "difference": -21.231797106178504,
+      "fixed": 112.72898464116751,
+      "partition_sd": 3.387520376038656
+    }
+  },
+  "2": {
+    "assignment": {
+      "adaptive": 65.07776734860435,
+      "difference": -23.440762990438042,
+      "fixed": 88.5185303390424,
+      "partition_sd": 1.924669600829076
+    },
+    "cover": {
+      "adaptive": 17.89444126162491,
+      "difference": -6.316013040500201,
+      "fixed": 24.21045430212511,
+      "partition_sd": 2.7232833028790426
+    },
+    "pmed": {
+      "adaptive": 0.0,
+      "difference": 0.0,
+      "fixed": 0.0,
+      "partition_sd": 0.0
+    },
+    "pooled": {
+      "adaptive": 82.97220861022927,
+      "difference": -29.756776030938244,
+      "fixed": 112.72898464116751,
+      "partition_sd": 3.334760114325368
+    }
+  },
+  "3": {
+    "assignment": {
+      "adaptive": 55.70184855788552,
+      "difference": -32.81668178115688,
+      "fixed": 88.5185303390424,
+      "partition_sd": 2.339142342091171
+    },
+    "cover": {
+      "adaptive": 14.402123669507471,
+      "difference": -9.80833063261764,
+      "fixed": 24.21045430212511,
+      "partition_sd": 2.7269794704794688
+    },
+    "pmed": {
+      "adaptive": 0.0,
+      "difference": 0.0,
+      "fixed": 0.0,
+      "partition_sd": 0.0
+    },
+    "pooled": {
+      "adaptive": 70.10397222739299,
+      "difference": -42.62501241377452,
+      "fixed": 112.72898464116751,
+      "partition_sd": 3.592771065484169
+    }
+  },
+  "4": {
+    "assignment": {
+      "adaptive": 49.1212195305255,
+      "difference": -39.3973108085169,
+      "fixed": 88.5185303390424,
+      "partition_sd": 2.5671382006780212
+    },
+    "cover": {
+      "adaptive": 12.393988142693866,
+      "difference": -11.816466159431245,
+      "fixed": 24.21045430212511,
+      "partition_sd": 2.772624021464534
+    },
+    "pmed": {
+      "adaptive": 0.0,
+      "difference": 0.0,
+      "fixed": 0.0,
+      "partition_sd": 0.0
+    },
+    "pooled": {
+      "adaptive": 61.515207673219365,
+      "difference": -51.21377696794815,
+      "fixed": 112.72898464116751,
+      "partition_sd": 3.7785767831000276
+    }
+  },
+  "5": {
+    "assignment": {
+      "adaptive": 41.16516202392453,
+      "difference": -47.353368315117876,
+      "fixed": 88.5185303390424,
+      "partition_sd": 2.791226085204985
+    },
+    "cover": {
+      "adaptive": 10.616372986561622,
+      "difference": -13.59408131556349,
+      "fixed": 24.21045430212511,
+      "partition_sd": 2.7203834106376616
+    },
+    "pmed": {
+      "adaptive": 0.0,
+      "difference": 0.0,
+      "fixed": 0.0,
+      "partition_sd": 0.0
+    },
+    "pooled": {
+      "adaptive": 51.78153501048615,
+      "difference": -60.94744963068136,
+      "fixed": 112.72898464116751,
+      "partition_sd": 3.8976183701847136
+    }
+  }
+}

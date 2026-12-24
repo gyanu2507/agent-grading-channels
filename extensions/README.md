@@ -34,6 +34,8 @@ The calibration and challenger procedures differ by task. For facility location,
 
 Counts keep every input. The last rule abstains when the certified margin falls below one point. Relative means a score at least 1.05b. Half-gap and capped targets both permit greedy at an optimum. The five-point rule and the adaptive rule each have drawbacks. In assignments, for example, the adaptive rule certifies fewer targets than the number attainable under five points. In consecutive five-input sets, only 71 of 100 assignment sets had five adaptive offers versus 88 sets with attainable fixed targets. Vertex cover gave 25 versus 28 and facility location gave six of eight versus zero. We used individual margins for these sets, requiring all five to pass. The order of the 40 public files is fixed. These counts do not estimate prevalence on an arbitrary benchmark.
 
+The [paired comparison](grouping.md) found 65 inputs covered only by the adaptive rule and 47 covered only by the fixed rule. Requiring all five reversed the difference. The adaptive rule covered 102 of 208 sets and the fixed rule covered 116. The same direction held in expectation under random grouping within each family. All 36 added challenger passes came from facility location.
+
 [Every cost](fresh.csv) · [All eight rule comparisons](rules.json) · [Independent verification of saved decisions](test_followup.py)
 
 ## Does changing the scoring rule change system order?
@@ -69,6 +71,17 @@ On the [pinned EvalPlus leaderboard](https://github.com/evalplus/evalplus.github
 
 For SWE-bench we counted distinct resolved IDs over 500 or 300 tasks. We compared that fraction with the mean of the 12 repository-specific fractions. We reconstructed each roster by taking the union of generated and missing-generation IDs in reports containing both. Seven Verified and 18 Lite reports independently contained the complete respective roster. All resolved IDs were unique within a report and belonged to that roster. We retained all reports, including those with missing logs, and kept the full denominator. The largest repository contributed 231/500 and 114/300 issues. Removing it instead of reweighting yielded 260 and 126 reversals versus the original order. These are sensitivity checks. Equal weighting changes the question the score answers. The archived results do not establish a grader defect.
 
+We checked [the size of each reversal](reversals.json) after seeing the counts. We kept pairs only when the gap reached the indicated number of percentage points under both scoring methods. For Verified, 121 pairs reversed by at least two points each way. Twelve reversed by at least five. Neither original co-leader remained first when repositories received equal weight. The leader also changed on Lite. The leaders on both EvalPlus comparisons stayed the same, including the tie on HumanEval.
+
+| Comparison | At least one point | At least two | At least five | Reversal share after removing one entry |
+| --- | ---: | ---: | ---: | ---: |
+| HumanEval | 52 | 8 | 0 | 1.39% to 1.51% |
+| MBPP | 45 | 14 | 0 | 2.90% to 3.29% |
+| Verified | 256 | 121 | 12 | 5.22% to 5.54% |
+| Lite | 127 | 48 | 1 | 6.03% to 6.62% |
+
+The final column removes each entry in turn and recomputes the fraction among all remaining untied pairs, with no minimum difference. These ranges measure dependence on individual entries. Pairs share entries, and related submissions may share code or model families. We treat these comparisons as descriptions of the archive. The top and top-ten counts in the file include ties at the boundary and give the original size, revised size and intersection.
+
 [Source hashes](hashes.json) · [Paired fractions](published.json) · [Missingness, tie counts and sensitivity](native.json)
 
 ## What could an early check save?
@@ -79,14 +92,16 @@ In the 192-slot randomized follow-up, the 24 fitting attempts used 12,917 summed
 
 We recovered positive usage counts for 21 attempts, totaling 11,481,122 reported input and 210,759 output tokens. Three attempts had unavailable or zero counts. We did not impute them or price usage. Input counts can include cached tokens. We did not count other studies that had purposes beyond assignment.
 
-[Timing and usage](profile.json) · [Accounting](savings.json)
+We also [searched in input order](preflight.py) without selecting the failing input in advance. Inputs 1 and 2 admitted costs of 278 and 452 against limits of 286 and 452. Input 3 required exhaustive search. We stopped there because one failure suffices. Three runs took 7.84, 7.03 and 7.03 seconds while other local searches were active. Adding 1.61 seconds of compilation to the median gives 8.64 seconds. That leaves at most 12,908 summed seconds under the same hypothetical cancellation. Neither profile measures resources saved in practice. Run `python3 -B -m extensions.preflight` to repeat the ordered search without private logs.
+
+[Ordered timings](ordered.json) · [Timing and usage](profile.json) · [Accounting](savings.json)
 
 ## Reproduction
 
-Run from the project root with Python 3.12 and assertions enabled. The four result checks use released files without credentials. Only the optional fresh calculation uses NumPy and SciPy. The tests use pytest. Profile reconstruction also requires private usage logs, a C++17 compiler and this project's fitting verifier. Timing varies by machine.
+Run from the project root with Python 3.12 and assertions enabled. The seven result checks use released files without credentials. Only the optional fresh calculation uses NumPy and SciPy. The tests use pytest and a C++17 compiler. Profile reconstruction also requires private usage logs, a C++17 compiler and this project's fitting verifier. Timing varies by machine.
 
 ```sh
-for name in rules rank native savings; do
+for name in rules transitions grouping rank native reversals savings; do
   python3 -B -m "extensions.$name" | cmp - "extensions/$name.json" || exit 1
 done
 python3 -B -m pytest -q -p no:cacheprovider extensions
