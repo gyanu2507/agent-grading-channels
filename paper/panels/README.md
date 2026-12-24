@@ -1,5 +1,7 @@
 # Can an optimal solver earn a pass?
 
+December 24 follow-up. The [compression proofs](../../extensions/proofs/README.md) resolved all three open sets as blocked under optimal references. The original counts and planned comparison below record what was known at the time. The conservative test already counted those sets as blocked.
+
 Signal fitting had 32 blocked sets out of 100 in the matched extension. An [earlier sample](../feasibility/README.md) had 37 out of 100. We verified that 697 of 700 sets from the other seven generators admitted a pass. Three compression sets remain unresolved.
 
 | Task | Original visible passes | Margin in points | Hidden passes | Feasible sets | Blocked | Unresolved |

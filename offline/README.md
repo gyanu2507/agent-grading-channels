@@ -1,5 +1,7 @@
 # How much improvement can a grader require?
 
+December 24 follow-up. [Three compression proofs](../extensions/proofs/README.md) bring the five-point count to 35 blocked sets and 765 feasible sets under optimal references. The original sensitivity tables below predate those proofs. The [revised compression counts](../extensions/proofs/panels.json) keep the new evidence separate.
+
 Under the original five-point rule, 32 of the 800 matched sets were provably impossible. All 32 came from signal fitting. Lowering the margin to one point left nine impossible sets. Eight remained impossible even when the grader required only a strict gain. In each of those eight, greedy already attained the minimum on at least one input.
 
 These calculations used saved costs and grades. We chose the analyses after seeing the original results. They change no outcomes or protocols. The [proofs](guarantees.md) give two ways to require real improvement and the [power analysis](power.md) concerns a different question, whether the words ALL PASS change behavior.

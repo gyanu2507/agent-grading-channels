@@ -1,0 +1,20 @@
+{
+  "7400343": {
+    "leaves": 1123,
+    "limit": 112072,
+    "lower_bound": 112073,
+    "minimum_millibytes": 112072571
+  },
+  "7400401": {
+    "leaves": 411,
+    "limit": 106999,
+    "lower_bound": 107000,
+    "minimum_millibytes": 107000000
+  },
+  "7400497": {
+    "leaves": 32416,
+    "limit": 117479,
+    "lower_bound": 117480,
+    "minimum_millibytes": 117479400
+  }
+}

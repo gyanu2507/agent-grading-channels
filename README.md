@@ -16,6 +16,8 @@ An [offline analysis](offline/README.md) tests grading margins on 800 matched se
 
 A [fresh evaluation](extensions/README.md) compares eight rules on 1,040 inputs. It also checks ranking changes in the saved trials, EvalPlus and SWE-bench archives, and estimates how much execution time a feasibility check could have avoided in the original follow-up.
 
+The [compression proofs](extensions/proofs/README.md) resolve the last three sets. With optimal references, the five-point target blocked 32 of 100 signal fitting sets and three of 100 compression sets. Each of the other six tasks admitted a pass in all 100 sets.
+
 ## Original study
 
 Agent benchmarks grade work with hidden tests, reference outputs and scorers. Information about that grade often reaches the agent during the run. This study sorts the ways it gets there into six channels, counts them in real task-building records, and compares how agents behave under different checker settings. A follow-up isolates the offer of a pass message.

@@ -1,5 +1,7 @@
 # Bounds on three compression inputs
 
+December 24 follow-up. [New certificates and a verifier](../../extensions/proofs/README.md) now rule out all three targets under optimal references. This page preserves the earlier intervals and the derivation used in both checks.
+
 These cases remain open. Each row gives the minimum cost interval supported by the lower bound and a validated candidate. The threshold column gives the largest cost that certifies a pass is possible with an optimal reference. A lower bound above that threshold would prove impossibility. A valid solution at or below it would prove feasibility.
 
 | Seed | Greedy bytes | Lower bound | Threshold | Candidate bytes |

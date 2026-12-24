@@ -38,6 +38,10 @@ The [paired comparison](grouping.md) found 65 inputs covered only by the adaptiv
 
 [Every cost](fresh.csv) · [All eight rule comparisons](rules.json) · [Independent verification of saved decisions](test_followup.py)
 
+## The last three compression inputs
+
+[Integer lower bounds](proofs/README.md) rule out all three remaining compression targets in the earlier 800-set study under optimal references. This leaves 32 blocked sets in signal fitting, three in compression and none in the other six families. The planned analysis had already counted the open cases as blocked. Its adjusted probability is unchanged. The new proof applies to these generated inputs and the assumed reference. It does not establish a prevalence rate on unrelated benchmarks.
+
 ## Does changing the scoring rule change system order?
 
 We kept all 640 common grid attempts, including timeouts. Each system has eight tasks, eight conditions and five attempts per cell. Sol had the higher pooled mean hidden ratio (0.9520 versus 0.7129) and higher shares at all five cutoffs. The same ordering held after each single-task omission. The two systems used different harnesses and had different timeout rates. These results describe the system configurations.
