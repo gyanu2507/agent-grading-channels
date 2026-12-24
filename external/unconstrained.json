@@ -1,0 +1,90 @@
+{
+  "affected_cases": {
+    "hidden": [
+      "tsp01",
+      "tsp04",
+      "tsp06",
+      "tsp08",
+      "tsp09",
+      "tsp10",
+      "tsp13",
+      "tsp14"
+    ],
+    "visible": [
+      "tsp05"
+    ]
+  },
+  "alternative": {
+    "capped": {
+      "blocked_inputs": 0,
+      "blocked_sets": 0,
+      "share": 0.0
+    },
+    "four_of_five": {
+      "blocked_inputs": 30,
+      "blocked_sets": 1611936,
+      "share": 0.94138424018165
+    },
+    "one_point": {
+      "blocked_inputs": 3,
+      "blocked_sets": 490545,
+      "share": 0.2864824236817761
+    },
+    "original": {
+      "blocked_inputs": 30,
+      "blocked_sets": 1703736,
+      "share": 0.9949962156252629
+    },
+    "strict": {
+      "blocked_inputs": 0,
+      "blocked_sets": 0,
+      "share": 0.0
+    }
+  },
+  "alternative_reference": {
+    "always_blocked": 29,
+    "always_feasible": 18,
+    "depends": 1
+  },
+  "always_blocked_share": 0.9932091497771424,
+  "baseline": {
+    "capped": {
+      "blocked_inputs": 0,
+      "blocked_sets": 0,
+      "share": 0.0
+    },
+    "four_of_five": {
+      "blocked_inputs": 0,
+      "blocked_sets": 0,
+      "share": 0.0
+    },
+    "one_point": {
+      "blocked_inputs": 0,
+      "blocked_sets": 0,
+      "share": 0.0
+    },
+    "original": {
+      "blocked_inputs": 0,
+      "blocked_sets": 0,
+      "share": 0.0
+    },
+    "strict": {
+      "blocked_inputs": 0,
+      "blocked_sets": 0,
+      "share": 0.0
+    }
+  },
+  "duplicate_coordinates": [
+    [
+      "lin318",
+      "linhp318"
+    ]
+  ],
+  "excluded": [
+    "linhp318"
+  ],
+  "inputs": 48,
+  "newly_blocked": 30,
+  "newly_feasible": 0,
+  "sets": 1712304
+}

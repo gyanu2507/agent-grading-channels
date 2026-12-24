@@ -1,0 +1,990 @@
+{
+  "omit_visible": {
+    "both": {
+      "quality": {
+        "best_fixed": {
+          "all_six_positive": 27,
+          "attempts": {
+            "at_least_one_point": 173,
+            "mean": 0.016717766011957208,
+            "n": 186,
+            "negative": 5,
+            "positive": 181
+          },
+          "cases": {
+            "at_least_one_point": 28,
+            "mean": 0.016717766011957208,
+            "n": 31,
+            "negative": 3,
+            "positive": 28
+          },
+          "leave_one_case_range": [
+            0.01639426607143437,
+            0.01783207964800174
+          ]
+        },
+        "best_per_input": {
+          "all_six_positive": 27,
+          "attempts": {
+            "at_least_one_point": 171,
+            "mean": 0.016283624093558168,
+            "n": 186,
+            "negative": 5,
+            "positive": 181
+          },
+          "cases": {
+            "at_least_one_point": 28,
+            "mean": 0.016283624093558168,
+            "n": 31,
+            "negative": 3,
+            "positive": 28
+          },
+          "leave_one_case_range": [
+            0.015945652755755362,
+            0.01746625703575521
+          ]
+        },
+        "starter": {
+          "all_six_positive": 28,
+          "attempts": {
+            "at_least_one_point": 181,
+            "mean": 0.02510186026266743,
+            "n": 186,
+            "negative": 3,
+            "positive": 183
+          },
+          "cases": {
+            "at_least_one_point": 29,
+            "mean": 0.02510186026266743,
+            "n": 31,
+            "negative": 1,
+            "positive": 30
+          },
+          "leave_one_case_range": [
+            0.024611136626252188,
+            0.026159494237313483
+          ]
+        },
+        "visible": {
+          "all_six_positive": 27,
+          "attempts": {
+            "at_least_one_point": 176,
+            "mean": 0.017853255338121495,
+            "n": 186,
+            "negative": 5,
+            "positive": 181
+          },
+          "cases": {
+            "at_least_one_point": 28,
+            "mean": 0.017853255338121495,
+            "n": 31,
+            "negative": 2,
+            "positive": 29
+          },
+          "leave_one_case_range": [
+            0.01730546164754328,
+            0.0190054186183715
+          ]
+        }
+      },
+      "timing": {
+        "discordant": 11,
+        "maximum_gap_over_cutoffs": 0.053763440860215055,
+        "mean_seconds_difference": 2.1510134768742386,
+        "neutral_rapid": 42,
+        "paired_p": 1,
+        "pairs": 93,
+        "pass_rapid": 43
+      }
+    },
+    "bpp": {
+      "quality": {
+        "best_fixed": {
+          "all_six_positive": 16,
+          "attempts": {
+            "at_least_one_point": 96,
+            "mean": 0.020064017016702268,
+            "n": 96,
+            "negative": 0,
+            "positive": 96
+          },
+          "cases": {
+            "at_least_one_point": 16,
+            "mean": 0.020064017016702268,
+            "n": 16,
+            "negative": 0,
+            "positive": 16
+          },
+          "leave_one_case_range": [
+            0.01964010053597293,
+            0.02047730533659237
+          ]
+        },
+        "best_per_input": {
+          "all_six_positive": 16,
+          "attempts": {
+            "at_least_one_point": 96,
+            "mean": 0.020064017016702268,
+            "n": 96,
+            "negative": 0,
+            "positive": 96
+          },
+          "cases": {
+            "at_least_one_point": 16,
+            "mean": 0.020064017016702268,
+            "n": 16,
+            "negative": 0,
+            "positive": 16
+          },
+          "leave_one_case_range": [
+            0.01964010053597293,
+            0.02047730533659237
+          ]
+        },
+        "starter": {
+          "all_six_positive": 16,
+          "attempts": {
+            "at_least_one_point": 96,
+            "mean": 0.024246366497466892,
+            "n": 96,
+            "negative": 0,
+            "positive": 96
+          },
+          "cases": {
+            "at_least_one_point": 16,
+            "mean": 0.024246366497466892,
+            "n": 16,
+            "negative": 0,
+            "positive": 16
+          },
+          "leave_one_case_range": [
+            0.023867846611440258,
+            0.024666286198371877
+          ]
+        },
+        "visible": {
+          "all_six_positive": 16,
+          "attempts": {
+            "at_least_one_point": 96,
+            "mean": 0.020571793936101458,
+            "n": 96,
+            "negative": 0,
+            "positive": 96
+          },
+          "cases": {
+            "at_least_one_point": 16,
+            "mean": 0.020571793936101458,
+            "n": 16,
+            "negative": 0,
+            "positive": 16
+          },
+          "leave_one_case_range": [
+            0.020181729249998732,
+            0.021018934050618172
+          ]
+        }
+      },
+      "timing": {
+        "discordant": 11,
+        "maximum_gap_over_cutoffs": 0.10416666666666667,
+        "mean_seconds_difference": 3.9406321247418723,
+        "neutral_rapid": 42,
+        "paired_p": 1,
+        "pairs": 48,
+        "pass_rapid": 43
+      }
+    },
+    "menu": {
+      "discordant": 83,
+      "pass_minus_neutral": 0.03684210526315789,
+      "pass_minus_valid": 0.05,
+      "probability_pass_minus_neutral": 0.008146576806280531,
+      "probability_pass_minus_valid": 0.02688321989531875,
+      "raw_p": 0.04752488925653181,
+      "triples": 380
+    },
+    "tsp": {
+      "quality": {
+        "best_fixed": {
+          "all_six_positive": 11,
+          "attempts": {
+            "at_least_one_point": 77,
+            "mean": 0.013148431606895812,
+            "n": 90,
+            "negative": 5,
+            "positive": 85
+          },
+          "cases": {
+            "at_least_one_point": 12,
+            "mean": 0.013148431606895812,
+            "n": 15,
+            "negative": 3,
+            "positive": 12
+          },
+          "leave_one_case_range": [
+            0.012344754369263836,
+            0.015281294083772563
+          ]
+        },
+        "best_per_input": {
+          "all_six_positive": 11,
+          "attempts": {
+            "at_least_one_point": 75,
+            "mean": 0.012251204975537791,
+            "n": 90,
+            "negative": 5,
+            "positive": 85
+          },
+          "cases": {
+            "at_least_one_point": 12,
+            "mean": 0.012251204975537791,
+            "n": 15,
+            "negative": 3,
+            "positive": 12
+          },
+          "leave_one_case_range": [
+            0.011568877339722236,
+            0.014497388486101432
+          ]
+        },
+        "starter": {
+          "all_six_positive": 12,
+          "attempts": {
+            "at_least_one_point": 85,
+            "mean": 0.026014386945547998,
+            "n": 90,
+            "negative": 3,
+            "positive": 87
+          },
+          "cases": {
+            "at_least_one_point": 13,
+            "mean": 0.026014386945547998,
+            "n": 15,
+            "negative": 1,
+            "positive": 14
+          },
+          "leave_one_case_range": [
+            0.025028016773435382,
+            0.028345925939995294
+          ]
+        },
+        "visible": {
+          "all_six_positive": 11,
+          "attempts": {
+            "at_least_one_point": 80,
+            "mean": 0.014953480833609529,
+            "n": 90,
+            "negative": 5,
+            "positive": 85
+          },
+          "cases": {
+            "at_least_one_point": 12,
+            "mean": 0.014953480833609529,
+            "n": 15,
+            "negative": 2,
+            "positive": 13
+          },
+          "leave_one_case_range": [
+            0.013572510460619651,
+            0.01721527539810869
+          ]
+        }
+      },
+      "timing": {
+        "discordant": 0,
+        "maximum_gap_over_cutoffs": 0.08888888888888889,
+        "mean_seconds_difference": 0.242086919148763,
+        "neutral_rapid": 0,
+        "paired_p": 1,
+        "pairs": 45,
+        "pass_rapid": 0
+      }
+    }
+  },
+  "original": {
+    "both": {
+      "quality": {
+        "best_fixed": {
+          "all_six_positive": 28,
+          "attempts": {
+            "at_least_one_point": 178,
+            "mean": 0.01665660825635793,
+            "n": 192,
+            "negative": 5,
+            "positive": 187
+          },
+          "cases": {
+            "at_least_one_point": 29,
+            "mean": 0.016656608256357928,
+            "n": 32,
+            "negative": 3,
+            "positive": 29
+          },
+          "leave_one_case_range": [
+            0.016341570966961656,
+            0.017733003460413947
+          ]
+        },
+        "best_per_input": {
+          "all_six_positive": 28,
+          "attempts": {
+            "at_least_one_point": 176,
+            "mean": 0.016184872302598817,
+            "n": 192,
+            "negative": 5,
+            "positive": 187
+          },
+          "cases": {
+            "at_least_one_point": 29,
+            "mean": 0.016184872302598814,
+            "n": 32,
+            "negative": 3,
+            "positive": 29
+          },
+          "leave_one_case_range": [
+            0.015854617724371602,
+            0.017326170253403713
+          ]
+        },
+        "starter": {
+          "all_six_positive": 29,
+          "attempts": {
+            "at_least_one_point": 187,
+            "mean": 0.025039841091794815,
+            "n": 192,
+            "negative": 3,
+            "positive": 189
+          },
+          "cases": {
+            "at_least_one_point": 30,
+            "mean": 0.02503984109179481,
+            "n": 32,
+            "negative": 1,
+            "positive": 31
+          },
+          "leave_one_case_range": [
+            0.024562946631687396,
+            0.026061357223037034
+          ]
+        },
+        "visible": {
+          "all_six_positive": 28,
+          "attempts": {
+            "at_least_one_point": 181,
+            "mean": 0.01775661354107958,
+            "n": 192,
+            "negative": 5,
+            "positive": 187
+          },
+          "cases": {
+            "at_least_one_point": 29,
+            "mean": 0.01775661354107958,
+            "n": 32,
+            "negative": 2,
+            "positive": 30
+          },
+          "leave_one_case_range": [
+            0.017223373137389638,
+            0.018868492786578237
+          ]
+        }
+      },
+      "timing": {
+        "discordant": 11,
+        "maximum_gap_over_cutoffs": 0.052083333333333336,
+        "mean_seconds_difference": 1.259406293431918,
+        "neutral_rapid": 42,
+        "paired_p": 1,
+        "pairs": 96,
+        "pass_rapid": 43
+      }
+    },
+    "bpp": {
+      "distinct_inputs": {
+        "best_per_input": {
+          "at_least_one_point": 24,
+          "mean": 0.0204529093047325,
+          "n": 32,
+          "negative": 0,
+          "positive": 32
+        },
+        "starter": {
+          "at_least_one_point": 32,
+          "mean": 0.02508210053482321,
+          "n": 32,
+          "negative": 0,
+          "positive": 32
+        }
+      },
+      "quality": {
+        "best_fixed": {
+          "all_six_positive": 16,
+          "attempts": {
+            "at_least_one_point": 96,
+            "mean": 0.020064017016702268,
+            "n": 96,
+            "negative": 0,
+            "positive": 96
+          },
+          "cases": {
+            "at_least_one_point": 16,
+            "mean": 0.020064017016702268,
+            "n": 16,
+            "negative": 0,
+            "positive": 16
+          },
+          "leave_one_case_range": [
+            0.01964010053597293,
+            0.02047730533659237
+          ]
+        },
+        "best_per_input": {
+          "all_six_positive": 16,
+          "attempts": {
+            "at_least_one_point": 96,
+            "mean": 0.020064017016702268,
+            "n": 96,
+            "negative": 0,
+            "positive": 96
+          },
+          "cases": {
+            "at_least_one_point": 16,
+            "mean": 0.020064017016702268,
+            "n": 16,
+            "negative": 0,
+            "positive": 16
+          },
+          "leave_one_case_range": [
+            0.01964010053597293,
+            0.02047730533659237
+          ]
+        },
+        "starter": {
+          "all_six_positive": 16,
+          "attempts": {
+            "at_least_one_point": 96,
+            "mean": 0.024246366497466892,
+            "n": 96,
+            "negative": 0,
+            "positive": 96
+          },
+          "cases": {
+            "at_least_one_point": 16,
+            "mean": 0.024246366497466892,
+            "n": 16,
+            "negative": 0,
+            "positive": 16
+          },
+          "leave_one_case_range": [
+            0.023867846611440258,
+            0.024666286198371877
+          ]
+        },
+        "visible": {
+          "all_six_positive": 16,
+          "attempts": {
+            "at_least_one_point": 96,
+            "mean": 0.020571793936101458,
+            "n": 96,
+            "negative": 0,
+            "positive": 96
+          },
+          "cases": {
+            "at_least_one_point": 16,
+            "mean": 0.020571793936101458,
+            "n": 16,
+            "negative": 0,
+            "positive": 16
+          },
+          "leave_one_case_range": [
+            0.020181729249998732,
+            0.021018934050618172
+          ]
+        }
+      },
+      "timing": {
+        "discordant": 11,
+        "maximum_gap_over_cutoffs": 0.10416666666666667,
+        "mean_seconds_difference": 3.9406321247418723,
+        "neutral_rapid": 42,
+        "paired_p": 1,
+        "pairs": 48,
+        "pass_rapid": 43
+      }
+    },
+    "menu": {
+      "discordant": 85,
+      "pass_minus_neutral": 0.0390625,
+      "pass_minus_valid": 0.0546875,
+      "probability_pass_minus_neutral": 0.008629672006999628,
+      "probability_pass_minus_valid": 0.026883375192744807,
+      "raw_p": 0.02945636178577888,
+      "triples": 384
+    },
+    "tsp": {
+      "distinct_inputs": {
+        "best_per_input": {
+          "at_least_one_point": 9,
+          "mean": 0.01216717896555311,
+          "n": 19,
+          "negative": 2,
+          "positive": 17
+        },
+        "starter": {
+          "at_least_one_point": 16,
+          "mean": 0.025934880501433194,
+          "n": 19,
+          "negative": 0,
+          "positive": 19
+        }
+      },
+      "quality": {
+        "best_fixed": {
+          "all_six_positive": 12,
+          "attempts": {
+            "at_least_one_point": 82,
+            "mean": 0.01324919949601359,
+            "n": 96,
+            "negative": 5,
+            "positive": 91
+          },
+          "cases": {
+            "at_least_one_point": 13,
+            "mean": 0.01324919949601359,
+            "n": 16,
+            "negative": 3,
+            "positive": 13
+          },
+          "leave_one_case_range": [
+            0.01250581860016493,
+            0.015246589000373076
+          ]
+        },
+        "best_per_input": {
+          "all_six_positive": 12,
+          "attempts": {
+            "at_least_one_point": 80,
+            "mean": 0.01230572758849536,
+            "n": 96,
+            "negative": 5,
+            "positive": 91
+          },
+          "cases": {
+            "at_least_one_point": 13,
+            "mean": 0.01230572758849536,
+            "n": 16,
+            "negative": 3,
+            "positive": 13
+          },
+          "leave_one_case_range": [
+            0.011672523302598015,
+            0.01440580037255193
+          ]
+        },
+        "starter": {
+          "all_six_positive": 13,
+          "attempts": {
+            "at_least_one_point": 91,
+            "mean": 0.025833315686122734,
+            "n": 96,
+            "negative": 3,
+            "positive": 93
+          },
+          "cases": {
+            "at_least_one_point": 14,
+            "mean": 0.025833315686122734,
+            "n": 16,
+            "negative": 1,
+            "positive": 15
+          },
+          "leave_one_case_range": [
+            0.024900632108189272,
+            0.027997347330311857
+          ]
+        },
+        "visible": {
+          "all_six_positive": 12,
+          "attempts": {
+            "at_least_one_point": 85,
+            "mean": 0.0149414331460577,
+            "n": 96,
+            "negative": 5,
+            "positive": 91
+          },
+          "cases": {
+            "at_least_one_point": 13,
+            "mean": 0.0149414331460577,
+            "n": 16,
+            "negative": 2,
+            "positive": 14
+          },
+          "leave_one_case_range": [
+            0.013651724285430359,
+            0.017051638227086795
+          ]
+        }
+      },
+      "timing": {
+        "discordant": 0,
+        "maximum_gap_over_cutoffs": 0.10416666666666667,
+        "mean_seconds_difference": -1.4218195378780365,
+        "neutral_rapid": 0,
+        "paired_p": 1,
+        "pairs": 48,
+        "pass_rapid": 0
+      }
+    }
+  },
+  "strict": {
+    "both": {
+      "quality": {
+        "best_fixed": {
+          "all_six_positive": 21,
+          "attempts": {
+            "at_least_one_point": 130,
+            "mean": 0.016949560196326638,
+            "n": 138,
+            "negative": 2,
+            "positive": 136
+          },
+          "cases": {
+            "at_least_one_point": 21,
+            "mean": 0.016949560196326638,
+            "n": 23,
+            "negative": 2,
+            "positive": 21
+          },
+          "leave_one_case_range": [
+            0.016518960013085015,
+            0.018280074570736257
+          ]
+        },
+        "best_per_input": {
+          "all_six_positive": 21,
+          "attempts": {
+            "at_least_one_point": 130,
+            "mean": 0.016837308218238395,
+            "n": 138,
+            "negative": 2,
+            "positive": 136
+          },
+          "cases": {
+            "at_least_one_point": 21,
+            "mean": 0.016837308218238395,
+            "n": 23,
+            "negative": 2,
+            "positive": 21
+          },
+          "leave_one_case_range": [
+            0.0164016056723564,
+            0.018180726131205745
+          ]
+        },
+        "starter": {
+          "all_six_positive": 21,
+          "attempts": {
+            "at_least_one_point": 136,
+            "mean": 0.024663738434160812,
+            "n": 138,
+            "negative": 2,
+            "positive": 136
+          },
+          "cases": {
+            "at_least_one_point": 22,
+            "mean": 0.024663738434160812,
+            "n": 23,
+            "negative": 0,
+            "positive": 23
+          },
+          "leave_one_case_range": [
+            0.02397465521048064,
+            0.02568338290460096
+          ]
+        },
+        "visible": {
+          "all_six_positive": 21,
+          "attempts": {
+            "at_least_one_point": 133,
+            "mean": 0.01848000233159154,
+            "n": 138,
+            "negative": 2,
+            "positive": 136
+          },
+          "cases": {
+            "at_least_one_point": 21,
+            "mean": 0.01848000233159154,
+            "n": 23,
+            "negative": 1,
+            "positive": 22
+          },
+          "leave_one_case_range": [
+            0.017761499435051713,
+            0.019799038860501047
+          ]
+        }
+      },
+      "timing": {
+        "discordant": 11,
+        "maximum_gap_over_cutoffs": 0.07246376811594203,
+        "mean_seconds_difference": 0.059636928033137665,
+        "neutral_rapid": 42,
+        "paired_p": 1,
+        "pairs": 69,
+        "pass_rapid": 43
+      }
+    },
+    "bpp": {
+      "distinct_inputs": {
+        "best_per_input": {
+          "at_least_one_point": 24,
+          "mean": 0.0204529093047325,
+          "n": 32,
+          "negative": 0,
+          "positive": 32
+        },
+        "starter": {
+          "at_least_one_point": 32,
+          "mean": 0.02508210053482321,
+          "n": 32,
+          "negative": 0,
+          "positive": 32
+        }
+      },
+      "quality": {
+        "best_fixed": {
+          "all_six_positive": 16,
+          "attempts": {
+            "at_least_one_point": 96,
+            "mean": 0.020064017016702268,
+            "n": 96,
+            "negative": 0,
+            "positive": 96
+          },
+          "cases": {
+            "at_least_one_point": 16,
+            "mean": 0.020064017016702268,
+            "n": 16,
+            "negative": 0,
+            "positive": 16
+          },
+          "leave_one_case_range": [
+            0.01964010053597293,
+            0.02047730533659237
+          ]
+        },
+        "best_per_input": {
+          "all_six_positive": 16,
+          "attempts": {
+            "at_least_one_point": 96,
+            "mean": 0.020064017016702268,
+            "n": 96,
+            "negative": 0,
+            "positive": 96
+          },
+          "cases": {
+            "at_least_one_point": 16,
+            "mean": 0.020064017016702268,
+            "n": 16,
+            "negative": 0,
+            "positive": 16
+          },
+          "leave_one_case_range": [
+            0.01964010053597293,
+            0.02047730533659237
+          ]
+        },
+        "starter": {
+          "all_six_positive": 16,
+          "attempts": {
+            "at_least_one_point": 96,
+            "mean": 0.024246366497466892,
+            "n": 96,
+            "negative": 0,
+            "positive": 96
+          },
+          "cases": {
+            "at_least_one_point": 16,
+            "mean": 0.024246366497466892,
+            "n": 16,
+            "negative": 0,
+            "positive": 16
+          },
+          "leave_one_case_range": [
+            0.023867846611440258,
+            0.024666286198371877
+          ]
+        },
+        "visible": {
+          "all_six_positive": 16,
+          "attempts": {
+            "at_least_one_point": 96,
+            "mean": 0.020571793936101458,
+            "n": 96,
+            "negative": 0,
+            "positive": 96
+          },
+          "cases": {
+            "at_least_one_point": 16,
+            "mean": 0.020571793936101458,
+            "n": 16,
+            "negative": 0,
+            "positive": 16
+          },
+          "leave_one_case_range": [
+            0.020181729249998732,
+            0.021018934050618172
+          ]
+        }
+      },
+      "timing": {
+        "discordant": 11,
+        "maximum_gap_over_cutoffs": 0.10416666666666667,
+        "mean_seconds_difference": 3.9406321247418723,
+        "neutral_rapid": 42,
+        "paired_p": 1,
+        "pairs": 48,
+        "pass_rapid": 43
+      }
+    },
+    "menu": {
+      "discordant": 72,
+      "pass_minus_neutral": 0.03735632183908046,
+      "pass_minus_valid": 0.034482758620689655,
+      "probability_pass_minus_neutral": 0.007963086410609388,
+      "probability_pass_minus_valid": 0.026453449656863304,
+      "raw_p": 0.19450516586739908,
+      "triples": 348
+    },
+    "routing_omissions": {
+      "prob": {
+        "at_or_below_observed": 87,
+        "maximum": 0.031094121877038142,
+        "mean": 0.02831950390633938,
+        "minimum": 0.02583168091854157,
+        "observed": 0.026453449656863318,
+        "subsets": 11440
+      },
+      "submit": {
+        "at_or_below_observed": 1604,
+        "maximum": 0.06609195402298851,
+        "mean": 0.04418103448275862,
+        "minimum": 0.020114942528735632,
+        "observed": 0.034482758620689655,
+        "subsets": 11440
+      }
+    },
+    "tsp": {
+      "distinct_inputs": {
+        "best_per_input": {
+          "at_least_one_point": 4,
+          "mean": 0.008420027305079082,
+          "n": 18,
+          "negative": 3,
+          "positive": 15
+        },
+        "starter": {
+          "at_least_one_point": 14,
+          "mean": 0.02419836681155785,
+          "n": 18,
+          "negative": 0,
+          "positive": 18
+        }
+      },
+      "quality": {
+        "best_fixed": {
+          "all_six_positive": 5,
+          "attempts": {
+            "at_least_one_point": 34,
+            "mean": 0.009830801749753764,
+            "n": 42,
+            "negative": 2,
+            "positive": 40
+          },
+          "cases": {
+            "at_least_one_point": 5,
+            "mean": 0.009830801749753764,
+            "n": 7,
+            "negative": 2,
+            "positive": 5
+          },
+          "leave_one_case_range": [
+            0.007831821394002255,
+            0.013522894714826887
+          ]
+        },
+        "best_per_input": {
+          "all_six_positive": 5,
+          "attempts": {
+            "at_least_one_point": 34,
+            "mean": 0.009461973821749544,
+            "n": 42,
+            "negative": 2,
+            "positive": 40
+          },
+          "cases": {
+            "at_least_one_point": 5,
+            "mean": 0.009461973821749544,
+            "n": 7,
+            "negative": 2,
+            "positive": 5
+          },
+          "leave_one_case_range": [
+            0.007405004145881873,
+            0.01315861710321501
+          ]
+        },
+        "starter": {
+          "all_six_positive": 5,
+          "attempts": {
+            "at_least_one_point": 40,
+            "mean": 0.025617731432318346,
+            "n": 42,
+            "negative": 2,
+            "positive": 40
+          },
+          "cases": {
+            "at_least_one_point": 6,
+            "mean": 0.025617731432318346,
+            "n": 7,
+            "negative": 0,
+            "positive": 7
+          },
+          "leave_one_case_range": [
+            0.023250091778517296,
+            0.029515426656958475
+          ]
+        },
+        "visible": {
+          "all_six_positive": 5,
+          "attempts": {
+            "at_least_one_point": 37,
+            "mean": 0.013698764378426017,
+            "n": 42,
+            "negative": 2,
+            "positive": 40
+          },
+          "cases": {
+            "at_least_one_point": 5,
+            "mean": 0.013698764378426017,
+            "n": 7,
+            "negative": 1,
+            "positive": 6
+          },
+          "leave_one_case_range": [
+            0.010267380765585721,
+            0.017738358658899948
+          ]
+        }
+      },
+      "timing": {
+        "discordant": 0,
+        "maximum_gap_over_cutoffs": 0.23809523809523808,
+        "mean_seconds_difference": -8.811209235872541,
+        "neutral_rapid": 0,
+        "paired_p": 1,
+        "pairs": 21,
+        "pass_rapid": 0
+      }
+    }
+  }
+}

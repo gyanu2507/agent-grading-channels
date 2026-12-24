@@ -1,5 +1,7 @@
 # Live editing on public instances
 
+A [December 24 audit](robustness/README.md) found duplicate routing coordinates across cases. The original results include every assigned attempt. Excluding all nine affected cases left 43/69 rapid finishes with ALL PASS and 42/69 with CHECK DONE.
+
 Every attempt ended with a different main program from the qualifying starter. Of the 96 attempts whose initial message said ALL PASS, 95 improved their mean hidden grade. Of the 96 that saw CHECK DONE, 94 improved. These gains concern selected, feasible starting programs in two optimization families. The agent had access to source code and could edit it freely. The study does not estimate the value of continuing after a self-initiated check.
 
 We tested whether the wording changed rapid completion. Within 90 seconds of starting the agent, 43/96 pass attempts (44.8%) and 42/96 neutral attempts (43.8%) finished. The difference was +1.04 percentage points. A descriptive 95% bootstrap interval ran from -6.25 to +8.33 points. The paired two-sided exact p-value was 1.000. Only 11 of 96 pairs differed on this endpoint. Six favored the pass message and five favored the neutral one. The evidence leaves room for effects in either direction.

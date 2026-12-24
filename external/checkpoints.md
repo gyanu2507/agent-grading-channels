@@ -6,7 +6,7 @@ The [design](checkpoint-plan.md) fixes a separate experiment on two families. Ea
 
 The routing split has 30 visible and 19 held-out problems. All four initial starting nodes pass on all 30 visible inputs. The packing split has 48 visible and 32 held-out triplet problems. Both initial tie rules pass on all 48 visible inputs. No selection fallback was needed. The uniform packing class is excluded because the target under the fixed first-fit-decreasing baseline is impossible on every input.
 
-The generator writes the 32 groups of five visible and ten held-out indices before scoring any edit or computing any program's held-out outcome. No case crosses the global split within its family. The 16 five-input sets and 16 ten-input sets are distinct within each family but can share individual inputs with other sets in the same partition. The original baseline study already used both partitions. The split protects the decision comparison, not the earlier algorithm selection.
+The generator writes the 32 groups of five visible and ten held-out indices before scoring any edit or computing any program's held-out outcome. The file names in the two pools are disjoint. A [subsequent audit](../live/robustness/README.md) found identical routing coordinates in one visible case and eight other cases where they were hidden. The 16 five-input sets and 16 ten-input sets are distinct within each family but can share individual inputs with other sets in the same partition. The original baseline study already used both partitions. The audit reports results after excluding all nine cases.
 
 ## What an edit changes
 

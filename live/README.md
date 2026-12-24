@@ -1,5 +1,7 @@
 # Live editing after a qualifying check on public instances
 
+Post-collection correction dated December 24, 2026. The split below separated file names. Two files with identical routing coordinates appeared in different cases on opposite sides of the split. The [audit](robustness/README.md) reports the effects of excluding them. The original protocol follows.
+
 December 23, 2026. We designed this prospective extension after seeing the four-model decision study and before examining outcomes by arm in the 224-attempt replication. We knew the controlled menu probabilities differed by 0.86 percentage points between ALL PASS and CHECK DONE. These results motivated the comparison. We will not pool any of these experiments.
 
 ## Question and intervention
