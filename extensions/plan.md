@@ -1,0 +1,20 @@
+# Offline extension plan, December 24, 2026
+
+Base revision dedcf6c. We know the earlier study, the 132-instance screen and the archive schemas. We fixed this design before generating the new costs or examining the p-median outcomes. This is an internal dated plan for a follow-up, without an external registration.
+
+## Fresh evaluation
+
+Use all 40 [OR-Library p-median problems](https://people.brunel.ac.uk/~mastjjb/jeb/orlib/pmedinfo.html), including the last-edge convention, allocation by shortest paths and the published optimal costs. Open facilities greedily by largest savings, starting with the best single facility. Use one best improving swap as the calibration solution W. Test another feasible program separately using up to five best swaps from greedy. Resolve ties by index. No exclusions for lack of improvement.
+
+Generate 500 square minimum cost assignments and 500 minimum weighted vertex covers, independently seeded by the string family/seed, seeds 8500001 through 8500500. Python random.Random, integer costs drawn uniformly from 1 through 100. Assignment has 12 rows and columns. In row order assign the cheapest available column. Use one best pair exchange as W and reverse row order as a separate challenger. Vertex cover has 14 vertices. Draw weights first and include each unordered edge in lexicographic order independently with probability 0.3. If empty use edge (0,1). Choose vertices by most uncovered edges. Use best coverage per unit cost for W and reverse-delete redundant vertices from greedy in descending weight for the challenger. Break ties by lowest index. Compute exact optima by subset dynamic programming or enumeration. Keep the cheaper of greedy and W.
+
+For each family compare the original +5 points, +1 point, relative +5%, capped +5 points, any strict improvement, half of the available score gap and the previously derived margin min(0.05,1-W/G). Use optimal references. When no strict improvement is certified by W, abstain for the adaptive rule. Count baseline passes, optimum passes, challenger passes and abstentions separately on the full denominator. Count infeasible fixed targets and missed opportunities due to weak witnesses. Compare positive required gain and coverage together. Include a floor of one point on the adaptive target as a sensitivity check, abstaining if it cannot be certified. Also retain consecutive five-input sets within each family. Verify every solution and the stated guarantees before release. Success of W alone follows from construction. Independent interest lies in coverage, strictness, and how often a different program passes. No model behavior is observed.
+
+## Other analyses
+
+- Compare the two systems on all shared cells of the original grid using mean hidden ratio and fractions at or above 0.80, 0.90, 0.95, 0.99 and 1.00. Keep timeouts. Count direction changes by task and condition, ties separately and check omission of each task. Compare all four fixed-menu systems on the same measures using saved decisions. Treat the content-overlap exclusion as a sensitivity check.
+- Audit published EvalPlus pass@1 pairs for base and extended tests and all recorded SWE-bench Verified and Lite results at the pinned archive revisions. Check ordering, missingness and ties. For SWE-bench compare official resolved fractions with equal repository weights where complete IDs permit. Do not infer implementation defects from a sensitivity result. Do not execute upstream submissions.
+- Seek verified solutions at or below the five-point limits for the three open compression inputs. Otherwise require a checkable lower bound above the limit to call an input blocked. Preserve the original study.
+- Using existing pre-trial inputs and historical usage, distinguish the hypothetical savings from withholding an impossible intervention from savings on useful work. Charge certificate discovery as well as verification when known. Do not value token counts in currency without documented prices. Keep unresolved sets and missing usage separate.
+
+All changes to the plan and limitations belong in the results. No inference requests, human audit data or manuscript changes.
