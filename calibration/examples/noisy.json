@@ -1,0 +1,5 @@
+[
+  {"mode":"ratio","baseline":100,"lower":88,"upper":90,"error":"1/100"},
+  {"mode":"ratio","baseline":100,"lower":92,"upper":94,"error":"1/100"},
+  {"mode":"ratio","baseline":100,"lower":99,"upper":99,"error":"1/100"}
+]

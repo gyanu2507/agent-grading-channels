@@ -1,0 +1,1900 @@
+{
+  "qap": {
+    "five": {
+      "adaptive": 3,
+      "added": 0,
+      "equal": 3,
+      "lost": 0,
+      "oracle": 3,
+      "random": 2.58
+    },
+    "four": {
+      "adaptive": 3,
+      "added": 0,
+      "equal": 3,
+      "lost": 0,
+      "oracle": 3,
+      "random": 3.0
+    },
+    "individual": {
+      "guaranteed": 15,
+      "guaranteed_limit": "518/1737",
+      "k": 1,
+      "n": 15,
+      "possible": 15,
+      "possible_limit": "8059/8060",
+      "status": "feasible"
+    },
+    "n": 15,
+    "policies": {
+      "4/adaptive/floor": [
+        3,
+        3,
+        3,
+        0,
+        3,
+        0
+      ],
+      "4/adaptive/shared": [
+        3,
+        3,
+        3,
+        0,
+        3,
+        0
+      ],
+      "4/adaptive/variable": [
+        3,
+        3,
+        3,
+        0,
+        3,
+        0
+      ],
+      "4/equal/five": [
+        3,
+        3,
+        3,
+        0,
+        3,
+        0
+      ],
+      "4/equal/floor": [
+        3,
+        3,
+        3,
+        0,
+        3,
+        0
+      ],
+      "4/equal/one": [
+        3,
+        3,
+        3,
+        0,
+        3,
+        0
+      ],
+      "4/equal/shared": [
+        3,
+        3,
+        3,
+        0,
+        3,
+        0
+      ],
+      "4/equal/strict": [
+        3,
+        3,
+        3,
+        3,
+        3,
+        0
+      ],
+      "4/equal/variable": [
+        3,
+        3,
+        3,
+        0,
+        3,
+        0
+      ],
+      "5/adaptive/floor": [
+        3,
+        3,
+        3,
+        0,
+        3,
+        0
+      ],
+      "5/adaptive/shared": [
+        3,
+        3,
+        3,
+        0,
+        3,
+        0
+      ],
+      "5/adaptive/variable": [
+        3,
+        3,
+        3,
+        0,
+        3,
+        0
+      ],
+      "5/equal/five": [
+        3,
+        3,
+        3,
+        0,
+        3,
+        0
+      ],
+      "5/equal/floor": [
+        3,
+        3,
+        3,
+        0,
+        3,
+        0
+      ],
+      "5/equal/one": [
+        3,
+        3,
+        3,
+        0,
+        3,
+        0
+      ],
+      "5/equal/shared": [
+        3,
+        3,
+        3,
+        0,
+        3,
+        0
+      ],
+      "5/equal/strict": [
+        3,
+        3,
+        3,
+        3,
+        3,
+        0
+      ],
+      "5/equal/variable": [
+        3,
+        3,
+        3,
+        0,
+        3,
+        0
+      ]
+    },
+    "sets": [
+      {
+        "adaptive": 5,
+        "adaptive_moves": [
+          64,
+          64,
+          64,
+          64,
+          64
+        ],
+        "equal": 5,
+        "equal_moves": [
+          64,
+          64,
+          64,
+          64,
+          64
+        ],
+        "oracle": 5,
+        "random4": 100,
+        "random5": 64
+      },
+      {
+        "adaptive": 5,
+        "adaptive_moves": [
+          64,
+          64,
+          64,
+          64,
+          64
+        ],
+        "equal": 5,
+        "equal_moves": [
+          64,
+          64,
+          64,
+          64,
+          64
+        ],
+        "oracle": 5,
+        "random4": 100,
+        "random5": 100
+      },
+      {
+        "adaptive": 5,
+        "adaptive_moves": [
+          64,
+          64,
+          64,
+          64,
+          64
+        ],
+        "equal": 5,
+        "equal_moves": [
+          64,
+          64,
+          64,
+          64,
+          64
+        ],
+        "oracle": 5,
+        "random4": 100,
+        "random5": 94
+      }
+    ]
+  },
+  "warehouse": {
+    "five": {
+      "adaptive": 0,
+      "added": 0,
+      "equal": 0,
+      "lost": 0,
+      "oracle": 0,
+      "random": 0.0
+    },
+    "four": {
+      "adaptive": 0,
+      "added": 0,
+      "equal": 0,
+      "lost": 0,
+      "oracle": 0,
+      "random": 0.0
+    },
+    "individual": {
+      "guaranteed": 0,
+      "guaranteed_limit": "74589876259/1790235324089",
+      "k": 1,
+      "n": 15,
+      "possible": 0,
+      "possible_limit": "74589876389/1790235324089",
+      "status": "blocked"
+    },
+    "n": 15,
+    "policies": {
+      "4/adaptive/floor": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "4/adaptive/shared": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "4/adaptive/variable": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "4/equal/five": [
+        3,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "4/equal/floor": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "4/equal/one": [
+        3,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "4/equal/shared": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "4/equal/strict": [
+        3,
+        2,
+        3,
+        0,
+        0,
+        0
+      ],
+      "4/equal/variable": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "5/adaptive/floor": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "5/adaptive/shared": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "5/adaptive/variable": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "5/equal/five": [
+        3,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "5/equal/floor": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "5/equal/one": [
+        3,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "5/equal/shared": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "5/equal/strict": [
+        3,
+        0,
+        3,
+        0,
+        0,
+        0
+      ],
+      "5/equal/variable": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    "sets": [
+      {
+        "adaptive": 0,
+        "adaptive_moves": [
+          16,
+          256,
+          16,
+          16,
+          16
+        ],
+        "equal": 0,
+        "equal_moves": [
+          64,
+          64,
+          64,
+          64,
+          64
+        ],
+        "oracle": 0,
+        "random4": 0,
+        "random5": 0
+      },
+      {
+        "adaptive": 0,
+        "adaptive_moves": [
+          64,
+          64,
+          64,
+          64,
+          64
+        ],
+        "equal": 0,
+        "equal_moves": [
+          64,
+          64,
+          64,
+          64,
+          64
+        ],
+        "oracle": 0,
+        "random4": 0,
+        "random5": 0
+      },
+      {
+        "adaptive": 0,
+        "adaptive_moves": [
+          48,
+          48,
+          160,
+          32,
+          32
+        ],
+        "equal": 0,
+        "equal_moves": [
+          64,
+          64,
+          64,
+          64,
+          64
+        ],
+        "oracle": 0,
+        "random4": 0,
+        "random5": 0
+      }
+    ]
+  },
+  "wt40": {
+    "five": {
+      "adaptive": 19,
+      "added": 1,
+      "equal": 18,
+      "lost": 0,
+      "oracle": 19,
+      "random": 16.99
+    },
+    "four": {
+      "adaptive": 19,
+      "added": 0,
+      "equal": 19,
+      "lost": 0,
+      "oracle": 19,
+      "random": 18.92
+    },
+    "individual": {
+      "guaranteed": 103,
+      "guaranteed_limit": "734/833",
+      "k": 1,
+      "n": 125,
+      "possible": 103,
+      "possible_limit": "167058/167059",
+      "status": "feasible"
+    },
+    "n": 125,
+    "policies": {
+      "4/adaptive/floor": [
+        19,
+        19,
+        19,
+        19,
+        19,
+        0
+      ],
+      "4/adaptive/shared": [
+        19,
+        19,
+        19,
+        19,
+        19,
+        0
+      ],
+      "4/adaptive/variable": [
+        19,
+        19,
+        19,
+        19,
+        19,
+        0
+      ],
+      "4/equal/five": [
+        25,
+        20,
+        20,
+        19,
+        19,
+        0
+      ],
+      "4/equal/floor": [
+        19,
+        19,
+        19,
+        18,
+        18,
+        0
+      ],
+      "4/equal/one": [
+        25,
+        20,
+        20,
+        20,
+        20,
+        0
+      ],
+      "4/equal/shared": [
+        19,
+        19,
+        19,
+        19,
+        19,
+        0
+      ],
+      "4/equal/strict": [
+        25,
+        20,
+        20,
+        20,
+        20,
+        0
+      ],
+      "4/equal/variable": [
+        19,
+        19,
+        19,
+        18,
+        18,
+        0
+      ],
+      "5/adaptive/floor": [
+        19,
+        19,
+        19,
+        17,
+        18,
+        0
+      ],
+      "5/adaptive/shared": [
+        19,
+        19,
+        19,
+        17,
+        18,
+        0
+      ],
+      "5/adaptive/variable": [
+        19,
+        19,
+        19,
+        17,
+        18,
+        0
+      ],
+      "5/equal/five": [
+        25,
+        19,
+        19,
+        17,
+        18,
+        0
+      ],
+      "5/equal/floor": [
+        18,
+        18,
+        18,
+        17,
+        18,
+        0
+      ],
+      "5/equal/one": [
+        25,
+        19,
+        19,
+        18,
+        19,
+        0
+      ],
+      "5/equal/shared": [
+        18,
+        18,
+        18,
+        17,
+        18,
+        0
+      ],
+      "5/equal/strict": [
+        25,
+        19,
+        19,
+        19,
+        19,
+        0
+      ],
+      "5/equal/variable": [
+        18,
+        18,
+        18,
+        17,
+        18,
+        0
+      ]
+    },
+    "positive_only": {
+      "guaranteed": 102,
+      "guaranteed_limit": "367/416",
+      "k": 1,
+      "n": 106,
+      "possible": 102,
+      "possible_limit": "367/416",
+      "status": "feasible"
+    },
+    "sets": [
+      {
+        "adaptive": 5,
+        "adaptive_moves": [
+          112,
+          64,
+          48,
+          48,
+          48
+        ],
+        "equal": 4,
+        "equal_moves": [
+          64,
+          64,
+          64,
+          64,
+          64
+        ],
+        "oracle": 5,
+        "random4": 95,
+        "random5": 6
+      },
+      {
+        "adaptive": 5,
+        "adaptive_moves": [
+          64,
+          64,
+          64,
+          64,
+          64
+        ],
+        "equal": 5,
+        "equal_moves": [
+          64,
+          64,
+          64,
+          64,
+          64
+        ],
+        "oracle": 5,
+        "random4": 100,
+        "random5": 99
+      },
+      {
+        "adaptive": 5,
+        "adaptive_moves": [
+          64,
+          64,
+          64,
+          64,
+          64
+        ],
+        "equal": 5,
+        "equal_moves": [
+          64,
+          64,
+          64,
+          64,
+          64
+        ],
+        "oracle": 5,
+        "random4": 100,
+        "random5": 99
+      },
+      {
+        "adaptive": 5,
+        "adaptive_moves": [
+          64,
+          64,
+          64,
+          64,
+          64
+        ],
+        "equal": 5,
+        "equal_moves": [
+          64,
+          64,
+          64,
+          64,
+          64
+        ],
+        "oracle": 5,
+        "random4": 100,
+        "random5": 97
+      },
+      {
+        "adaptive": 5,
+        "adaptive_moves": [
+          64,
+          64,
+          64,
+          64,
+          64
+        ],
+        "equal": 5,
+        "equal_moves": [
+          64,
+          64,
+          64,
+          64,
+          64
+        ],
+        "oracle": 5,
+        "random4": 100,
+        "random5": 97
+      },
+      {
+        "adaptive": 1,
+        "adaptive_moves": [
+          80,
+          64,
+          64,
+          64,
+          48
+        ],
+        "equal": 1,
+        "equal_moves": [
+          64,
+          64,
+          64,
+          64,
+          64
+        ],
+        "oracle": 1,
+        "random4": 0,
+        "random5": 0
+      },
+      {
+        "adaptive": 5,
+        "adaptive_moves": [
+          64,
+          64,
+          64,
+          64,
+          64
+        ],
+        "equal": 5,
+        "equal_moves": [
+          64,
+          64,
+          64,
+          64,
+          64
+        ],
+        "oracle": 5,
+        "random4": 100,
+        "random5": 98
+      },
+      {
+        "adaptive": 5,
+        "adaptive_moves": [
+          64,
+          64,
+          64,
+          64,
+          64
+        ],
+        "equal": 5,
+        "equal_moves": [
+          64,
+          64,
+          64,
+          64,
+          64
+        ],
+        "oracle": 5,
+        "random4": 100,
+        "random5": 99
+      },
+      {
+        "adaptive": 5,
+        "adaptive_moves": [
+          64,
+          64,
+          64,
+          64,
+          64
+        ],
+        "equal": 5,
+        "equal_moves": [
+          64,
+          64,
+          64,
+          64,
+          64
+        ],
+        "oracle": 5,
+        "random4": 100,
+        "random5": 100
+      },
+      {
+        "adaptive": 5,
+        "adaptive_moves": [
+          64,
+          64,
+          64,
+          64,
+          64
+        ],
+        "equal": 5,
+        "equal_moves": [
+          64,
+          64,
+          64,
+          64,
+          64
+        ],
+        "oracle": 5,
+        "random4": 100,
+        "random5": 100
+      },
+      {
+        "adaptive": 0,
+        "adaptive_moves": [
+          64,
+          64,
+          64,
+          64,
+          64
+        ],
+        "equal": 0,
+        "equal_moves": [
+          64,
+          64,
+          64,
+          64,
+          64
+        ],
+        "oracle": 0,
+        "random4": 0,
+        "random5": 0
+      },
+      {
+        "adaptive": 5,
+        "adaptive_moves": [
+          64,
+          64,
+          64,
+          64,
+          64
+        ],
+        "equal": 5,
+        "equal_moves": [
+          64,
+          64,
+          64,
+          64,
+          64
+        ],
+        "oracle": 5,
+        "random4": 98,
+        "random5": 46
+      },
+      {
+        "adaptive": 5,
+        "adaptive_moves": [
+          64,
+          64,
+          64,
+          64,
+          64
+        ],
+        "equal": 5,
+        "equal_moves": [
+          64,
+          64,
+          64,
+          64,
+          64
+        ],
+        "oracle": 5,
+        "random4": 100,
+        "random5": 100
+      },
+      {
+        "adaptive": 5,
+        "adaptive_moves": [
+          64,
+          64,
+          64,
+          64,
+          64
+        ],
+        "equal": 5,
+        "equal_moves": [
+          64,
+          64,
+          64,
+          64,
+          64
+        ],
+        "oracle": 5,
+        "random4": 100,
+        "random5": 100
+      },
+      {
+        "adaptive": 5,
+        "adaptive_moves": [
+          64,
+          64,
+          64,
+          64,
+          64
+        ],
+        "equal": 5,
+        "equal_moves": [
+          64,
+          64,
+          64,
+          64,
+          64
+        ],
+        "oracle": 5,
+        "random4": 100,
+        "random5": 92
+      },
+      {
+        "adaptive": 0,
+        "adaptive_moves": [
+          64,
+          64,
+          64,
+          64,
+          64
+        ],
+        "equal": 0,
+        "equal_moves": [
+          64,
+          64,
+          64,
+          64,
+          64
+        ],
+        "oracle": 0,
+        "random4": 0,
+        "random5": 0
+      },
+      {
+        "adaptive": 2,
+        "adaptive_moves": [
+          32,
+          96,
+          96,
+          80,
+          16
+        ],
+        "equal": 2,
+        "equal_moves": [
+          64,
+          64,
+          64,
+          64,
+          64
+        ],
+        "oracle": 3,
+        "random4": 0,
+        "random5": 0
+      },
+      {
+        "adaptive": 5,
+        "adaptive_moves": [
+          64,
+          64,
+          64,
+          64,
+          64
+        ],
+        "equal": 5,
+        "equal_moves": [
+          64,
+          64,
+          64,
+          64,
+          64
+        ],
+        "oracle": 5,
+        "random4": 100,
+        "random5": 100
+      },
+      {
+        "adaptive": 5,
+        "adaptive_moves": [
+          64,
+          64,
+          64,
+          64,
+          64
+        ],
+        "equal": 5,
+        "equal_moves": [
+          64,
+          64,
+          64,
+          64,
+          64
+        ],
+        "oracle": 5,
+        "random4": 100,
+        "random5": 100
+      },
+      {
+        "adaptive": 5,
+        "adaptive_moves": [
+          64,
+          64,
+          64,
+          64,
+          64
+        ],
+        "equal": 5,
+        "equal_moves": [
+          64,
+          64,
+          64,
+          64,
+          64
+        ],
+        "oracle": 5,
+        "random4": 99,
+        "random5": 74
+      },
+      {
+        "adaptive": 0,
+        "adaptive_moves": [
+          64,
+          64,
+          64,
+          64,
+          64
+        ],
+        "equal": 0,
+        "equal_moves": [
+          64,
+          64,
+          64,
+          64,
+          64
+        ],
+        "oracle": 0,
+        "random4": 0,
+        "random5": 0
+      },
+      {
+        "adaptive": 2,
+        "adaptive_moves": [
+          96,
+          16,
+          32,
+          96,
+          80
+        ],
+        "equal": 2,
+        "equal_moves": [
+          64,
+          64,
+          64,
+          64,
+          64
+        ],
+        "oracle": 2,
+        "random4": 0,
+        "random5": 0
+      },
+      {
+        "adaptive": 5,
+        "adaptive_moves": [
+          64,
+          64,
+          64,
+          64,
+          64
+        ],
+        "equal": 5,
+        "equal_moves": [
+          64,
+          64,
+          64,
+          64,
+          64
+        ],
+        "oracle": 5,
+        "random4": 100,
+        "random5": 92
+      },
+      {
+        "adaptive": 5,
+        "adaptive_moves": [
+          64,
+          64,
+          64,
+          64,
+          64
+        ],
+        "equal": 5,
+        "equal_moves": [
+          64,
+          64,
+          64,
+          64,
+          64
+        ],
+        "oracle": 5,
+        "random4": 100,
+        "random5": 100
+      },
+      {
+        "adaptive": 5,
+        "adaptive_moves": [
+          64,
+          64,
+          64,
+          64,
+          64
+        ],
+        "equal": 5,
+        "equal_moves": [
+          64,
+          64,
+          64,
+          64,
+          64
+        ],
+        "oracle": 5,
+        "random4": 100,
+        "random5": 100
+      }
+    ]
+  },
+  "wt50": {
+    "five": {
+      "adaptive": 18,
+      "added": 1,
+      "equal": 17,
+      "lost": 0,
+      "oracle": 18,
+      "random": 16.13
+    },
+    "four": {
+      "adaptive": 18,
+      "added": 0,
+      "equal": 18,
+      "lost": 0,
+      "oracle": 19,
+      "random": 17.94
+    },
+    "individual": {
+      "guaranteed": 104,
+      "guaranteed_limit": "26102/29873",
+      "k": 1,
+      "n": 125,
+      "possible": 104,
+      "possible_limit": "225955/225956",
+      "status": "feasible"
+    },
+    "n": 125,
+    "policies": {
+      "4/adaptive/floor": [
+        20,
+        20,
+        20,
+        15,
+        18,
+        0
+      ],
+      "4/adaptive/shared": [
+        20,
+        20,
+        20,
+        16,
+        19,
+        0
+      ],
+      "4/adaptive/variable": [
+        20,
+        20,
+        20,
+        15,
+        18,
+        0
+      ],
+      "4/equal/five": [
+        25,
+        20,
+        20,
+        16,
+        19,
+        0
+      ],
+      "4/equal/floor": [
+        19,
+        19,
+        19,
+        16,
+        19,
+        0
+      ],
+      "4/equal/one": [
+        25,
+        20,
+        20,
+        18,
+        20,
+        0
+      ],
+      "4/equal/shared": [
+        20,
+        20,
+        20,
+        16,
+        19,
+        0
+      ],
+      "4/equal/strict": [
+        25,
+        20,
+        20,
+        20,
+        20,
+        0
+      ],
+      "4/equal/variable": [
+        20,
+        20,
+        20,
+        16,
+        19,
+        0
+      ],
+      "5/adaptive/floor": [
+        18,
+        18,
+        18,
+        9,
+        15,
+        0
+      ],
+      "5/adaptive/shared": [
+        18,
+        18,
+        18,
+        9,
+        15,
+        0
+      ],
+      "5/adaptive/variable": [
+        18,
+        18,
+        18,
+        9,
+        15,
+        0
+      ],
+      "5/equal/five": [
+        25,
+        19,
+        19,
+        9,
+        15,
+        0
+      ],
+      "5/equal/floor": [
+        18,
+        18,
+        18,
+        9,
+        15,
+        0
+      ],
+      "5/equal/one": [
+        25,
+        19,
+        19,
+        12,
+        19,
+        0
+      ],
+      "5/equal/shared": [
+        18,
+        18,
+        18,
+        9,
+        15,
+        0
+      ],
+      "5/equal/strict": [
+        25,
+        20,
+        20,
+        19,
+        19,
+        0
+      ],
+      "5/equal/variable": [
+        18,
+        18,
+        18,
+        9,
+        15,
+        0
+      ]
+    },
+    "positive_only": {
+      "guaranteed": 94,
+      "guaranteed_limit": "13051/14936",
+      "k": 1,
+      "n": 98,
+      "possible": 94,
+      "possible_limit": "13051/14936",
+      "status": "feasible"
+    },
+    "sets": [
+      {
+        "adaptive": 3,
+        "adaptive_moves": [
+          32,
+          80,
+          48,
+          128,
+          32
+        ],
+        "equal": 2,
+        "equal_moves": [
+          64,
+          64,
+          64,
+          64,
+          64
+        ],
+        "oracle": 4,
+        "random4": 2,
+        "random5": 0
+      },
+      {
+        "adaptive": 5,
+        "adaptive_moves": [
+          64,
+          64,
+          64,
+          64,
+          64
+        ],
+        "equal": 5,
+        "equal_moves": [
+          64,
+          64,
+          64,
+          64,
+          64
+        ],
+        "oracle": 5,
+        "random4": 100,
+        "random5": 98
+      },
+      {
+        "adaptive": 5,
+        "adaptive_moves": [
+          64,
+          64,
+          64,
+          64,
+          64
+        ],
+        "equal": 5,
+        "equal_moves": [
+          64,
+          64,
+          64,
+          64,
+          64
+        ],
+        "oracle": 5,
+        "random4": 100,
+        "random5": 100
+      },
+      {
+        "adaptive": 5,
+        "adaptive_moves": [
+          64,
+          64,
+          64,
+          64,
+          64
+        ],
+        "equal": 5,
+        "equal_moves": [
+          64,
+          64,
+          64,
+          64,
+          64
+        ],
+        "oracle": 5,
+        "random4": 100,
+        "random5": 79
+      },
+      {
+        "adaptive": 5,
+        "adaptive_moves": [
+          64,
+          64,
+          64,
+          64,
+          64
+        ],
+        "equal": 5,
+        "equal_moves": [
+          64,
+          64,
+          64,
+          64,
+          64
+        ],
+        "oracle": 5,
+        "random4": 99,
+        "random5": 87
+      },
+      {
+        "adaptive": 1,
+        "adaptive_moves": [
+          64,
+          64,
+          64,
+          64,
+          64
+        ],
+        "equal": 1,
+        "equal_moves": [
+          64,
+          64,
+          64,
+          64,
+          64
+        ],
+        "oracle": 1,
+        "random4": 0,
+        "random5": 0
+      },
+      {
+        "adaptive": 5,
+        "adaptive_moves": [
+          64,
+          64,
+          80,
+          64,
+          48
+        ],
+        "equal": 4,
+        "equal_moves": [
+          64,
+          64,
+          64,
+          64,
+          64
+        ],
+        "oracle": 5,
+        "random4": 100,
+        "random5": 35
+      },
+      {
+        "adaptive": 5,
+        "adaptive_moves": [
+          64,
+          64,
+          64,
+          64,
+          64
+        ],
+        "equal": 5,
+        "equal_moves": [
+          64,
+          64,
+          64,
+          64,
+          64
+        ],
+        "oracle": 5,
+        "random4": 100,
+        "random5": 100
+      },
+      {
+        "adaptive": 5,
+        "adaptive_moves": [
+          64,
+          64,
+          64,
+          64,
+          64
+        ],
+        "equal": 5,
+        "equal_moves": [
+          64,
+          64,
+          64,
+          64,
+          64
+        ],
+        "oracle": 5,
+        "random4": 100,
+        "random5": 94
+      },
+      {
+        "adaptive": 5,
+        "adaptive_moves": [
+          64,
+          64,
+          64,
+          64,
+          64
+        ],
+        "equal": 5,
+        "equal_moves": [
+          64,
+          64,
+          64,
+          64,
+          64
+        ],
+        "oracle": 5,
+        "random4": 100,
+        "random5": 94
+      },
+      {
+        "adaptive": 0,
+        "adaptive_moves": [
+          64,
+          64,
+          64,
+          64,
+          64
+        ],
+        "equal": 0,
+        "equal_moves": [
+          64,
+          64,
+          64,
+          64,
+          64
+        ],
+        "oracle": 0,
+        "random4": 0,
+        "random5": 0
+      },
+      {
+        "adaptive": 5,
+        "adaptive_moves": [
+          64,
+          64,
+          64,
+          64,
+          64
+        ],
+        "equal": 5,
+        "equal_moves": [
+          64,
+          64,
+          64,
+          64,
+          64
+        ],
+        "oracle": 5,
+        "random4": 94,
+        "random5": 49
+      },
+      {
+        "adaptive": 5,
+        "adaptive_moves": [
+          64,
+          64,
+          64,
+          64,
+          64
+        ],
+        "equal": 5,
+        "equal_moves": [
+          64,
+          64,
+          64,
+          64,
+          64
+        ],
+        "oracle": 5,
+        "random4": 100,
+        "random5": 98
+      },
+      {
+        "adaptive": 5,
+        "adaptive_moves": [
+          64,
+          64,
+          64,
+          64,
+          64
+        ],
+        "equal": 5,
+        "equal_moves": [
+          64,
+          64,
+          64,
+          64,
+          64
+        ],
+        "oracle": 5,
+        "random4": 100,
+        "random5": 99
+      },
+      {
+        "adaptive": 5,
+        "adaptive_moves": [
+          64,
+          64,
+          64,
+          64,
+          64
+        ],
+        "equal": 5,
+        "equal_moves": [
+          64,
+          64,
+          64,
+          64,
+          64
+        ],
+        "oracle": 5,
+        "random4": 100,
+        "random5": 100
+      },
+      {
+        "adaptive": 0,
+        "adaptive_moves": [
+          64,
+          64,
+          64,
+          64,
+          64
+        ],
+        "equal": 0,
+        "equal_moves": [
+          64,
+          64,
+          64,
+          64,
+          64
+        ],
+        "oracle": 0,
+        "random4": 0,
+        "random5": 0
+      },
+      {
+        "adaptive": 3,
+        "adaptive_moves": [
+          224,
+          16,
+          16,
+          48,
+          16
+        ],
+        "equal": 3,
+        "equal_moves": [
+          64,
+          64,
+          64,
+          64,
+          64
+        ],
+        "oracle": 3,
+        "random4": 0,
+        "random5": 0
+      },
+      {
+        "adaptive": 5,
+        "adaptive_moves": [
+          64,
+          64,
+          64,
+          64,
+          64
+        ],
+        "equal": 5,
+        "equal_moves": [
+          64,
+          64,
+          64,
+          64,
+          64
+        ],
+        "oracle": 5,
+        "random4": 100,
+        "random5": 100
+      },
+      {
+        "adaptive": 5,
+        "adaptive_moves": [
+          64,
+          64,
+          64,
+          64,
+          64
+        ],
+        "equal": 5,
+        "equal_moves": [
+          64,
+          64,
+          64,
+          64,
+          64
+        ],
+        "oracle": 5,
+        "random4": 100,
+        "random5": 100
+      },
+      {
+        "adaptive": 5,
+        "adaptive_moves": [
+          64,
+          64,
+          64,
+          64,
+          64
+        ],
+        "equal": 5,
+        "equal_moves": [
+          64,
+          64,
+          64,
+          64,
+          64
+        ],
+        "oracle": 5,
+        "random4": 99,
+        "random5": 88
+      },
+      {
+        "adaptive": 0,
+        "adaptive_moves": [
+          64,
+          64,
+          64,
+          64,
+          64
+        ],
+        "equal": 0,
+        "equal_moves": [
+          64,
+          64,
+          64,
+          64,
+          64
+        ],
+        "oracle": 0,
+        "random4": 0,
+        "random5": 0
+      },
+      {
+        "adaptive": 3,
+        "adaptive_moves": [
+          144,
+          16,
+          128,
+          16,
+          16
+        ],
+        "equal": 3,
+        "equal_moves": [
+          64,
+          64,
+          64,
+          64,
+          64
+        ],
+        "oracle": 3,
+        "random4": 0,
+        "random5": 0
+      },
+      {
+        "adaptive": 5,
+        "adaptive_moves": [
+          64,
+          64,
+          64,
+          64,
+          64
+        ],
+        "equal": 5,
+        "equal_moves": [
+          64,
+          64,
+          64,
+          64,
+          64
+        ],
+        "oracle": 5,
+        "random4": 100,
+        "random5": 92
+      },
+      {
+        "adaptive": 5,
+        "adaptive_moves": [
+          64,
+          64,
+          64,
+          64,
+          64
+        ],
+        "equal": 5,
+        "equal_moves": [
+          64,
+          64,
+          64,
+          64,
+          64
+        ],
+        "oracle": 5,
+        "random4": 100,
+        "random5": 100
+      },
+      {
+        "adaptive": 5,
+        "adaptive_moves": [
+          64,
+          64,
+          64,
+          64,
+          64
+        ],
+        "equal": 5,
+        "equal_moves": [
+          64,
+          64,
+          64,
+          64,
+          64
+        ],
+        "oracle": 5,
+        "random4": 100,
+        "random5": 100
+      }
+    ]
+  }
+}

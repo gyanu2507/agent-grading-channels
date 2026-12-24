@@ -1,0 +1,6 @@
+environment,best_return,return_ceiling,reward_threshold
+Acrobot-v1,-84.35,0,-100.0
+CartPole-v0,200.0,200,195.0
+CartPole-v1,500.0,500,475.0
+MountainCar-v0,-102.5,0,-110.0
+MountainCarContinuous-v0,94.26259,100,90.0

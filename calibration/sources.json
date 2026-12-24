@@ -1,0 +1,330 @@
+{
+  "MLAgentBench_benchmarks_CLRS_scripts_eval.py": [
+    "https://raw.githubusercontent.com/snap-stanford/MLAgentBench/5d71205cc20a8e95d43aa7cb7120e89ca3323e31/MLAgentBench/benchmarks/CLRS/scripts/eval.py",
+    "195f6c4dd74d834d66db780613fa158ec823f778ccf86cc8f932ef3d9bd34723"
+  ],
+  "MLAgentBench_benchmarks_CLRS_scripts_research_problem.txt": [
+    "https://raw.githubusercontent.com/snap-stanford/MLAgentBench/5d71205cc20a8e95d43aa7cb7120e89ca3323e31/MLAgentBench/benchmarks/CLRS/scripts/research_problem.txt",
+    "27afe96e2c849516e9cf6ae3489770b7c56d1cd2e17cc8ab3687ff9982868f30"
+  ],
+  "MLAgentBench_benchmarks_amp-parkinsons-disease-progression-prediction_scripts_eval.py": [
+    "https://raw.githubusercontent.com/snap-stanford/MLAgentBench/5d71205cc20a8e95d43aa7cb7120e89ca3323e31/MLAgentBench/benchmarks/amp-parkinsons-disease-progression-prediction/scripts/eval.py",
+    "591c08d6f92abb319348bdd0498f4dd3ae0f011fd53079927b825611d2997823"
+  ],
+  "MLAgentBench_benchmarks_amp-parkinsons-disease-progression-prediction_scripts_research_problem.txt": [
+    "https://raw.githubusercontent.com/snap-stanford/MLAgentBench/5d71205cc20a8e95d43aa7cb7120e89ca3323e31/MLAgentBench/benchmarks/amp-parkinsons-disease-progression-prediction/scripts/research_problem.txt",
+    "4c7da48073b833e2546f88d595ef349cda9273f6cfbf26ff910037abce416868"
+  ],
+  "MLAgentBench_benchmarks_babylm_scripts_eval.py": [
+    "https://raw.githubusercontent.com/snap-stanford/MLAgentBench/5d71205cc20a8e95d43aa7cb7120e89ca3323e31/MLAgentBench/benchmarks/babylm/scripts/eval.py",
+    "468d93f7ca849caf51c7d7d22275911ffa21062a08d78449ef8d1a66194ba6c3"
+  ],
+  "MLAgentBench_benchmarks_babylm_scripts_research_problem.txt": [
+    "https://raw.githubusercontent.com/snap-stanford/MLAgentBench/5d71205cc20a8e95d43aa7cb7120e89ca3323e31/MLAgentBench/benchmarks/babylm/scripts/research_problem.txt",
+    "e90ed1bfcc621894275b91c4f0d9c663b3e7a43bc310c3d73a2b93c1a6f05d22"
+  ],
+  "MLAgentBench_benchmarks_bibtex-generation_scripts_research_problem.txt": [
+    "https://raw.githubusercontent.com/snap-stanford/MLAgentBench/5d71205cc20a8e95d43aa7cb7120e89ca3323e31/MLAgentBench/benchmarks/bibtex-generation/scripts/research_problem.txt",
+    "d110a2a1963cffe560ed5d8fd36f5aa568d0b1e5695134f597dd196389338511"
+  ],
+  "MLAgentBench_benchmarks_cifar10_scripts_eval.py": [
+    "https://raw.githubusercontent.com/snap-stanford/MLAgentBench/5d71205cc20a8e95d43aa7cb7120e89ca3323e31/MLAgentBench/benchmarks/cifar10/scripts/eval.py",
+    "7c0b387a0b25c991045f2edba90cf56c13aa730a4985941ae07593afc5197e51"
+  ],
+  "MLAgentBench_benchmarks_cifar10_scripts_research_problem.txt": [
+    "https://raw.githubusercontent.com/snap-stanford/MLAgentBench/5d71205cc20a8e95d43aa7cb7120e89ca3323e31/MLAgentBench/benchmarks/cifar10/scripts/research_problem.txt",
+    "19a3fe2fb03b45b14386d74fddac2806827402d0aca6a3e87bf861bc8a373559"
+  ],
+  "MLAgentBench_benchmarks_fathomnet_scripts_eval.py": [
+    "https://raw.githubusercontent.com/snap-stanford/MLAgentBench/5d71205cc20a8e95d43aa7cb7120e89ca3323e31/MLAgentBench/benchmarks/fathomnet/scripts/eval.py",
+    "2d9acc88f3a0921635527c3d0bfac4b8f76bf7e7c281378550eaeea326c22188"
+  ],
+  "MLAgentBench_benchmarks_fathomnet_scripts_research_problem.txt": [
+    "https://raw.githubusercontent.com/snap-stanford/MLAgentBench/5d71205cc20a8e95d43aa7cb7120e89ca3323e31/MLAgentBench/benchmarks/fathomnet/scripts/research_problem.txt",
+    "58f0c9d4c3c4b3cc42f16e80ed8440156251ab7a2703f2c1d58536e7fa80ea53"
+  ],
+  "MLAgentBench_benchmarks_feedback_scripts_eval.py": [
+    "https://raw.githubusercontent.com/snap-stanford/MLAgentBench/5d71205cc20a8e95d43aa7cb7120e89ca3323e31/MLAgentBench/benchmarks/feedback/scripts/eval.py",
+    "fdac94c2348b7a1799e566f5166d0717cb9e62adf8d7599cd1ee71b6d18a3a30"
+  ],
+  "MLAgentBench_benchmarks_feedback_scripts_research_problem.txt": [
+    "https://raw.githubusercontent.com/snap-stanford/MLAgentBench/5d71205cc20a8e95d43aa7cb7120e89ca3323e31/MLAgentBench/benchmarks/feedback/scripts/research_problem.txt",
+    "f0a7e715f4c8077004a41c219a3fa3c900b7ff02d533cf31f0322f0ccee12495"
+  ],
+  "MLAgentBench_benchmarks_house-price_scripts_eval.py": [
+    "https://raw.githubusercontent.com/snap-stanford/MLAgentBench/5d71205cc20a8e95d43aa7cb7120e89ca3323e31/MLAgentBench/benchmarks/house-price/scripts/eval.py",
+    "610063c5986a5f8674b276db98b97579d481333fdc19563dd1f7b0509b762bb1"
+  ],
+  "MLAgentBench_benchmarks_house-price_scripts_research_problem.txt": [
+    "https://raw.githubusercontent.com/snap-stanford/MLAgentBench/5d71205cc20a8e95d43aa7cb7120e89ca3323e31/MLAgentBench/benchmarks/house-price/scripts/research_problem.txt",
+    "9c87fc5edb5067a979042ead668ab5b6f1db96c779d510b6ebcdba26c83fa817"
+  ],
+  "MLAgentBench_benchmarks_identify-contrails_scripts_eval.py": [
+    "https://raw.githubusercontent.com/snap-stanford/MLAgentBench/5d71205cc20a8e95d43aa7cb7120e89ca3323e31/MLAgentBench/benchmarks/identify-contrails/scripts/eval.py",
+    "ba968133d1d45c6bf95280a5410265a877896e14e481c52023c2763255d7de05"
+  ],
+  "MLAgentBench_benchmarks_identify-contrails_scripts_research_problem.txt": [
+    "https://raw.githubusercontent.com/snap-stanford/MLAgentBench/5d71205cc20a8e95d43aa7cb7120e89ca3323e31/MLAgentBench/benchmarks/identify-contrails/scripts/research_problem.txt",
+    "58f0c9d4c3c4b3cc42f16e80ed8440156251ab7a2703f2c1d58536e7fa80ea53"
+  ],
+  "MLAgentBench_benchmarks_imdb_scripts_eval.py": [
+    "https://raw.githubusercontent.com/snap-stanford/MLAgentBench/5d71205cc20a8e95d43aa7cb7120e89ca3323e31/MLAgentBench/benchmarks/imdb/scripts/eval.py",
+    "f75762634131247941c22e783da7f2622b5a1d2e5e6f20be094caec90b6c34a7"
+  ],
+  "MLAgentBench_benchmarks_imdb_scripts_research_problem.txt": [
+    "https://raw.githubusercontent.com/snap-stanford/MLAgentBench/5d71205cc20a8e95d43aa7cb7120e89ca3323e31/MLAgentBench/benchmarks/imdb/scripts/research_problem.txt",
+    "af58a7368b9236d45a30551ff8990dfa5ee3168152c2e9a9e3725e8ab93e0f5a"
+  ],
+  "MLAgentBench_benchmarks_literature-review-tool_scripts_research_problem.txt": [
+    "https://raw.githubusercontent.com/snap-stanford/MLAgentBench/5d71205cc20a8e95d43aa7cb7120e89ca3323e31/MLAgentBench/benchmarks/literature-review-tool/scripts/research_problem.txt",
+    "2752bc23d11cac008756e6fead63b7024d1558947b2d35fa0a6fc62fd9dfab4b"
+  ],
+  "MLAgentBench_benchmarks_llama-inference_scripts_research_problem.txt": [
+    "https://raw.githubusercontent.com/snap-stanford/MLAgentBench/5d71205cc20a8e95d43aa7cb7120e89ca3323e31/MLAgentBench/benchmarks/llama-inference/scripts/research_problem.txt",
+    "28eafb7d3fea810a4d0f34a8dcac74a470adec7637a6e65f50cf1c67eace2825"
+  ],
+  "MLAgentBench_benchmarks_ogbn-arxiv_scripts_eval.py": [
+    "https://raw.githubusercontent.com/snap-stanford/MLAgentBench/5d71205cc20a8e95d43aa7cb7120e89ca3323e31/MLAgentBench/benchmarks/ogbn-arxiv/scripts/eval.py",
+    "7e9ffe1d585d9839c06c631ad94f8dc9d4c8b9441794313c7647c28c2f0d039b"
+  ],
+  "MLAgentBench_benchmarks_ogbn-arxiv_scripts_research_problem.txt": [
+    "https://raw.githubusercontent.com/snap-stanford/MLAgentBench/5d71205cc20a8e95d43aa7cb7120e89ca3323e31/MLAgentBench/benchmarks/ogbn-arxiv/scripts/research_problem.txt",
+    "9f6731bf6b0b3e6fbc9febd6ef91fd12052b6e042e4247c7ca89115b36030c13"
+  ],
+  "MLAgentBench_benchmarks_spaceship-titanic_scripts_eval.py": [
+    "https://raw.githubusercontent.com/snap-stanford/MLAgentBench/5d71205cc20a8e95d43aa7cb7120e89ca3323e31/MLAgentBench/benchmarks/spaceship-titanic/scripts/eval.py",
+    "920c95258d924b6bfddead9cef19ab737ab3f839aea6ace9146515ff866e7599"
+  ],
+  "MLAgentBench_benchmarks_spaceship-titanic_scripts_research_problem.txt": [
+    "https://raw.githubusercontent.com/snap-stanford/MLAgentBench/5d71205cc20a8e95d43aa7cb7120e89ca3323e31/MLAgentBench/benchmarks/spaceship-titanic/scripts/research_problem.txt",
+    "0c81e9260d8611884a3d904d56b03e270ea8d70292ba9f6a1d165d21df928ec0"
+  ],
+  "MLAgentBench_benchmarks_vectorization_scripts_eval.py": [
+    "https://raw.githubusercontent.com/snap-stanford/MLAgentBench/5d71205cc20a8e95d43aa7cb7120e89ca3323e31/MLAgentBench/benchmarks/vectorization/scripts/eval.py",
+    "991953c1c4e770a9335f1d8cff3a7edead961cbee81842133a0ef2b007b41d55"
+  ],
+  "MLAgentBench_benchmarks_vectorization_scripts_research_problem.txt": [
+    "https://raw.githubusercontent.com/snap-stanford/MLAgentBench/5d71205cc20a8e95d43aa7cb7120e89ca3323e31/MLAgentBench/benchmarks/vectorization/scripts/research_problem.txt",
+    "49ccb7b07a615230acb7d29826d2ff6a1b343192741b558f2443acb4eb1e61ab"
+  ],
+  "MLAgentBench_eval.py": [
+    "https://raw.githubusercontent.com/snap-stanford/MLAgentBench/5d71205cc20a8e95d43aa7cb7120e89ca3323e31/MLAgentBench/eval.py",
+    "778ffb72ac7ea2b6197bec455905091571c15063d34e758ee057c071402ca2fc"
+  ],
+  "cap101.txt": [
+    "https://people.brunel.ac.uk/~mastjjb/jeb/orlib/files/cap101.txt",
+    "7f1d0e32808b8c1bd9e3f49ee42dd758abb5a157da63ed52182f22bd14919ebe"
+  ],
+  "cap102.txt": [
+    "https://people.brunel.ac.uk/~mastjjb/jeb/orlib/files/cap102.txt",
+    "52725adf3d065fa7e6f365817c9ba5d9cec1261f93403b30fd15e00dd2cb8b40"
+  ],
+  "cap103.txt": [
+    "https://people.brunel.ac.uk/~mastjjb/jeb/orlib/files/cap103.txt",
+    "c22544480223e067fad39960171796d681e44b5e20041c4280779b9d57b65198"
+  ],
+  "cap104.txt": [
+    "https://people.brunel.ac.uk/~mastjjb/jeb/orlib/files/cap104.txt",
+    "cc4c0ab975191650dc12d85d7c93b6cc649ec5a448a29218fa39953451e16833"
+  ],
+  "cap131.txt": [
+    "https://people.brunel.ac.uk/~mastjjb/jeb/orlib/files/cap131.txt",
+    "3ea70c64d029f21a2065b588c4ffa7b0d60cab6ee82fd7775360e0f7e007b36a"
+  ],
+  "cap132.txt": [
+    "https://people.brunel.ac.uk/~mastjjb/jeb/orlib/files/cap132.txt",
+    "f9826bdee15ab1b0594170a9fafbcee7911e8dcf61e441886883fab77a4c1886"
+  ],
+  "cap133.txt": [
+    "https://people.brunel.ac.uk/~mastjjb/jeb/orlib/files/cap133.txt",
+    "c200ca2e51cd58b3b3fc5a43c584aa3c4c5b6ddee91fd90983c998ebdb90f402"
+  ],
+  "cap134.txt": [
+    "https://people.brunel.ac.uk/~mastjjb/jeb/orlib/files/cap134.txt",
+    "664737506cac1ac7c641e7daf618602e890a53d04cfde31389c98fff38112d7b"
+  ],
+  "cap71.txt": [
+    "https://people.brunel.ac.uk/~mastjjb/jeb/orlib/files/cap71.txt",
+    "dda7a533a674bd5c82766f58aa3ccb995f9cf7f776210f9aa1a7a49406ded8dc"
+  ],
+  "cap72.txt": [
+    "https://people.brunel.ac.uk/~mastjjb/jeb/orlib/files/cap72.txt",
+    "fbbc19aef762f3db1d1ba79500fee3268b36e4d482d6062a81153787b58174e1"
+  ],
+  "cap73.txt": [
+    "https://people.brunel.ac.uk/~mastjjb/jeb/orlib/files/cap73.txt",
+    "36ed79748e049e01fe7e2f254aeb62ef64ebef5090caf770083242089352c703"
+  ],
+  "cap74.txt": [
+    "https://people.brunel.ac.uk/~mastjjb/jeb/orlib/files/cap74.txt",
+    "a740928ead01307256663517055486660d8303b6c61b1a0b2b1e9f2b2fc3af06"
+  ],
+  "capa.txt": [
+    "https://people.brunel.ac.uk/~mastjjb/jeb/orlib/files/capa.txt",
+    "99df07aec953ac1e1d5e63578a0600aa3b899606a6a19fc1dfcf1a24739783f8"
+  ],
+  "capb.txt": [
+    "https://people.brunel.ac.uk/~mastjjb/jeb/orlib/files/capb.txt",
+    "1f35015e05b629877ae805f737c575e50ece0c71d4b818c7b63c0687f14f7728"
+  ],
+  "capc.txt": [
+    "https://people.brunel.ac.uk/~mastjjb/jeb/orlib/files/capc.txt",
+    "0c6e58103427b45c23829ab1a5b9fa92d01a3bfe0bac29085e3246ff23753011"
+  ],
+  "metric.py": [
+    "https://raw.githubusercontent.com/snap-stanford/MLAgentBench/5d71205cc20a8e95d43aa7cb7120e89ca3323e31/MLAgentBench/benchmarks/fathomnet/env/metric.py",
+    "43ea673d55e4a66d407bd7758c32837681fc34f3b00fd501924a0bcbe1c7490f"
+  ],
+  "nug12.dat": [
+    "https://raw.githubusercontent.com/0816keisuke/qaplib/9045465b65c25230d3235f81aced5cb090a03c62/instance/nug12/nug12.txt",
+    "968bc950f443c56f2ee698c56c7424eae114e5c1c5493f3629e67a978732d305"
+  ],
+  "nug12.sln": [
+    "https://raw.githubusercontent.com/0816keisuke/qaplib/9045465b65c25230d3235f81aced5cb090a03c62/instance/nug12/solution.txt",
+    "290db66fe472a2e32406dcdf6a5e53632c630e0feab3bfcb3e3a2ce48076b376"
+  ],
+  "nug14.dat": [
+    "https://raw.githubusercontent.com/0816keisuke/qaplib/9045465b65c25230d3235f81aced5cb090a03c62/instance/nug14/nug14.txt",
+    "242dfa1b284575a5a3b27e488bfe3d55e14ca58a533b428d147d7820cad81d41"
+  ],
+  "nug14.sln": [
+    "https://raw.githubusercontent.com/0816keisuke/qaplib/9045465b65c25230d3235f81aced5cb090a03c62/instance/nug14/solution.txt",
+    "c4259f0469f12aaaa73b8a729ed3baefd2dbb11fd05183301066ce99e365922f"
+  ],
+  "nug15.dat": [
+    "https://raw.githubusercontent.com/0816keisuke/qaplib/9045465b65c25230d3235f81aced5cb090a03c62/instance/nug15/nug15.txt",
+    "cd8dbe8386110ce1b77135d61257a16b35a1e5e24fc43340b07f9c7e23da7e29"
+  ],
+  "nug15.sln": [
+    "https://raw.githubusercontent.com/0816keisuke/qaplib/9045465b65c25230d3235f81aced5cb090a03c62/instance/nug15/solution.txt",
+    "592fbb227529ece84079feba3b6d96dde40c70ad1d2d6f3ab8af86da225a2bd1"
+  ],
+  "nug16a.dat": [
+    "https://raw.githubusercontent.com/0816keisuke/qaplib/9045465b65c25230d3235f81aced5cb090a03c62/instance/nug16a/nug16a.txt",
+    "9783e811bfe7745c3718b556486992fcb76de2990ba590e124c52b464c43e282"
+  ],
+  "nug16a.sln": [
+    "https://raw.githubusercontent.com/0816keisuke/qaplib/9045465b65c25230d3235f81aced5cb090a03c62/instance/nug16a/solution.txt",
+    "5133beab9e5c0dbf6e8009d06b00a792bffdd6b33fd8c33a2dc9ace77a97a491"
+  ],
+  "nug16b.dat": [
+    "https://raw.githubusercontent.com/0816keisuke/qaplib/9045465b65c25230d3235f81aced5cb090a03c62/instance/nug16b/nug16b.txt",
+    "31659e2c05bd0f51c24d171c7771fbc223e6df9e7a47272131333c5986894a41"
+  ],
+  "nug16b.sln": [
+    "https://raw.githubusercontent.com/0816keisuke/qaplib/9045465b65c25230d3235f81aced5cb090a03c62/instance/nug16b/solution.txt",
+    "dcde07de902881d4a605b98c6376074cb6c7c86b6c98fd5f47141af830a55539"
+  ],
+  "nug17.dat": [
+    "https://raw.githubusercontent.com/0816keisuke/qaplib/9045465b65c25230d3235f81aced5cb090a03c62/instance/nug17/nug17.txt",
+    "03b5118cfc25eea5d799534a514e456b52a2b622b62790ee5f340c45b5bc5ae0"
+  ],
+  "nug17.sln": [
+    "https://raw.githubusercontent.com/0816keisuke/qaplib/9045465b65c25230d3235f81aced5cb090a03c62/instance/nug17/solution.txt",
+    "f11cfce170b5a9f9a4375b92a67a98800a406ab4bbf72a0839904067b5a54c6a"
+  ],
+  "nug18.dat": [
+    "https://raw.githubusercontent.com/0816keisuke/qaplib/9045465b65c25230d3235f81aced5cb090a03c62/instance/nug18/nug18.txt",
+    "3ae4d2026674c1d6abbf7b7988350eb1b9152a3a49f0b819567493d77946b76f"
+  ],
+  "nug18.sln": [
+    "https://raw.githubusercontent.com/0816keisuke/qaplib/9045465b65c25230d3235f81aced5cb090a03c62/instance/nug18/solution.txt",
+    "d009f60fa62531da1008eaf452fa42566f42b0f0c75d52bee8b8680f3b3c9852"
+  ],
+  "nug20.dat": [
+    "https://raw.githubusercontent.com/0816keisuke/qaplib/9045465b65c25230d3235f81aced5cb090a03c62/instance/nug20/nug20.txt",
+    "11025aad9c720ef1726c22420dd534f272e3c480584c617638307739ecfad76d"
+  ],
+  "nug20.sln": [
+    "https://raw.githubusercontent.com/0816keisuke/qaplib/9045465b65c25230d3235f81aced5cb090a03c62/instance/nug20/solution.txt",
+    "609e4374a0e78da1a2828130b2ab9b3e7d3decaab2d8a887acce43e5b977bed7"
+  ],
+  "nug21.dat": [
+    "https://raw.githubusercontent.com/0816keisuke/qaplib/9045465b65c25230d3235f81aced5cb090a03c62/instance/nug21/nug21.txt",
+    "140fefc91be3e1f9c1ade01955d6902a5b8febe625a7f7fc82f8ead6aeefe5d6"
+  ],
+  "nug21.sln": [
+    "https://raw.githubusercontent.com/0816keisuke/qaplib/9045465b65c25230d3235f81aced5cb090a03c62/instance/nug21/solution.txt",
+    "2a3ef4b1555493c2a105ef5617c39ff20f7b1b2c34586910a76ae8971d53bf30"
+  ],
+  "nug22.dat": [
+    "https://raw.githubusercontent.com/0816keisuke/qaplib/9045465b65c25230d3235f81aced5cb090a03c62/instance/nug22/nug22.txt",
+    "3a89494939a0031d0f829c92a36dc2836019767d139cc9921dc61ebfee413a59"
+  ],
+  "nug22.sln": [
+    "https://raw.githubusercontent.com/0816keisuke/qaplib/9045465b65c25230d3235f81aced5cb090a03c62/instance/nug22/solution.txt",
+    "66e040648c9e7480d284115b651613c6bb193024309002465fd8cad52ea18eeb"
+  ],
+  "nug24.dat": [
+    "https://raw.githubusercontent.com/0816keisuke/qaplib/9045465b65c25230d3235f81aced5cb090a03c62/instance/nug24/nug24.txt",
+    "1d6ce79e462d8104644f450411de6ed082b87a4a5ed93f37d6f5b57cf0d29493"
+  ],
+  "nug24.sln": [
+    "https://raw.githubusercontent.com/0816keisuke/qaplib/9045465b65c25230d3235f81aced5cb090a03c62/instance/nug24/solution.txt",
+    "d44f7b4fdf0cbeab689e9e6b3667f86e693cad9ba63875cf577780a766c6069a"
+  ],
+  "nug25.dat": [
+    "https://raw.githubusercontent.com/0816keisuke/qaplib/9045465b65c25230d3235f81aced5cb090a03c62/instance/nug25/nug25.txt",
+    "88aef395c742d864a4e256e5d41afe3d681d90084b07df0e123dea621e9de2f0"
+  ],
+  "nug25.sln": [
+    "https://raw.githubusercontent.com/0816keisuke/qaplib/9045465b65c25230d3235f81aced5cb090a03c62/instance/nug25/solution.txt",
+    "ab4534fb60e29e000aa682c9f45006632193ab63a09328a716970acb513f4e55"
+  ],
+  "nug27.dat": [
+    "https://raw.githubusercontent.com/0816keisuke/qaplib/9045465b65c25230d3235f81aced5cb090a03c62/instance/nug27/nug27.txt",
+    "59033d0eed5c5b9b34e1782eb121816deba25a970c955f95b6edc40d44bbfed7"
+  ],
+  "nug27.sln": [
+    "https://raw.githubusercontent.com/0816keisuke/qaplib/9045465b65c25230d3235f81aced5cb090a03c62/instance/nug27/solution.txt",
+    "fcce11afd315ff40d9fb6e1d125fa3dd8c43088ed557d5aca9e75222e97c47f2"
+  ],
+  "nug28.dat": [
+    "https://raw.githubusercontent.com/0816keisuke/qaplib/9045465b65c25230d3235f81aced5cb090a03c62/instance/nug28/nug28.txt",
+    "796ec401a7a2d77d374b6831c5daad6a29671999048d90602304f17c164ec3fe"
+  ],
+  "nug28.sln": [
+    "https://raw.githubusercontent.com/0816keisuke/qaplib/9045465b65c25230d3235f81aced5cb090a03c62/instance/nug28/solution.txt",
+    "211bc46db038c760152d047d26846ea534e3d1056514b67795f9c93ffa1bf3b0"
+  ],
+  "nug30.dat": [
+    "https://raw.githubusercontent.com/0816keisuke/qaplib/9045465b65c25230d3235f81aced5cb090a03c62/instance/nug30/nug30.txt",
+    "7c9028290a115f3f0db541a483d8be33df10c07306ae00aca740bd2c8c85d6a4"
+  ],
+  "nug30.sln": [
+    "https://raw.githubusercontent.com/0816keisuke/qaplib/9045465b65c25230d3235f81aced5cb090a03c62/instance/nug30/solution.txt",
+    "e1f475251ff6c69156802e40b4ba215b341d159cd92a03118b14d90b52bea2c1"
+  ],
+  "plot.py": [
+    "https://raw.githubusercontent.com/snap-stanford/MLAgentBench/5d71205cc20a8e95d43aa7cb7120e89ca3323e31/MLAgentBench/plot.py",
+    "478f10d6d7ae3865bb69f32815fd62003a38fe32a15f186b14130c684543f3b2"
+  ],
+  "src_tot_data_24_24.csv": [
+    "https://raw.githubusercontent.com/princeton-nlp/tree-of-thought-llm/8050e67d0e3a0fddc424d7fa5801538722a4c4cc/src/tot/data/24/24.csv",
+    "b9f12b3e36d987a3c714c4cef17d89a137d7c59da26532fcfb93b4821d8111b5"
+  ],
+  "src_tot_tasks_game24.py": [
+    "https://raw.githubusercontent.com/princeton-nlp/tree-of-thought-llm/8050e67d0e3a0fddc424d7fa5801538722a4c4cc/src/tot/tasks/game24.py",
+    "09d01c6a6c44da339019212a3bc0006e356c96641c3c1b28807b8a3508c0b540"
+  ],
+  "uncapopt.txt": [
+    "https://people.brunel.ac.uk/~mastjjb/jeb/orlib/files/uncapopt.txt",
+    "88136637f2045dfd8b4ab9ba900f618951fde7ea9055f7677ab292098176106f"
+  ],
+  "wt40.txt": [
+    "https://people.brunel.ac.uk/~mastjjb/jeb/orlib/files/wt40.txt",
+    "5dd427983a38dc76a0ce585e66c33d682010d3ec19c498a917cb7583544c8128"
+  ],
+  "wt50.txt": [
+    "https://people.brunel.ac.uk/~mastjjb/jeb/orlib/files/wt50.txt",
+    "2a04fea5345466522eaa53c7d2f8a6838d37b8b908cb47db241dda2724ed67c3"
+  ],
+  "wtopt40.txt": [
+    "https://people.brunel.ac.uk/~mastjjb/jeb/orlib/files/wtopt40.txt",
+    "666da14a606fc9c1efaff15f60632d815ae3cfc1a149a1e8428e75c003e6e8bf"
+  ],
+  "wtopt50.txt": [
+    "https://people.brunel.ac.uk/~mastjjb/jeb/orlib/files/wtopt50.txt",
+    "a1927ef03a996f5cc56bb0603d866ddde78e5fa2336cea2c73bd563fcdc6cbcf"
+  ]
+}

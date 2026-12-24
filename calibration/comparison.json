@@ -1,0 +1,210 @@
+{
+  "development": {
+    "4": {
+      "assignment": {
+        "attainable": [
+          100,
+          99.49190186867575
+        ],
+        "equal_five": [
+          81,
+          81.33839243281473
+        ],
+        "equal_variable": [
+          97,
+          96.48243042532181
+        ]
+      },
+      "cover": {
+        "attainable": [
+          64,
+          64.12849557774695
+        ],
+        "equal_five": [
+          41,
+          40.85287832803459
+        ],
+        "equal_variable": [
+          63,
+          64.12849557774695
+        ]
+      },
+      "pmed": {
+        "attainable": [
+          0,
+          0.0
+        ],
+        "equal_five": [
+          0,
+          0.0
+        ],
+        "equal_variable": [
+          8,
+          7.897435897435898
+        ]
+      }
+    },
+    "5": {
+      "assignment": {
+        "attainable": [
+          88,
+          88.5185303390424
+        ],
+        "equal_five": [
+          43,
+          41.16516202392453
+        ],
+        "equal_variable": [
+          71,
+          71.74334570088031
+        ]
+      },
+      "cover": {
+        "attainable": [
+          28,
+          24.21045430212511
+        ],
+        "equal_five": [
+          12,
+          10.616372986561622
+        ],
+        "equal_variable": [
+          25,
+          24.21045430212511
+        ]
+      },
+      "pmed": {
+        "attainable": [
+          0,
+          0.0
+        ],
+        "equal_five": [
+          0,
+          0.0
+        ],
+        "equal_variable": [
+          6,
+          6.102564102564102
+        ]
+      }
+    }
+  },
+  "held": {
+    "4": {
+      "qap": {
+        "attainable": [
+          3,
+          3.0
+        ],
+        "equal_five": [
+          3,
+          3.0
+        ],
+        "equal_variable": [
+          3,
+          3.0
+        ]
+      },
+      "warehouse": {
+        "attainable": [
+          0,
+          0.0
+        ],
+        "equal_five": [
+          0,
+          0.0
+        ],
+        "equal_variable": [
+          0,
+          0.0
+        ]
+      },
+      "wt40": {
+        "attainable": [
+          20,
+          19.699856127930058
+        ],
+        "equal_five": [
+          19,
+          18.05696489732553
+        ],
+        "equal_variable": [
+          19,
+          18.05696489732553
+        ]
+      },
+      "wt50": {
+        "attainable": [
+          20,
+          20.095738404185113
+        ],
+        "equal_five": [
+          18,
+          17.63543305684924
+        ],
+        "equal_variable": [
+          20,
+          19.297201940338233
+        ]
+      }
+    },
+    "5": {
+      "qap": {
+        "attainable": [
+          3,
+          3.0
+        ],
+        "equal_five": [
+          3,
+          3.0
+        ],
+        "equal_variable": [
+          3,
+          3.0
+        ]
+      },
+      "warehouse": {
+        "attainable": [
+          0,
+          0.0
+        ],
+        "equal_five": [
+          0,
+          0.0
+        ],
+        "equal_variable": [
+          0,
+          0.0
+        ]
+      },
+      "wt40": {
+        "attainable": [
+          19,
+          9.331510797440554
+        ],
+        "equal_five": [
+          18,
+          7.624051845537445
+        ],
+        "equal_variable": [
+          18,
+          7.624051845537445
+        ]
+      },
+      "wt50": {
+        "attainable": [
+          19,
+          9.802799221553714
+        ],
+        "equal_five": [
+          17,
+          7.238998722025452
+        ],
+        "equal_variable": [
+          18,
+          8.878524836399752
+        ]
+      }
+    }
+  }
+}

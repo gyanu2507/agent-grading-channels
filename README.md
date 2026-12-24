@@ -18,6 +18,8 @@ A [fresh evaluation](extensions/README.md) compares eight rules on 1,040 inputs.
 
 The [compression proofs](extensions/proofs/README.md) resolve the last three sets. With optimal references, the five-point target blocked 32 of 100 signal fitting sets and three of 100 compression sets. Each of the other six tasks admitted a pass in all 100 sets.
 
+A [held-out study](calibration/README.md) checks 280 new inputs and compares equal and adaptive search budgets. The [portable checker](calibration/toolkit.md) measures how input grouping and score error change what can pass. The [native audits](calibration/native.md) and [behavioral intervals](calibration/behavior.md) report separate outcomes.
+
 ## Original study
 
 Agent benchmarks grade work with hidden tests, reference outputs and scorers. Information about that grade often reaches the agent during the run. This study sorts the ways it gets there into six channels, counts them in real task-building records, and compares how agents behave under different checker settings. A follow-up isolates the offer of a pass message.

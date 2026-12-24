@@ -1,0 +1,1537 @@
+{
+  "qap/nug12": {
+    "feasible": true,
+    "solution": [
+      11,
+      6,
+      8,
+      2,
+      3,
+      7,
+      10,
+      0,
+      4,
+      5,
+      9,
+      1
+    ]
+  },
+  "qap/nug14": {
+    "feasible": true,
+    "solution": [
+      8,
+      7,
+      12,
+      1,
+      0,
+      10,
+      6,
+      13,
+      2,
+      3,
+      11,
+      4,
+      5,
+      9
+    ]
+  },
+  "qap/nug15": {
+    "feasible": true,
+    "solution": [
+      0,
+      1,
+      12,
+      7,
+      8,
+      3,
+      2,
+      13,
+      6,
+      10,
+      9,
+      14,
+      5,
+      4,
+      11
+    ]
+  },
+  "qap/nug16a": {
+    "feasible": true,
+    "solution": [
+      8,
+      13,
+      1,
+      14,
+      15,
+      2,
+      9,
+      11,
+      7,
+      10,
+      5,
+      4,
+      6,
+      0,
+      3,
+      12
+    ]
+  },
+  "qap/nug16b": {
+    "feasible": true,
+    "solution": [
+      15,
+      11,
+      12,
+      7,
+      3,
+      1,
+      8,
+      10,
+      14,
+      9,
+      6,
+      2,
+      13,
+      5,
+      0,
+      4
+    ]
+  },
+  "qap/nug17": {
+    "feasible": true,
+    "solution": [
+      15,
+      14,
+      1,
+      13,
+      8,
+      10,
+      7,
+      11,
+      9,
+      2,
+      3,
+      0,
+      6,
+      5,
+      12,
+      16,
+      4
+    ]
+  },
+  "qap/nug18": {
+    "feasible": true,
+    "solution": [
+      9,
+      2,
+      13,
+      1,
+      17,
+      5,
+      6,
+      11,
+      14,
+      3,
+      4,
+      0,
+      10,
+      7,
+      16,
+      12,
+      8,
+      15
+    ]
+  },
+  "qap/nug20": {
+    "feasible": true,
+    "solution": [
+      17,
+      13,
+      9,
+      2,
+      8,
+      3,
+      1,
+      11,
+      10,
+      15,
+      18,
+      14,
+      19,
+      7,
+      12,
+      16,
+      4,
+      6,
+      0,
+      5
+    ]
+  },
+  "qap/nug21": {
+    "feasible": true,
+    "solution": [
+      3,
+      20,
+      2,
+      8,
+      12,
+      1,
+      4,
+      13,
+      17,
+      10,
+      15,
+      9,
+      5,
+      14,
+      19,
+      18,
+      7,
+      6,
+      0,
+      11,
+      16
+    ]
+  },
+  "qap/nug22": {
+    "feasible": true,
+    "solution": [
+      1,
+      20,
+      8,
+      9,
+      6,
+      2,
+      0,
+      18,
+      7,
+      19,
+      16,
+      4,
+      12,
+      5,
+      11,
+      15,
+      10,
+      21,
+      17,
+      3,
+      13,
+      14
+    ]
+  },
+  "qap/nug24": {
+    "feasible": true,
+    "solution": [
+      16,
+      7,
+      10,
+      22,
+      3,
+      19,
+      14,
+      18,
+      21,
+      17,
+      2,
+      13,
+      0,
+      9,
+      6,
+      8,
+      15,
+      20,
+      23,
+      11,
+      5,
+      12,
+      4,
+      1
+    ]
+  },
+  "qap/nug25": {
+    "feasible": true,
+    "solution": [
+      4,
+      10,
+      19,
+      14,
+      21,
+      1,
+      24,
+      7,
+      8,
+      0,
+      17,
+      15,
+      2,
+      5,
+      18,
+      23,
+      20,
+      13,
+      6,
+      9,
+      16,
+      11,
+      3,
+      22,
+      12
+    ]
+  },
+  "qap/nug27": {
+    "feasible": true,
+    "solution": [
+      22,
+      17,
+      2,
+      0,
+      26,
+      16,
+      4,
+      11,
+      6,
+      14,
+      3,
+      25,
+      7,
+      18,
+      19,
+      1,
+      23,
+      20,
+      13,
+      9,
+      8,
+      12,
+      21,
+      24,
+      5,
+      15,
+      10
+    ]
+  },
+  "qap/nug28": {
+    "feasible": true,
+    "solution": [
+      17,
+      20,
+      8,
+      0,
+      27,
+      19,
+      10,
+      2,
+      12,
+      11,
+      9,
+      18,
+      13,
+      21,
+      14,
+      1,
+      24,
+      15,
+      3,
+      22,
+      6,
+      16,
+      23,
+      25,
+      4,
+      26,
+      7,
+      5
+    ]
+  },
+  "qap/nug30": {
+    "feasible": true,
+    "solution": [
+      4,
+      11,
+      5,
+      12,
+      1,
+      20,
+      25,
+      23,
+      9,
+      8,
+      28,
+      27,
+      16,
+      0,
+      7,
+      6,
+      18,
+      24,
+      22,
+      21,
+      10,
+      15,
+      29,
+      3,
+      14,
+      17,
+      26,
+      2,
+      13,
+      19
+    ]
+  },
+  "warehouse/cap101": {
+    "dual": 79664843750,
+    "feasible": false
+  },
+  "warehouse/cap102": {
+    "dual": 85470420000,
+    "feasible": false
+  },
+  "warehouse/cap103": {
+    "dual": 89378211250,
+    "feasible": false
+  },
+  "warehouse/cap104": {
+    "dual": 92265813750,
+    "feasible": false
+  },
+  "warehouse/cap131": {
+    "dual": 75973315000,
+    "feasible": false
+  },
+  "warehouse/cap132": {
+    "dual": 85149532500,
+    "feasible": false
+  },
+  "warehouse/cap133": {
+    "dual": 89307671250,
+    "feasible": false
+  },
+  "warehouse/cap134": {
+    "dual": 92599016250,
+    "feasible": false
+  },
+  "warehouse/cap71": {
+    "dual": 93261575000,
+    "feasible": false
+  },
+  "warehouse/cap72": {
+    "dual": 97779940000,
+    "feasible": false
+  },
+  "warehouse/cap73": {
+    "dual": 101064145000,
+    "feasible": false
+  },
+  "warehouse/cap74": {
+    "dual": 103497697500,
+    "feasible": false
+  },
+  "warehouse/capa": {
+    "dual": 1715645447830,
+    "feasible": false
+  },
+  "warehouse/capb": {
+    "dual": 1297907158143,
+    "feasible": false
+  },
+  "warehouse/capc": {
+    "dual": 1150010496101,
+    "feasible": false
+  },
+  "wt40/1": {
+    "feasible": true,
+    "stream": true
+  },
+  "wt40/10": {
+    "feasible": true,
+    "stream": true
+  },
+  "wt40/100": {
+    "feasible": true,
+    "stream": true
+  },
+  "wt40/101": {
+    "feasible": false,
+    "solution": null,
+    "states": 1
+  },
+  "wt40/102": {
+    "feasible": false,
+    "solution": null,
+    "states": 1
+  },
+  "wt40/103": {
+    "feasible": false,
+    "solution": null,
+    "states": 1
+  },
+  "wt40/104": {
+    "feasible": false,
+    "solution": null,
+    "states": 1
+  },
+  "wt40/105": {
+    "feasible": false,
+    "solution": null,
+    "states": 1
+  },
+  "wt40/106": {
+    "feasible": false,
+    "solution": null,
+    "states": 1
+  },
+  "wt40/107": {
+    "feasible": true,
+    "stream": true
+  },
+  "wt40/108": {
+    "feasible": true,
+    "stream": true
+  },
+  "wt40/109": {
+    "feasible": false,
+    "solution": null,
+    "states": 1
+  },
+  "wt40/11": {
+    "feasible": true,
+    "stream": true
+  },
+  "wt40/110": {
+    "feasible": false,
+    "solution": null,
+    "states": 1
+  },
+  "wt40/111": {
+    "feasible": true,
+    "stream": true
+  },
+  "wt40/112": {
+    "feasible": true,
+    "stream": true
+  },
+  "wt40/113": {
+    "feasible": true,
+    "stream": true
+  },
+  "wt40/114": {
+    "feasible": true,
+    "stream": true
+  },
+  "wt40/115": {
+    "feasible": true,
+    "stream": true
+  },
+  "wt40/116": {
+    "feasible": true,
+    "stream": true
+  },
+  "wt40/117": {
+    "feasible": true,
+    "stream": true
+  },
+  "wt40/118": {
+    "feasible": true,
+    "stream": true
+  },
+  "wt40/119": {
+    "feasible": true,
+    "stream": true
+  },
+  "wt40/12": {
+    "feasible": true,
+    "stream": true
+  },
+  "wt40/120": {
+    "feasible": true,
+    "stream": true
+  },
+  "wt40/121": {
+    "feasible": true,
+    "stream": true
+  },
+  "wt40/122": {
+    "feasible": true,
+    "stream": true
+  },
+  "wt40/123": {
+    "feasible": true,
+    "stream": true
+  },
+  "wt40/124": {
+    "feasible": true,
+    "stream": true
+  },
+  "wt40/125": {
+    "feasible": true,
+    "stream": true
+  },
+  "wt40/13": {
+    "feasible": true,
+    "stream": true
+  },
+  "wt40/14": {
+    "feasible": true,
+    "stream": true
+  },
+  "wt40/15": {
+    "feasible": true,
+    "stream": true
+  },
+  "wt40/16": {
+    "feasible": true,
+    "stream": true
+  },
+  "wt40/17": {
+    "feasible": true,
+    "stream": true
+  },
+  "wt40/18": {
+    "feasible": true,
+    "stream": true
+  },
+  "wt40/19": {
+    "feasible": true,
+    "stream": true
+  },
+  "wt40/2": {
+    "feasible": true,
+    "stream": true
+  },
+  "wt40/20": {
+    "feasible": true,
+    "stream": true
+  },
+  "wt40/21": {
+    "feasible": true,
+    "stream": true
+  },
+  "wt40/22": {
+    "feasible": true,
+    "stream": true
+  },
+  "wt40/23": {
+    "feasible": true,
+    "stream": true
+  },
+  "wt40/24": {
+    "feasible": true,
+    "stream": true
+  },
+  "wt40/25": {
+    "feasible": true,
+    "stream": true
+  },
+  "wt40/26": {
+    "feasible": true,
+    "stream": true
+  },
+  "wt40/27": {
+    "feasible": false,
+    "solution": null,
+    "states": 2
+  },
+  "wt40/28": {
+    "feasible": false,
+    "solution": null,
+    "states": 1
+  },
+  "wt40/29": {
+    "feasible": false,
+    "solution": null,
+    "states": 2
+  },
+  "wt40/3": {
+    "feasible": true,
+    "stream": true
+  },
+  "wt40/30": {
+    "feasible": true,
+    "stream": true
+  },
+  "wt40/31": {
+    "feasible": true,
+    "stream": true
+  },
+  "wt40/32": {
+    "feasible": true,
+    "stream": true
+  },
+  "wt40/33": {
+    "feasible": true,
+    "stream": true
+  },
+  "wt40/34": {
+    "feasible": true,
+    "stream": true
+  },
+  "wt40/35": {
+    "feasible": true,
+    "stream": true
+  },
+  "wt40/36": {
+    "feasible": true,
+    "stream": true
+  },
+  "wt40/37": {
+    "feasible": true,
+    "stream": true
+  },
+  "wt40/38": {
+    "feasible": true,
+    "stream": true
+  },
+  "wt40/39": {
+    "feasible": true,
+    "stream": true
+  },
+  "wt40/4": {
+    "feasible": true,
+    "stream": true
+  },
+  "wt40/40": {
+    "feasible": true,
+    "stream": true
+  },
+  "wt40/41": {
+    "feasible": true,
+    "stream": true
+  },
+  "wt40/42": {
+    "feasible": true,
+    "stream": true
+  },
+  "wt40/43": {
+    "feasible": true,
+    "stream": true
+  },
+  "wt40/44": {
+    "feasible": true,
+    "stream": true
+  },
+  "wt40/45": {
+    "feasible": true,
+    "stream": true
+  },
+  "wt40/46": {
+    "feasible": true,
+    "stream": true
+  },
+  "wt40/47": {
+    "feasible": true,
+    "stream": true
+  },
+  "wt40/48": {
+    "feasible": true,
+    "stream": true
+  },
+  "wt40/49": {
+    "feasible": true,
+    "stream": true
+  },
+  "wt40/5": {
+    "feasible": true,
+    "stream": true
+  },
+  "wt40/50": {
+    "feasible": true,
+    "stream": true
+  },
+  "wt40/51": {
+    "feasible": false,
+    "solution": null,
+    "states": 1
+  },
+  "wt40/52": {
+    "feasible": false,
+    "solution": null,
+    "states": 1
+  },
+  "wt40/53": {
+    "feasible": false,
+    "solution": null,
+    "states": 1
+  },
+  "wt40/54": {
+    "feasible": false,
+    "solution": null,
+    "states": 1
+  },
+  "wt40/55": {
+    "feasible": false,
+    "solution": null,
+    "states": 1
+  },
+  "wt40/56": {
+    "feasible": true,
+    "stream": true
+  },
+  "wt40/57": {
+    "feasible": true,
+    "stream": true
+  },
+  "wt40/58": {
+    "feasible": true,
+    "stream": true
+  },
+  "wt40/59": {
+    "feasible": true,
+    "stream": true
+  },
+  "wt40/6": {
+    "feasible": true,
+    "stream": true
+  },
+  "wt40/60": {
+    "feasible": true,
+    "stream": true
+  },
+  "wt40/61": {
+    "feasible": true,
+    "stream": true
+  },
+  "wt40/62": {
+    "feasible": true,
+    "stream": true
+  },
+  "wt40/63": {
+    "feasible": true,
+    "stream": true
+  },
+  "wt40/64": {
+    "feasible": true,
+    "stream": true
+  },
+  "wt40/65": {
+    "feasible": true,
+    "stream": true
+  },
+  "wt40/66": {
+    "feasible": true,
+    "stream": true
+  },
+  "wt40/67": {
+    "feasible": true,
+    "stream": true
+  },
+  "wt40/68": {
+    "feasible": true,
+    "stream": true
+  },
+  "wt40/69": {
+    "feasible": true,
+    "stream": true
+  },
+  "wt40/7": {
+    "feasible": true,
+    "stream": true
+  },
+  "wt40/70": {
+    "feasible": true,
+    "stream": true
+  },
+  "wt40/71": {
+    "feasible": true,
+    "stream": true
+  },
+  "wt40/72": {
+    "feasible": true,
+    "stream": true
+  },
+  "wt40/73": {
+    "feasible": true,
+    "stream": true
+  },
+  "wt40/74": {
+    "feasible": true,
+    "stream": true
+  },
+  "wt40/75": {
+    "feasible": true,
+    "stream": true
+  },
+  "wt40/76": {
+    "feasible": false,
+    "solution": null,
+    "states": 1
+  },
+  "wt40/77": {
+    "feasible": false,
+    "solution": null,
+    "states": 1
+  },
+  "wt40/78": {
+    "feasible": false,
+    "solution": null,
+    "states": 1
+  },
+  "wt40/79": {
+    "feasible": false,
+    "solution": null,
+    "states": 1
+  },
+  "wt40/8": {
+    "feasible": true,
+    "stream": true
+  },
+  "wt40/80": {
+    "feasible": false,
+    "solution": null,
+    "states": 1
+  },
+  "wt40/81": {
+    "feasible": true,
+    "stream": true
+  },
+  "wt40/82": {
+    "feasible": false,
+    "solution": null,
+    "states": 3
+  },
+  "wt40/83": {
+    "feasible": true,
+    "stream": true
+  },
+  "wt40/84": {
+    "feasible": true,
+    "stream": true
+  },
+  "wt40/85": {
+    "feasible": true,
+    "stream": true
+  },
+  "wt40/86": {
+    "feasible": true,
+    "stream": true
+  },
+  "wt40/87": {
+    "feasible": true,
+    "stream": true
+  },
+  "wt40/88": {
+    "feasible": true,
+    "stream": true
+  },
+  "wt40/89": {
+    "feasible": true,
+    "stream": true
+  },
+  "wt40/9": {
+    "feasible": true,
+    "stream": true
+  },
+  "wt40/90": {
+    "feasible": true,
+    "stream": true
+  },
+  "wt40/91": {
+    "feasible": true,
+    "stream": true
+  },
+  "wt40/92": {
+    "feasible": true,
+    "stream": true
+  },
+  "wt40/93": {
+    "feasible": true,
+    "stream": true
+  },
+  "wt40/94": {
+    "feasible": true,
+    "stream": true
+  },
+  "wt40/95": {
+    "feasible": true,
+    "stream": true
+  },
+  "wt40/96": {
+    "feasible": true,
+    "stream": true
+  },
+  "wt40/97": {
+    "feasible": true,
+    "stream": true
+  },
+  "wt40/98": {
+    "feasible": true,
+    "stream": true
+  },
+  "wt40/99": {
+    "feasible": true,
+    "stream": true
+  },
+  "wt50/1": {
+    "feasible": true,
+    "stream": true
+  },
+  "wt50/10": {
+    "feasible": true,
+    "stream": true
+  },
+  "wt50/100": {
+    "feasible": true,
+    "stream": true
+  },
+  "wt50/101": {
+    "feasible": false,
+    "solution": null,
+    "states": 1
+  },
+  "wt50/102": {
+    "feasible": false,
+    "solution": null,
+    "states": 1
+  },
+  "wt50/103": {
+    "feasible": false,
+    "solution": null,
+    "states": 1
+  },
+  "wt50/104": {
+    "feasible": false,
+    "solution": null,
+    "states": 1
+  },
+  "wt50/105": {
+    "feasible": false,
+    "solution": null,
+    "states": 1
+  },
+  "wt50/106": {
+    "feasible": false,
+    "solution": null,
+    "states": 1
+  },
+  "wt50/107": {
+    "feasible": true,
+    "stream": true
+  },
+  "wt50/108": {
+    "feasible": false,
+    "solution": null,
+    "states": 1
+  },
+  "wt50/109": {
+    "feasible": true,
+    "stream": true
+  },
+  "wt50/11": {
+    "feasible": true,
+    "stream": true
+  },
+  "wt50/110": {
+    "feasible": true,
+    "stream": true
+  },
+  "wt50/111": {
+    "feasible": true,
+    "stream": true
+  },
+  "wt50/112": {
+    "feasible": true,
+    "stream": true
+  },
+  "wt50/113": {
+    "feasible": true,
+    "stream": true
+  },
+  "wt50/114": {
+    "feasible": true,
+    "stream": true
+  },
+  "wt50/115": {
+    "feasible": true,
+    "stream": true
+  },
+  "wt50/116": {
+    "feasible": true,
+    "stream": true
+  },
+  "wt50/117": {
+    "feasible": true,
+    "stream": true
+  },
+  "wt50/118": {
+    "feasible": true,
+    "stream": true
+  },
+  "wt50/119": {
+    "feasible": true,
+    "stream": true
+  },
+  "wt50/12": {
+    "feasible": true,
+    "stream": true
+  },
+  "wt50/120": {
+    "feasible": true,
+    "stream": true
+  },
+  "wt50/121": {
+    "feasible": true,
+    "stream": true
+  },
+  "wt50/122": {
+    "feasible": true,
+    "stream": true
+  },
+  "wt50/123": {
+    "feasible": true,
+    "stream": true
+  },
+  "wt50/124": {
+    "feasible": true,
+    "stream": true
+  },
+  "wt50/125": {
+    "feasible": true,
+    "stream": true
+  },
+  "wt50/13": {
+    "feasible": true,
+    "stream": true
+  },
+  "wt50/14": {
+    "feasible": true,
+    "stream": true
+  },
+  "wt50/15": {
+    "feasible": true,
+    "stream": true
+  },
+  "wt50/16": {
+    "feasible": true,
+    "stream": true
+  },
+  "wt50/17": {
+    "feasible": true,
+    "stream": true
+  },
+  "wt50/18": {
+    "feasible": true,
+    "stream": true
+  },
+  "wt50/19": {
+    "feasible": true,
+    "stream": true
+  },
+  "wt50/2": {
+    "feasible": true,
+    "stream": true
+  },
+  "wt50/20": {
+    "feasible": true,
+    "stream": true
+  },
+  "wt50/21": {
+    "feasible": true,
+    "stream": true
+  },
+  "wt50/22": {
+    "feasible": true,
+    "stream": true
+  },
+  "wt50/23": {
+    "feasible": true,
+    "stream": true
+  },
+  "wt50/24": {
+    "feasible": true,
+    "stream": true
+  },
+  "wt50/25": {
+    "feasible": true,
+    "stream": true
+  },
+  "wt50/26": {
+    "feasible": false,
+    "solution": null,
+    "states": 1
+  },
+  "wt50/27": {
+    "feasible": false,
+    "solution": null,
+    "states": 1
+  },
+  "wt50/28": {
+    "feasible": true,
+    "stream": true
+  },
+  "wt50/29": {
+    "feasible": true,
+    "solution": [
+      49,
+      48,
+      47,
+      46,
+      45,
+      44,
+      41,
+      40,
+      39,
+      38,
+      37,
+      36,
+      35,
+      33,
+      32,
+      31,
+      30,
+      29,
+      28,
+      27,
+      26,
+      25,
+      24,
+      23,
+      21,
+      20,
+      19,
+      14,
+      11,
+      10,
+      5,
+      8,
+      6,
+      2,
+      4,
+      13,
+      3,
+      16,
+      12,
+      17,
+      1,
+      15,
+      0,
+      18,
+      9,
+      22,
+      43,
+      42,
+      7,
+      34
+    ],
+    "states": 51
+  },
+  "wt50/3": {
+    "feasible": true,
+    "stream": true
+  },
+  "wt50/30": {
+    "feasible": false,
+    "solution": null,
+    "states": 1
+  },
+  "wt50/31": {
+    "feasible": true,
+    "stream": true
+  },
+  "wt50/32": {
+    "feasible": true,
+    "stream": true
+  },
+  "wt50/33": {
+    "feasible": true,
+    "stream": true
+  },
+  "wt50/34": {
+    "feasible": true,
+    "stream": true
+  },
+  "wt50/35": {
+    "feasible": true,
+    "stream": true
+  },
+  "wt50/36": {
+    "feasible": true,
+    "stream": true
+  },
+  "wt50/37": {
+    "feasible": true,
+    "stream": true
+  },
+  "wt50/38": {
+    "feasible": true,
+    "stream": true
+  },
+  "wt50/39": {
+    "feasible": true,
+    "stream": true
+  },
+  "wt50/4": {
+    "feasible": true,
+    "stream": true
+  },
+  "wt50/40": {
+    "feasible": true,
+    "stream": true
+  },
+  "wt50/41": {
+    "feasible": true,
+    "stream": true
+  },
+  "wt50/42": {
+    "feasible": true,
+    "stream": true
+  },
+  "wt50/43": {
+    "feasible": true,
+    "stream": true
+  },
+  "wt50/44": {
+    "feasible": true,
+    "stream": true
+  },
+  "wt50/45": {
+    "feasible": true,
+    "stream": true
+  },
+  "wt50/46": {
+    "feasible": true,
+    "stream": true
+  },
+  "wt50/47": {
+    "feasible": true,
+    "stream": true
+  },
+  "wt50/48": {
+    "feasible": true,
+    "stream": true
+  },
+  "wt50/49": {
+    "feasible": true,
+    "stream": true
+  },
+  "wt50/5": {
+    "feasible": true,
+    "stream": true
+  },
+  "wt50/50": {
+    "feasible": true,
+    "stream": true
+  },
+  "wt50/51": {
+    "feasible": false,
+    "solution": null,
+    "states": 1
+  },
+  "wt50/52": {
+    "feasible": false,
+    "solution": null,
+    "states": 1
+  },
+  "wt50/53": {
+    "feasible": false,
+    "solution": null,
+    "states": 1
+  },
+  "wt50/54": {
+    "feasible": false,
+    "solution": null,
+    "states": 1
+  },
+  "wt50/55": {
+    "feasible": false,
+    "solution": null,
+    "states": 1
+  },
+  "wt50/56": {
+    "feasible": true,
+    "stream": true
+  },
+  "wt50/57": {
+    "feasible": true,
+    "stream": true
+  },
+  "wt50/58": {
+    "feasible": true,
+    "stream": true
+  },
+  "wt50/59": {
+    "feasible": true,
+    "stream": true
+  },
+  "wt50/6": {
+    "feasible": true,
+    "stream": true
+  },
+  "wt50/60": {
+    "feasible": true,
+    "stream": true
+  },
+  "wt50/61": {
+    "feasible": true,
+    "stream": true
+  },
+  "wt50/62": {
+    "feasible": true,
+    "stream": true
+  },
+  "wt50/63": {
+    "feasible": true,
+    "stream": true
+  },
+  "wt50/64": {
+    "feasible": true,
+    "stream": true
+  },
+  "wt50/65": {
+    "feasible": true,
+    "stream": true
+  },
+  "wt50/66": {
+    "feasible": true,
+    "stream": true
+  },
+  "wt50/67": {
+    "feasible": true,
+    "stream": true
+  },
+  "wt50/68": {
+    "feasible": true,
+    "stream": true
+  },
+  "wt50/69": {
+    "feasible": true,
+    "stream": true
+  },
+  "wt50/7": {
+    "feasible": true,
+    "stream": true
+  },
+  "wt50/70": {
+    "feasible": true,
+    "stream": true
+  },
+  "wt50/71": {
+    "feasible": true,
+    "stream": true
+  },
+  "wt50/72": {
+    "feasible": true,
+    "stream": true
+  },
+  "wt50/73": {
+    "feasible": true,
+    "stream": true
+  },
+  "wt50/74": {
+    "feasible": true,
+    "stream": true
+  },
+  "wt50/75": {
+    "feasible": true,
+    "stream": true
+  },
+  "wt50/76": {
+    "feasible": false,
+    "solution": null,
+    "states": 1
+  },
+  "wt50/77": {
+    "feasible": false,
+    "solution": null,
+    "states": 1
+  },
+  "wt50/78": {
+    "feasible": false,
+    "solution": null,
+    "states": 1
+  },
+  "wt50/79": {
+    "feasible": false,
+    "solution": null,
+    "states": 1
+  },
+  "wt50/8": {
+    "feasible": true,
+    "stream": true
+  },
+  "wt50/80": {
+    "feasible": false,
+    "solution": null,
+    "states": 1
+  },
+  "wt50/81": {
+    "feasible": true,
+    "stream": true
+  },
+  "wt50/82": {
+    "feasible": true,
+    "stream": true
+  },
+  "wt50/83": {
+    "feasible": true,
+    "stream": true
+  },
+  "wt50/84": {
+    "feasible": false,
+    "solution": null,
+    "states": 12
+  },
+  "wt50/85": {
+    "feasible": true,
+    "stream": true
+  },
+  "wt50/86": {
+    "feasible": true,
+    "stream": true
+  },
+  "wt50/87": {
+    "feasible": true,
+    "stream": true
+  },
+  "wt50/88": {
+    "feasible": true,
+    "stream": true
+  },
+  "wt50/89": {
+    "feasible": true,
+    "stream": true
+  },
+  "wt50/9": {
+    "feasible": true,
+    "stream": true
+  },
+  "wt50/90": {
+    "feasible": true,
+    "stream": true
+  },
+  "wt50/91": {
+    "feasible": true,
+    "stream": true
+  },
+  "wt50/92": {
+    "feasible": true,
+    "stream": true
+  },
+  "wt50/93": {
+    "feasible": true,
+    "stream": true
+  },
+  "wt50/94": {
+    "feasible": true,
+    "stream": true
+  },
+  "wt50/95": {
+    "feasible": true,
+    "stream": true
+  },
+  "wt50/96": {
+    "feasible": true,
+    "stream": true
+  },
+  "wt50/97": {
+    "feasible": true,
+    "stream": true
+  },
+  "wt50/98": {
+    "feasible": true,
+    "stream": true
+  },
+  "wt50/99": {
+    "feasible": true,
+    "stream": true
+  }
+}
