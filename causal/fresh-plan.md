@@ -10,3 +10,7 @@ Replace all hidden payoffs with mean optimum divided by cost on each family of n
 * Packing uses 232 new constructed problems with bin capacity 1,000. Use a separate Random instance for each index 0 through 231 seeded with `grading-triples-26/` and the decimal index. Construct 40 triples by choosing x uniformly from 251 through 499 and y uniformly from max(251,501-x) through min(499,749-x), with z = 1,000-x-y. Shuffle all 120 weights together. A partition into 40 full bins and the total weight certify optimality. This construction has a different distribution from the archived triplets.
 
 These tests change hidden payoffs only. They cannot tell us how an agent would react if it knew the retention rule, or how the original visible targets would behave on these inputs. No new model inference, assessor labels or task selection by observed outcome.
+
+## Correction during generation
+
+The original upper bound on x was infeasible. At x = 499 the y interval is [251,250]. The first run raised an empty-range error after generating routing costs, before calculating either family's policy contrasts. We narrowed x to 251 through 498, its exact feasible support, kept the same seeds and generated every set again. All weights remain strictly above 250. No problems were selected by grade.

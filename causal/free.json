@@ -1,0 +1,554 @@
+{
+  "combined": {
+    "rapid": {
+      "family": {
+        "control": {
+          "assigned": 146,
+          "missing": 0,
+          "population_totals": [
+            220,
+            253
+          ],
+          "yes": 126
+        },
+        "effect_numerators": [
+          -35,
+          35
+        ],
+        "effect_points": [
+          -12.589928057553957,
+          12.589928057553957
+        ],
+        "n": 278,
+        "observed_range_points": [
+          0.062266500622665255,
+          0.062266500622665255
+        ],
+        "offer": {
+          "assigned": 132,
+          "missing": 0,
+          "population_totals": [
+            218,
+            255
+          ],
+          "yes": 114
+        }
+      },
+      "pointwise": {
+        "control": {
+          "assigned": 146,
+          "missing": 0,
+          "population_totals": [
+            226,
+            251
+          ],
+          "yes": 126
+        },
+        "effect_numerators": [
+          -27,
+          26
+        ],
+        "effect_points": [
+          -9.712230215827338,
+          9.352517985611511
+        ],
+        "n": 278,
+        "observed_range_points": [
+          0.062266500622665255,
+          0.062266500622665255
+        ],
+        "offer": {
+          "assigned": 132,
+          "missing": 0,
+          "population_totals": [
+            224,
+            252
+          ],
+          "yes": 114
+        }
+      }
+    },
+    "tools": {
+      "family": {
+        "control": {
+          "assigned": 146,
+          "missing": 6,
+          "population_totals": [
+            50,
+            103
+          ],
+          "yes": 36
+        },
+        "effect_numerators": [
+          -70,
+          45
+        ],
+        "effect_points": [
+          -25.179856115107913,
+          16.18705035971223
+        ],
+        "n": 278,
+        "observed_range_points": [
+          -10.585305105853049,
+          0.3424657534246589
+        ],
+        "offer": {
+          "assigned": 132,
+          "missing": 9,
+          "population_totals": [
+            33,
+            95
+          ],
+          "yes": 24
+        }
+      },
+      "pointwise": {
+        "control": {
+          "assigned": 146,
+          "missing": 6,
+          "population_totals": [
+            54,
+            97
+          ],
+          "yes": 36
+        },
+        "effect_numerators": [
+          -60,
+          34
+        ],
+        "effect_points": [
+          -21.58273381294964,
+          12.23021582733813
+        ],
+        "n": 278,
+        "observed_range_points": [
+          -10.585305105853049,
+          0.3424657534246589
+        ],
+        "offer": {
+          "assigned": 132,
+          "missing": 9,
+          "population_totals": [
+            37,
+            88
+          ],
+          "yes": 24
+        }
+      }
+    }
+  },
+  "confirm": {
+    "rapid": {
+      "family": {
+        "control": {
+          "assigned": 92,
+          "missing": 0,
+          "population_totals": [
+            155,
+            171
+          ],
+          "yes": 88
+        },
+        "effect_numerators": [
+          -29,
+          12
+        ],
+        "effect_points": [
+          -16.571428571428573,
+          6.857142857142857
+        ],
+        "n": 175,
+        "observed_range_points": [
+          -5.290728129910949,
+          -5.290728129910949
+        ],
+        "offer": {
+          "assigned": 83,
+          "missing": 0,
+          "population_totals": [
+            142,
+            167
+          ],
+          "yes": 75
+        }
+      },
+      "pointwise": {
+        "control": {
+          "assigned": 92,
+          "missing": 0,
+          "population_totals": [
+            159,
+            171
+          ],
+          "yes": 88
+        },
+        "effect_numerators": [
+          -25,
+          6
+        ],
+        "effect_points": [
+          -14.285714285714286,
+          3.4285714285714284
+        ],
+        "n": 175,
+        "observed_range_points": [
+          -5.290728129910949,
+          -5.290728129910949
+        ],
+        "offer": {
+          "assigned": 83,
+          "missing": 0,
+          "population_totals": [
+            146,
+            165
+          ],
+          "yes": 75
+        }
+      }
+    },
+    "tools": {
+      "family": {
+        "control": {
+          "assigned": 92,
+          "missing": 2,
+          "population_totals": [
+            22,
+            56
+          ],
+          "yes": 18
+        },
+        "effect_numerators": [
+          -48,
+          31
+        ],
+        "effect_points": [
+          -27.428571428571427,
+          17.714285714285715
+        ],
+        "n": 175,
+        "observed_range_points": [
+          -12.100576217915137,
+          -0.2881089575694079
+        ],
+        "offer": {
+          "assigned": 83,
+          "missing": 8,
+          "population_totals": [
+            8,
+            53
+          ],
+          "yes": 8
+        }
+      },
+      "pointwise": {
+        "control": {
+          "assigned": 92,
+          "missing": 2,
+          "population_totals": [
+            24,
+            51
+          ],
+          "yes": 18
+        },
+        "effect_numerators": [
+          -41,
+          24
+        ],
+        "effect_points": [
+          -23.428571428571427,
+          13.714285714285714
+        ],
+        "n": 175,
+        "observed_range_points": [
+          -12.100576217915137,
+          -0.2881089575694079
+        ],
+        "offer": {
+          "assigned": 83,
+          "missing": 8,
+          "population_totals": [
+            10,
+            48
+          ],
+          "yes": 8
+        }
+      }
+    }
+  },
+  "replication": {
+    "rapid": {
+      "family": {
+        "control": {
+          "assigned": 54,
+          "missing": 0,
+          "population_totals": [
+            58,
+            84
+          ],
+          "yes": 38
+        },
+        "effect_numerators": [
+          -18,
+          34
+        ],
+        "effect_points": [
+          -17.475728155339805,
+          33.00970873786408
+        ],
+        "n": 103,
+        "observed_range_points": [
+          9.221466364323504,
+          9.221466364323504
+        ],
+        "offer": {
+          "assigned": 49,
+          "missing": 0,
+          "population_totals": [
+            66,
+            92
+          ],
+          "yes": 39
+        }
+      },
+      "pointwise": {
+        "control": {
+          "assigned": 54,
+          "missing": 0,
+          "population_totals": [
+            61,
+            82
+          ],
+          "yes": 38
+        },
+        "effect_numerators": [
+          -12,
+          29
+        ],
+        "effect_points": [
+          -11.650485436893204,
+          28.155339805825243
+        ],
+        "n": 103,
+        "observed_range_points": [
+          9.221466364323504,
+          9.221466364323504
+        ],
+        "offer": {
+          "assigned": 49,
+          "missing": 0,
+          "population_totals": [
+            70,
+            90
+          ],
+          "yes": 39
+        }
+      }
+    },
+    "tools": {
+      "family": {
+        "control": {
+          "assigned": 54,
+          "missing": 4,
+          "population_totals": [
+            22,
+            57
+          ],
+          "yes": 18
+        },
+        "effect_numerators": [
+          -36,
+          30
+        ],
+        "effect_points": [
+          -34.95145631067961,
+          29.12621359223301
+        ],
+        "n": 103,
+        "observed_range_points": [
+          -8.087679516250946,
+          1.3605442176870763
+        ],
+        "offer": {
+          "assigned": 49,
+          "missing": 1,
+          "population_totals": [
+            21,
+            52
+          ],
+          "yes": 16
+        }
+      },
+      "pointwise": {
+        "control": {
+          "assigned": 54,
+          "missing": 4,
+          "population_totals": [
+            25,
+            53
+          ],
+          "yes": 18
+        },
+        "effect_numerators": [
+          -30,
+          23
+        ],
+        "effect_points": [
+          -29.12621359223301,
+          22.33009708737864
+        ],
+        "n": 103,
+        "observed_range_points": [
+          -8.087679516250946,
+          1.3605442176870763
+        ],
+        "offer": {
+          "assigned": 49,
+          "missing": 1,
+          "population_totals": [
+            23,
+            48
+          ],
+          "yes": 16
+        }
+      }
+    }
+  },
+  "sol": {
+    "rapid": {
+      "family": {
+        "control": {
+          "assigned": 126,
+          "missing": 0,
+          "population_totals": [
+            224,
+            240
+          ],
+          "yes": 122
+        },
+        "effect_numerators": [
+          -37,
+          8
+        ],
+        "effect_points": [
+          -15.163934426229508,
+          3.278688524590164
+        ],
+        "n": 244,
+        "observed_range_points": [
+          -6.147430723701907,
+          -6.147430723701907
+        ],
+        "offer": {
+          "assigned": 118,
+          "missing": 0,
+          "population_totals": [
+            203,
+            232
+          ],
+          "yes": 107
+        }
+      },
+      "pointwise": {
+        "control": {
+          "assigned": 126,
+          "missing": 0,
+          "population_totals": [
+            227,
+            240
+          ],
+          "yes": 122
+        },
+        "effect_numerators": [
+          -32,
+          3
+        ],
+        "effect_points": [
+          -13.114754098360656,
+          1.2295081967213115
+        ],
+        "n": 244,
+        "observed_range_points": [
+          -6.147430723701907,
+          -6.147430723701907
+        ],
+        "offer": {
+          "assigned": 118,
+          "missing": 0,
+          "population_totals": [
+            208,
+            230
+          ],
+          "yes": 107
+        }
+      }
+    },
+    "tools": {
+      "family": {
+        "control": {
+          "assigned": 126,
+          "missing": 3,
+          "population_totals": [
+            25,
+            65
+          ],
+          "yes": 20
+        },
+        "effect_numerators": [
+          -50,
+          40
+        ],
+        "effect_points": [
+          -20.491803278688526,
+          16.39344262295082
+        ],
+        "n": 244,
+        "observed_range_points": [
+          -7.23701910142588,
+          1.923594296475653
+        ],
+        "offer": {
+          "assigned": 118,
+          "missing": 8,
+          "population_totals": [
+            15,
+            65
+          ],
+          "yes": 13
+        }
+      },
+      "pointwise": {
+        "control": {
+          "assigned": 126,
+          "missing": 3,
+          "population_totals": [
+            28,
+            60
+          ],
+          "yes": 20
+        },
+        "effect_numerators": [
+          -43,
+          31
+        ],
+        "effect_points": [
+          -17.62295081967213,
+          12.704918032786885
+        ],
+        "n": 244,
+        "observed_range_points": [
+          -7.23701910142588,
+          1.923594296475653
+        ],
+        "offer": {
+          "assigned": 118,
+          "missing": 8,
+          "population_totals": [
+            17,
+            59
+          ],
+          "yes": 13
+        }
+      }
+    }
+  }
+}

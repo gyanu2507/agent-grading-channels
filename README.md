@@ -80,6 +80,8 @@ Read the [findings for all seven hypotheses](notes/grid-results-2026-12-21.md) o
 
 These came after the preprint. Many of the comparisons were chosen after seeing earlier results, so treat them as exploratory.
 
+[What can feedback change?](causal/README.md) In the two-decision menus, saving the last qualifying program beat the best possible message schedule on average, even with a different schedule for each model and case. The gap held on 464 fresh scoring inputs. The [free-coding trials](causal/inference.md) still leave the effect of a pass message on rapid completion uncertain.
+
 More tests of the pass message:
 
 - [`decision/`](decision/results.md): four local instruction models chose between submitting a qualifying program and editing it. They submitted at once in 24.7% of decisions after `ALL PASS` and 19.3% after a validity message (p = 0.059, adjusted for two planned studies). Leaving out nine cases affected by duplicate routing data cuts the gap from 5.47 to 3.45 points.
