@@ -6,6 +6,7 @@ import math
 from . import (
     ceiling,
     channels,
+    controls,
     free,
     fresh,
     invert,
@@ -50,6 +51,7 @@ def main():
         menus,
         late,
         channels,
+        controls,
         ceiling,
         rollback,
         observed,
