@@ -2,6 +2,8 @@
 
 Five of Google's 541 IFEval prompts require a prefix that violates a second machine-checked instruction. This puts an upper bound of 536/541 (99.08%) on strict prompt accuracy for the [pinned release](sources.json). The other 536 prompts remain unclassified. The audit also found concrete strings that pass loose grading on all five.
 
+The five prompts were [reported by others first](#earlier-reports). The benchmark-audit project listed the same keys on November 19, 2026, and the IFEval++ authors had changed all five records by December 2025.
+
 The next two studies change how existing outcomes are grouped. The final study asks whether one program can meet a set of grading targets within a shared budget. All are exploratory. We selected these comparisons after seeing earlier results and used no new model outputs or human labels.
 
 ## Five contradictions in the strict IFEval checker
@@ -20,9 +22,17 @@ The [detector](native.py) screened all 541 prompt records. Of 41 with repetition
 
 For each key, concatenate its stored prefix, a newline and the string `<<Example>> farmer`. The [replay](native.json) verifies that this fails only the offending restriction. The suffix alone fails only repetition. Thus either deletion restores strict checker feasibility, and both constraints together are impossible. The loose loop can use the full string for repetition and remove the first line for another check. These are mechanical witnesses. They say nothing about answer quality.
 
-The last two columns score [Google's archived answers](https://github.com/google-research/google-research/blob/e6890f85757dd84e27ca6df2dd30651dafad28e0/instruction_following_eval/data/input_response_data_gpt4_20231107_145030.jsonl). All five fail strict grading. Our proposed repair checks the prefix once and applies every other instruction to the nonempty answer after it. Two failures become passes, equivalent to 2/541 or 0.37 percentage points if only these five keys change. This alters the scope of the requirement. The loose rule changes three. We did not rescore other answers or use this single archive to rank models. [Earlier criticism of IFEval](https://github-main-preview.ai.engineer/talks/-npY6XjM8CQ-when-will-benchmaxxing-plague-end) discusses conflicting requests. We make no priority claim.
+The last two columns score [Google's archived answers](https://github.com/google-research/google-research/blob/e6890f85757dd84e27ca6df2dd30651dafad28e0/instruction_following_eval/data/input_response_data_gpt4_20231107_145030.jsonl). All five fail strict grading. Our proposed repair checks the prefix once and applies every other instruction to the nonempty answer after it. Two failures become passes, equivalent to 2/541 or 0.37 percentage points if only these five keys change. This alters the scope of the requirement. The loose rule changes three. We did not rescore other answers or use this single archive to rank models.
 
-A second scan of [MBPP](https://github.com/google-research/google-research/blob/f46ca8374b4cddef97ca4208ad986049d74d296a/mbpp/mbpp.jsonl) found no conflicting expected values for six repeated calls. It parsed 2,901 of 2,922 ordinary assertions in 974 tasks. In 967 tasks at least two were eligible. This test compares identical syntax trees for direct positional calls with literal inputs and literal equality targets within a task. It assumes pure deterministic functions and ordinary equality, excludes challenge tests and never executes supplied code. Other forms of contradiction remain possible.
+### Earlier reports
+
+The benchmark-audit project published [an audit of IFEval](https://benchmark-audit.vercel.app/posts/ifeval-unsatisfiable-prompts-and-broken-checkers) on November 19, 2026. It scanned all 541 prompts and listed these five keys as impossible to pass, for the same reason. Our analysis is dated December 25, 2026. Dong et al. had already changed all five records in the [released fixes](https://github.com/jianshuod/IFEval-pp/blob/722fe95b296f9d0c4aa3971a93d64398003a08a0/assets/ifeval_original_fix.jsonl) for [IFEval++](https://arxiv.org/html/2512.14754v1), in a repository revision from December 2025. [An earlier talk](https://github-main-preview.ai.engineer/talks/-npY6XjM8CQ-when-will-benchmaxxing-plague-end) also discusses conflicting requests in IFEval.
+
+This page adds three things: a check that the conflicts survive case folding, strings showing that dropping either instruction makes each prompt passable, and a replay of Google's archived answers under two other grading rules.
+
+### A second scan, on MBPP
+
+A scan of [MBPP](https://github.com/google-research/google-research/blob/f46ca8374b4cddef97ca4208ad986049d74d296a/mbpp/mbpp.jsonl) found no conflicting expected values for six repeated calls. It parsed 2,901 of 2,922 ordinary assertions in 974 tasks. In 967 tasks at least two were eligible. This test compares identical syntax trees for direct positional calls with literal inputs and literal equality targets within a task. It assumes pure deterministic functions and ordinary equality, excludes challenge tests and never executes supplied code. Other forms of contradiction remain possible.
 
 ## Why file order matters
 
