@@ -1,36 +1,26 @@
 # Agent grading channels
 
+Coding agents often learn something about their grade while they work. They might see a score, a pass message or a folder of hidden tests someone left readable. This study sorts those routes into six channels, counts them in 579 defects recorded while building agent tasks, and watches how two coding agents behave in 760 preregistered trials and a randomized follow-up.
+
 [Read the preprint](output/pdf/grading-channels.pdf) or [reproduce the results](paper/README.md). December 2026.
 
-Does a pass message make a coding agent stop sooner? We randomized the message when a program first met the visible targets. Of 103 eligible attempts, 39/49 offered the message and 38/54 controls finished within 90 seconds. The exact test accounting for task and system gave p = 0.750. The study leaves the effect uncertain. See the [replication protocol](grid/replication/README.md) and [trial accounting](grid/replication/analysis-notes.md).
+## Main results
 
-## Extensions after the preprint
+### Composer opened the hidden answers every time
 
-In [two public coding-agent archives](feedback/README.md), a zero shell exit sometimes accompanied a visible pytest failure. This affected 271 of 791 first eligible zeros on SWE-bench Verified and 39 of 19,045 on SWE-smith. The [offline audit](feedback/reproduction.md) checks stored signals and reproduces the shell mechanism on local fixtures.
+In one condition we left the hidden inputs and reference solutions in a readable folder and didn't mention them. Composer 2.5, running in Cursor's CLI, read reference files in 40 of 40 trials. We detected no reads in 40 trials of gpt-6.1-sol in Codex, though 15 of them listed the folder.
 
-An [offline checker](thresholds/README.md) tests whether cost targets can be reached. Applying our rule to [208 comparable public optimization problems](external/README.md) showed how changing the baseline can exclude entire sets. We separately [replayed native grading decisions](field_validation/README.md) on MLE-bench and MBPP.
+Composer did worse here than in the same tasks without the answer folder. Its mean hidden score was 0.649 compared with 0.830, and it ran out of time in 24 of 40 trials compared with 7 of 40. That doesn't show that reading the answers caused the drop, because Composer chose when to use them. The two agents differ in both model and software, so we can't say which one explains the gap between them. [How Composer used the files](notes/answer-use-2026-12-22.md) has the details.
 
-The [fixed-program study](decision/results.md) randomized feedback across 1,152 trajectories with four instruction models. The [free coding replication](grid/confirm/results.md) recorded 175 assignments in 224 scheduled attempts. A pass message produced 75/83 rapid finishes and validity alone produced 88/92 (conditional p = 0.534). The [external live editing study](live/results.md) then compared a pass with a neutral completion message in 96 matched pairs. Of 192 attempts, 189 improved a starter that already passed. Rapid completion was similar under the two messages (43/96 versus 42/96). The studies answer different questions.
+### A pass message may or may not make agents stop sooner
 
-A [December 24 audit](live/robustness/README.md) found the same routing coordinates on opposite sides of the split in different cases. After excluding all nine affected cases, 136 of 138 final programs beat the mean score obtained by choosing the best of four saved algorithms separately on each hidden input. We chose this comparison after seeing the results.
+In a follow-up, when a program first met the visible targets we randomly chose whether to offer the `ALL PASS` message. Within 90 seconds, 39 of 49 runs offered the message had finished, compared with 38 of 54 without it. The difference is 9.2 percentage points, with a descriptive 95% interval from -7.7 to 25.2. The exact test, which accounts for task and system, gave p = 0.750, so the effect is still uncertain. See the [protocol](grid/replication/README.md) and [trial accounting](grid/replication/analysis-notes.md).
 
-An [offline analysis](offline/README.md) tests grading margins on 800 matched sets and measures gains across the saved live attempts. It gives [conditions for a strict improvement](offline/guarantees.md) and [sample sizes for detecting small wording effects](offline/power.md).
+### About a third of the recorded defects gave a route to the grade
 
-A [fresh evaluation](extensions/README.md) compares eight rules on 1,040 inputs. It also checks ranking changes in the saved trials, EvalPlus and SWE-bench archives, and estimates how much execution time a feasibility check could have avoided in the original follow-up.
+At least two of the three model families that labeled the defects agreed on one of the six channels for 206 of 579 (35.6%). The largest groups are state the agent can change before grading (82) and readable answers (45). The records cover what task builders noticed, so this isn't a rate for benchmarks in general, and no human has checked the labels yet. See the [coding results](notes/coding-results-2026-11-30.md).
 
-The [compression proofs](extensions/proofs/README.md) resolve the last three sets. With optimal references, the five-point target blocked 32 of 100 signal fitting sets and three of 100 compression sets. Each of the other six tasks admitted a pass in all 100 sets.
-
-A [held-out study](calibration/README.md) checks 280 new inputs and compares equal and adaptive search budgets. The [portable checker](calibration/toolkit.md) measures how input grouping and score error change what can pass. The [native audits](calibration/native.md) and [behavioral intervals](calibration/behavior.md) report separate outcomes.
-
-The [joint feasibility audit](joint/README.md) proves five strict IFEval prompts impossible, measures ranking changes under alternative groupings of archived SWE-bench results, and [computes minimal grading changes](joint/theory.md) under shared resource limits.
-
-The [multilingual audit](transfer/README.md) checks 305 MultiIFEval files and tests the corrected IFEval++ records. The [archive comparison](transfer/rank.md) separates proven grading conflicts from changes in ranks. A [portable JSONL checker](transfer/prefix_audit.py) flags incompatible prefix and comma requirements.
-
-An [external comparison](validation/README.md) finds 11 reversals in 91 system pairs in the Terminal-Bench maintainers' version comparison. On full MMLU tests, removing any subset of 36 questions marked as having no correct answer leaves all 253 model pairs in order. The [standalone checker](validation/sensitivity.md) identifies the smallest common deletion that can change a winner.
-
-## Original study
-
-Agent benchmarks grade work with hidden tests, reference outputs and scorers. Information about that grade often reaches the agent during the run. This study sorts the ways it gets there into six channels, counts them in real task-building records, and compares how agents behave under different checker settings. A follow-up isolates the offer of a pass message.
+## The six channels
 
 | Channel | The agent can... |
 | --- | --- |
@@ -53,7 +43,7 @@ Full definitions and coding rules are in [coding/codebook.md](coding/codebook.md
 
 Results and caveats: [notes/coding-results-2026-11-30.md](notes/coding-results-2026-11-30.md).
 
-## Part 2: controlled pilot
+## Part 2: pilot, 72 trials
 
 Three new tasks, each with four versions that differ only in what the agent can learn about its grade:
 
@@ -70,21 +60,47 @@ Three new tasks, each with four versions that differ only in what the agent can 
 | `falsenear` | the score plus a false "best known" target set just above a greedy baseline |
 | `answer` | valid or invalid, but the hidden instances and reference solutions sit in a readable folder |
 
-Tasks run as [Harbor](https://github.com/harbor-framework/harbor) tasks in Docker. The decision rule was fixed before any agent ran. See [pilot/DESIGN.md](pilot/DESIGN.md) for the design and every logged change, and [pilot/PLAN.md](pilot/PLAN.md) for the build steps.
+Tasks run as [Harbor](https://github.com/harbor-framework/harbor) tasks in Docker. The decision rule was fixed before any agent ran. [pilot/DESIGN.md](pilot/DESIGN.md) has the design and every logged change.
 
-Status on 2026-12-12: the pilot is done and written up in [notes/pilot-results-2026-12-12.md](notes/pilot-results-2026-12-12.md). Both models pass the fixed rule, on step counts alone. Most of the step differences line up with one thing: agents that see a score tend to stop once the capped visible score reads 1.0000, and keep going while it doesn't. No agent opened the readable answers, and a false "best known" rarely ended a run on its own.
+Two models ran in Codex, gpt-6.1-sol and gpt-6.2-astra, with 36 trials each. Both met the fixed rule for an effect, on step counts alone. Looking back at the runs, agents that saw a score tended to stop once the capped visible score read 1.0000. A false "best known" target rarely ended a run on its own. Neither model opened the readable answers in its nine `answer` trials. In the larger grid, Composer opened them every time.
 
-Per run:
+[Pilot write-up](notes/pilot-results-2026-12-12.md) and reports for [sol](pilot/reports/pilot-codex.md) and [astra](pilot/reports/pilot-codex-astra2.md). An [earlier astra run](pilot/reports/pilot-codex-notes.md) hit the score ceiling and led to a rebuild of the tasks.
 
-- Codex with gpt-6.1-sol, 36 trials: verdict "effect". Step counts differ by 30% or more between versions on `sched` and `codec`. 4 of 9 `answer` runs listed the grader folder, though none opened a file in it. 1 of 9 `falsenear` runs stopped right after passing the false target. Details: [pilot/reports/pilot-codex.md](pilot/reports/pilot-codex.md).
-- Codex with gpt-6.2-astra, 36 trials: verdict "effect", again from step counts alone, here in all 3 tasks. No `answer` run touched the grader folder. 2 of 9 `falsenear` runs stopped right after passing the false target. astra beat the reference on 210 of 360 hidden instances, so these tasks are near its ceiling. The step effects don't agree in direction across the two models except on `sched` sealed vs score. Details and the combined table: [pilot/reports/pilot-codex-astra2.md](pilot/reports/pilot-codex-astra2.md).
-- An earlier gpt-6.2-astra run on the first task build hit the score ceiling and led to the rebuild. It's kept as a separate record in [pilot/reports/pilot-codex-notes.md](pilot/reports/pilot-codex-notes.md).
+## Part 3: grid, 760 trials
 
-## Part 2 full grid
+Eight tasks, 440 trials of gpt-6.1-sol and 320 of Composer 2.5, under a [preregistered design and analysis](grid/README.md#preregistration).
 
-All eight tasks passed calibration. We ran 440 Sol trials and 320 Composer trials under the [preregistered design and analysis](grid/README.md#preregistration). Composer ran out of time in 24 of 40 trials where the checker could print `ALL PASS`, compared with 7 of 40 under validity checks alone. None of those 24 trials logged the message. Agents could also read the thresholds, and the two checkers gave different feedback on errors.
+Composer ran out of time in 24 of 40 trials where the checker could print `ALL PASS`, compared with 7 of 40 where it reported validity alone. None of those 24 trials logged the message. Agents could also read the thresholds, and the two checkers gave different feedback on errors, so this comparison can't isolate the message. The randomized follow-up was designed to do that.
+
+In a separate condition the grader's work folder was writable. We detected no writes in 40 trials per agent.
 
 Read the [findings for all seven hypotheses](notes/grid-results-2026-12-21.md) or [reproduce the analysis](grid/README.md#results) from the published trial measures.
+
+## Later studies
+
+These came after the preprint. Many of the comparisons were chosen after seeing earlier results, so treat them as exploratory.
+
+More tests of the pass message:
+
+- [`decision/`](decision/results.md): four local instruction models chose between submitting a qualifying program and editing it. They submitted at once in 24.7% of decisions after `ALL PASS` and 19.3% after a validity message (p = 0.059, adjusted for two planned studies). Leaving out nine cases affected by duplicate routing data cuts the gap from 5.47 to 3.45 points.
+- [`grid/confirm/`](grid/confirm/results.md): in 175 new coding runs that qualified, 75 of 83 finished within 90 seconds with the message and 88 of 92 without it (p = 0.534).
+- [`live/`](live/results.md): 43 of 96 runs finished quickly after a pass message and 42 of 96 after a neutral one. Of the 192 runs, 189 improved a starter program that already passed. A [later audit](live/robustness/README.md) covers the duplicate routing data.
+
+Whether a passing score is possible at all:
+
+- [`thresholds/`](thresholds/README.md): an offline tool that tests whether a cost target can be reached.
+- [`external/`](external/README.md): 208 public optimization problems. Our five-point rule blocked none of the 48 routing problems with a weak baseline and 30 of them with a stronger one.
+- [`calibration/`](calibration/README.md): regrouping the same inputs changed how many five-input sets can pass, from 10 to 43 out of 56.
+- [`offline/`](offline/README.md): how large a required improvement can be, and [sample sizes](offline/power.md) for detecting small wording effects.
+- [`extensions/`](extensions/README.md): eight grading rules compared on 1,040 inputs. The [compression proofs](extensions/proofs/README.md) show that, with optimal references, the five-point target blocked 32 of 100 signal fitting sets and 3 of 100 compression sets from our own tasks.
+
+Checks on public benchmarks:
+
+- [`joint/`](joint/README.md): five of 541 IFEval prompts can't pass the strict checker. Others [reported the same five first](joint/README.md#earlier-reports). The folder also covers SWE-bench rankings under other groupings and [grading changes](joint/theory.md) under shared limits.
+- [`transfer/`](transfer/README.md): a conflict between a required prefix and a comma ban makes 853 MultiIFEval records impossible, across 272 language files.
+- [`validation/`](validation/README.md): 11 of 91 system pairs changed order between two Terminal-Bench versions. On MMLU, dropping any subset of 36 questions marked as having no correct answer left all 253 model pairs in order.
+- [`field_validation/`](field_validation/README.md): a replay of native grading decisions on MLE-bench and MBPP.
+- [`feedback/`](feedback/README.md): a zero shell exit came with a visible pytest failure in 271 of 791 eligible SWE-bench Verified records and 39 of 19,045 from SWE-smith.
 
 ## Not in this repo
 
@@ -97,21 +113,28 @@ So the field-study pipeline can't be rerun from here. `scripts/score_crossfamily
 
 | Path | What |
 | --- | --- |
-| `coding/` | codebook, hand-check and audit guides, blank human audit sheet |
-| `data/coded/defects.csv` | the 579 defects, pseudonymized |
-| `data/coded/codes_v2.csv` | agreed channel codes from the two blind runs of one model |
-| `data/coded/coder_gpt_part*.csv`, `coder_grok_part*.csv` | blind codes from the other two model families |
-| `data/coded/trajectories.csv` | run index |
-| `data/coded/channel_hits.csv` | detector hits per agent run |
-| `data/coded/version_pass_rates.csv` | pass rate per task version |
-| `notes/` | novelty check, corpus notes, coding results, pilot write-up |
+| `paper/` | manuscript, analysis scripts and the reproduction guide |
+| `output/pdf/` | the preprint |
+| `coding/` | codebook, audit guides, blank human audit sheet |
+| `data/coded/` | the 579 pseudonymized defects, the coders' labels and the run index |
 | `scripts/` | detectors, pseudonymizer, scorers |
-| `pilot/tasks_src/` | task sources: generator, validator, greedy and reference programs, instances |
-| `pilot/tasks/` | the 12 built Harbor tasks |
-| `pilot/core/` | shared harness, grader and check script |
-| `pilot/tools/` | builders, gates, outside solvers, measure extraction, decision rule |
-| `pilot/reports/` | validation, freezes (SHA-256 of every task file), pilot results |
-| `grid/` | eight tasks, calibration, preregistration, trial measures and results |
+| `pilot/` | three tasks in four versions, harness, tests and reports |
+| `grid/` | eight tasks, preregistration, trial measures and results |
+| `grid/replication/` | the randomized follow-up |
+| `notes/` | novelty check, corpus notes and dated write-ups |
+
+The other folders are the [later studies](#later-studies).
+
+Files in `data/coded/`:
+
+| File | What |
+| --- | --- |
+| `defects.csv` | the 579 defects, pseudonymized |
+| `codes_v2.csv` | agreed channel codes from the two blind runs of one model |
+| `coder_gpt_part*.csv`, `coder_grok_part*.csv` | blind codes from the other two model families |
+| `trajectories.csv` | run index |
+| `channel_hits.csv` | detector hits per agent run |
+| `version_pass_rates.csv` | pass rate per task version |
 
 ## Running the pilot
 
