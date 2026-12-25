@@ -6,6 +6,8 @@ Does a pass message make a coding agent stop sooner? We randomized the message w
 
 ## Extensions after the preprint
 
+In [two public coding-agent archives](feedback/README.md), a zero shell exit sometimes accompanied a visible pytest failure. This affected 271 of 791 first eligible zeros on SWE-bench Verified and 39 of 19,045 on SWE-smith. The [offline audit](feedback/reproduction.md) checks stored signals and reproduces the shell mechanism on local fixtures.
+
 An [offline checker](thresholds/README.md) tests whether cost targets can be reached. Applying our rule to [208 comparable public optimization problems](external/README.md) showed how changing the baseline can exclude entire sets. We separately [replayed native grading decisions](field_validation/README.md) on MLE-bench and MBPP.
 
 The [fixed-program study](decision/results.md) randomized feedback across 1,152 trajectories with four instruction models. The [free coding replication](grid/confirm/results.md) recorded 175 assignments in 224 scheduled attempts. A pass message produced 75/83 rapid finishes and validity alone produced 88/92 (conditional p = 0.534). The [external live editing study](live/results.md) then compared a pass with a neutral completion message in 96 matched pairs. Of 192 attempts, 189 improved a starter that already passed. Rapid completion was similar under the two messages (43/96 versus 42/96). The studies answer different questions.

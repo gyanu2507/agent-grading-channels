@@ -1,0 +1,38 @@
+{
+  "equal_issue": {
+    "gap": 37.514969786397735,
+    "mix": 26.86848818037807,
+    "smith": 0.24165426400063272,
+    "smith_mix_verified_rates": 0.7958755619624607,
+    "verified": 37.75662405039837,
+    "verified_mix_smith_rates": 17.017882136320864,
+    "within": 10.646481606019666
+  },
+  "equal_issue_no_twins": {
+    "gap": 37.69794180789116,
+    "mix": 27.023625271577757,
+    "smith": 0.24165426400063272,
+    "smith_mix_verified_rates": 0.7972681837838417,
+    "verified": 37.93959607189179,
+    "verified_mix_smith_rates": 17.146576919048197,
+    "within": 10.674316536313402
+  },
+  "no_twins": {
+    "gap": 34.76296377848728,
+    "mix": 25.608066463188468,
+    "smith": 0.20477815699658702,
+    "smith_mix_verified_rates": 0.7099258586662177,
+    "verified": 34.96774193548387,
+    "verified_mix_smith_rates": 17.16309500655587,
+    "within": 9.154897315298815
+  },
+  "records": {
+    "gap": 34.055651678654485,
+    "mix": 25.080826645822707,
+    "smith": 0.20477815699658702,
+    "smith_mix_verified_rates": 0.7099258586662177,
+    "verified": 34.260429835651074,
+    "verified_mix_smith_rates": 16.815927471657144,
+    "within": 8.974825032831781
+  }
+}
