@@ -157,3 +157,10 @@ python tools/decide.py reports/measures.csv
 ```
 
 Pass only paths or long values through `--ae`. Harbor replaces every `--ae` value with `[REDACTED]` across the saved trial files, so a short value like `1` corrupts them.
+
+## License
+
+- **Code:** the [MIT license](LICENSE) covers programs, scripts, tests, configuration, and the task files in `pilot/tasks_src/`, `pilot/tasks/` and `grid/tasks_src/`.
+- **Data and text:** [CC BY 4.0](LICENSE-CC-BY-4.0) covers everything else, including the paper, notes, figures, coded defects and result files. To give credit, name Gyanu Mayank and link to this repo.
+
+Public benchmarks and libraries used here keep their own terms, including any names, scores or short quotes taken from them.
