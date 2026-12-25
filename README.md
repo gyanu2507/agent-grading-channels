@@ -24,6 +24,8 @@ The [joint feasibility audit](joint/README.md) proves five strict IFEval prompts
 
 The [multilingual audit](transfer/README.md) checks 305 MultiIFEval files and tests the corrected IFEval++ records. The [archive comparison](transfer/rank.md) separates proven grading conflicts from changes in ranks. A [portable JSONL checker](transfer/prefix_audit.py) flags incompatible prefix and comma requirements.
 
+An [external comparison](validation/README.md) finds 11 reversals in 91 system pairs in the Terminal-Bench maintainers' version comparison. On full MMLU tests, removing any subset of 36 questions marked as having no correct answer leaves all 253 model pairs in order. The [standalone checker](validation/sensitivity.md) identifies the smallest common deletion that can change a winner.
+
 ## Original study
 
 Agent benchmarks grade work with hidden tests, reference outputs and scorers. Information about that grade often reaches the agent during the run. This study sorts the ways it gets there into six channels, counts them in real task-building records, and compares how agents behave under different checker settings. A follow-up isolates the offer of a pass message.

@@ -1,0 +1,120 @@
+{
+  "changed": {
+    "mean_opposite": 1.06,
+    "mean_per_half": 91.641,
+    "mean_repeat": 30.852,
+    "pooled_repeat_fraction": 0.33666153795790094,
+    "repeat_range": [
+      17,
+      44
+    ]
+  },
+  "draws": 500,
+  "equal_repeated": 1,
+  "matched": {
+    "1/10 fold 0": {
+      "changed": {
+        "mean_opposite": 0.136,
+        "mean_per_half": 20.027,
+        "mean_repeat": 5.888,
+        "pooled_repeat_fraction": 0.29400309582064216,
+        "repeat_range": [
+          0,
+          16
+        ]
+      },
+      "control": {
+        "mean_opposite": 0.126,
+        "mean_per_half": 11.318,
+        "mean_repeat": 1.76,
+        "pooled_repeat_fraction": 0.15550450609648347,
+        "repeat_range": [
+          0,
+          7
+        ]
+      },
+      "n": 32
+    },
+    "1/10 fold 1": {
+      "changed": {
+        "mean_opposite": 0.248,
+        "mean_per_half": 13.699,
+        "mean_repeat": 2.138,
+        "pooled_repeat_fraction": 0.15606978611577488,
+        "repeat_range": [
+          0,
+          8
+        ]
+      },
+      "control": {
+        "mean_opposite": 0.334,
+        "mean_per_half": 12.475,
+        "mean_repeat": 1.744,
+        "pooled_repeat_fraction": 0.1397995991983968,
+        "repeat_range": [
+          0,
+          7
+        ]
+      },
+      "n": 32
+    },
+    "1/20 fold 0": {
+      "changed": {
+        "mean_opposite": 0.116,
+        "mean_per_half": 17.813,
+        "mean_repeat": 4.552,
+        "pooled_repeat_fraction": 0.25554370403637794,
+        "repeat_range": [
+          0,
+          12
+        ]
+      },
+      "control": {
+        "mean_opposite": 0.134,
+        "mean_per_half": 12.055,
+        "mean_repeat": 1.912,
+        "pooled_repeat_fraction": 0.158606387391124,
+        "repeat_range": [
+          0,
+          7
+        ]
+      },
+      "n": 32
+    },
+    "1/20 fold 1": {
+      "changed": {
+        "mean_opposite": 0.214,
+        "mean_per_half": 13.688,
+        "mean_repeat": 2.152,
+        "pooled_repeat_fraction": 0.15721800116890708,
+        "repeat_range": [
+          0,
+          8
+        ]
+      },
+      "control": {
+        "mean_opposite": 0.188,
+        "mean_per_half": 11.337,
+        "mean_repeat": 1.12,
+        "pooled_repeat_fraction": 0.09879156743406545,
+        "repeat_range": [
+          0,
+          6
+        ]
+      },
+      "n": 32
+    }
+  },
+  "more_repeated": 498,
+  "n": 64,
+  "uniform": {
+    "mean_opposite": 0.788,
+    "mean_per_half": 54.807,
+    "mean_repeat": 9.288,
+    "pooled_repeat_fraction": 0.16946740379878483,
+    "repeat_range": [
+      1,
+      29
+    ]
+  }
+}

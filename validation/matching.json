@@ -1,0 +1,442 @@
+{
+  "1/10": [
+    {
+      "control_reversals": 11,
+      "distinct": 525,
+      "exact": false,
+      "exchange": {
+        "at_least_observed": 15,
+        "at_most_observed": 1992,
+        "draws": 2000,
+        "lower_median": 18,
+        "max": 34,
+        "mean": 17.9315,
+        "min": 3
+      },
+      "mean_absolute_training_gap": 0.012972689075630253,
+      "pairs": [
+        [
+          "caffe-cifar-10",
+          "raman-fitting"
+        ],
+        [
+          "gpt2-codegolf",
+          "video-processing"
+        ],
+        [
+          "mteb-retrieve",
+          "dna-assembly"
+        ],
+        [
+          "torch-pipeline-parallelism",
+          "db-wal-recovery"
+        ],
+        [
+          "mteb-leaderboard",
+          "make-mips-interpreter"
+        ],
+        [
+          "torch-tensor-parallelism",
+          "dna-insert"
+        ],
+        [
+          "polyglot-c-py",
+          "model-extraction-relu-logits"
+        ],
+        [
+          "polyglot-rust-c",
+          "gcode-to-text"
+        ],
+        [
+          "adaptive-rejection-sampler",
+          "regex-chess"
+        ],
+        [
+          "query-optimize",
+          "path-tracing"
+        ],
+        [
+          "configure-git-webserver",
+          "write-compressor"
+        ],
+        [
+          "protein-assembly",
+          "path-tracing-reverse"
+        ],
+        [
+          "compile-compcert",
+          "qemu-alpine-ssh"
+        ],
+        [
+          "overfull-hbox",
+          "feal-linear-cryptanalysis"
+        ],
+        [
+          "financial-document-processor",
+          "qemu-startup"
+        ],
+        [
+          "rstan-to-pystan",
+          "break-filter-js-from-html"
+        ],
+        [
+          "build-pov-ray",
+          "sqlite-with-gcov"
+        ],
+        [
+          "mcmc-sampling-stan",
+          "pytorch-model-recovery"
+        ],
+        [
+          "build-pmars",
+          "largest-eigenval"
+        ],
+        [
+          "crack-7z-hash",
+          "build-cython-ext"
+        ],
+        [
+          "hf-model-inference",
+          "cobol-modernization"
+        ],
+        [
+          "fix-git",
+          "portfolio-optimization"
+        ]
+      ],
+      "reversals": 29,
+      "test_n": 33,
+      "test_pass_gap_points": 2.5068870523415976
+    },
+    {
+      "control_reversals": 16,
+      "distinct": 559,
+      "exact": false,
+      "exchange": {
+        "at_least_observed": 1320,
+        "at_most_observed": 872,
+        "draws": 2000,
+        "lower_median": 18,
+        "max": 35,
+        "mean": 18.3435,
+        "min": 7
+      },
+      "mean_absolute_training_gap": 0.025252525252525252,
+      "pairs": [
+        [
+          "caffe-cifar-10",
+          "raman-fitting"
+        ],
+        [
+          "extract-moves-from-video",
+          "video-processing"
+        ],
+        [
+          "sam-cell-seg",
+          "make-mips-interpreter"
+        ],
+        [
+          "gpt2-codegolf",
+          "model-extraction-relu-logits"
+        ],
+        [
+          "torch-pipeline-parallelism",
+          "dna-insert"
+        ],
+        [
+          "torch-tensor-parallelism",
+          "dna-assembly"
+        ],
+        [
+          "mteb-leaderboard",
+          "gcode-to-text"
+        ],
+        [
+          "mteb-retrieve",
+          "regex-chess"
+        ],
+        [
+          "query-optimize",
+          "qemu-alpine-ssh"
+        ],
+        [
+          "protein-assembly",
+          "db-wal-recovery"
+        ],
+        [
+          "polyglot-rust-c",
+          "path-tracing-reverse"
+        ],
+        [
+          "polyglot-c-py",
+          "chess-best-move"
+        ],
+        [
+          "adaptive-rejection-sampler",
+          "path-tracing"
+        ],
+        [
+          "financial-document-processor",
+          "break-filter-js-from-html"
+        ],
+        [
+          "overfull-hbox",
+          "mailman"
+        ],
+        [
+          "rstan-to-pystan",
+          "sanitize-git-repo"
+        ],
+        [
+          "compile-compcert",
+          "extract-elf"
+        ],
+        [
+          "configure-git-webserver",
+          "tune-mjcf"
+        ],
+        [
+          "crack-7z-hash",
+          "build-cython-ext"
+        ],
+        [
+          "mcmc-sampling-stan",
+          "fix-ocaml-gc"
+        ],
+        [
+          "build-pmars",
+          "llm-inference-batching-scheduler"
+        ],
+        [
+          "hf-model-inference",
+          "sqlite-db-truncate"
+        ],
+        [
+          "build-pov-ray",
+          "pypi-server"
+        ],
+        [
+          "fix-git",
+          "git-leak-recovery"
+        ]
+      ],
+      "reversals": 17,
+      "test_n": 34,
+      "test_pass_gap_points": -5.212272408963585
+    }
+  ],
+  "1/20": [
+    {
+      "control_reversals": 14,
+      "distinct": 525,
+      "exact": false,
+      "exchange": {
+        "at_least_observed": 106,
+        "at_most_observed": 1939,
+        "draws": 2000,
+        "lower_median": 19,
+        "max": 33,
+        "mean": 18.9285,
+        "min": 7
+      },
+      "mean_absolute_training_gap": 0.011034413765506202,
+      "pairs": [
+        [
+          "caffe-cifar-10",
+          "raman-fitting"
+        ],
+        [
+          "gpt2-codegolf",
+          "video-processing"
+        ],
+        [
+          "torch-pipeline-parallelism",
+          "db-wal-recovery"
+        ],
+        [
+          "mteb-leaderboard",
+          "make-mips-interpreter"
+        ],
+        [
+          "torch-tensor-parallelism",
+          "dna-insert"
+        ],
+        [
+          "polyglot-c-py",
+          "model-extraction-relu-logits"
+        ],
+        [
+          "polyglot-rust-c",
+          "gcode-to-text"
+        ],
+        [
+          "adaptive-rejection-sampler",
+          "regex-chess"
+        ],
+        [
+          "query-optimize",
+          "path-tracing"
+        ],
+        [
+          "configure-git-webserver",
+          "write-compressor"
+        ],
+        [
+          "protein-assembly",
+          "path-tracing-reverse"
+        ],
+        [
+          "compile-compcert",
+          "qemu-alpine-ssh"
+        ],
+        [
+          "overfull-hbox",
+          "feal-linear-cryptanalysis"
+        ],
+        [
+          "financial-document-processor",
+          "qemu-startup"
+        ],
+        [
+          "rstan-to-pystan",
+          "break-filter-js-from-html"
+        ],
+        [
+          "build-pov-ray",
+          "sqlite-with-gcov"
+        ],
+        [
+          "mcmc-sampling-stan",
+          "pytorch-model-recovery"
+        ],
+        [
+          "build-pmars",
+          "largest-eigenval"
+        ],
+        [
+          "crack-7z-hash",
+          "build-cython-ext"
+        ],
+        [
+          "hf-model-inference",
+          "cobol-modernization"
+        ],
+        [
+          "fix-git",
+          "portfolio-optimization"
+        ]
+      ],
+      "reversals": 26,
+      "test_n": 33,
+      "test_pass_gap_points": 2.1067821067821066
+    },
+    {
+      "control_reversals": 8,
+      "distinct": 559,
+      "exact": false,
+      "exchange": {
+        "at_least_observed": 1205,
+        "at_most_observed": 994,
+        "draws": 2000,
+        "lower_median": 17,
+        "max": 31,
+        "mean": 16.4765,
+        "min": 3
+      },
+      "mean_absolute_training_gap": 0.018457300275482095,
+      "pairs": [
+        [
+          "caffe-cifar-10",
+          "raman-fitting"
+        ],
+        [
+          "gpt2-codegolf",
+          "video-processing"
+        ],
+        [
+          "torch-pipeline-parallelism",
+          "make-mips-interpreter"
+        ],
+        [
+          "torch-tensor-parallelism",
+          "gcode-to-text"
+        ],
+        [
+          "mteb-leaderboard",
+          "regex-chess"
+        ],
+        [
+          "mteb-retrieve",
+          "qemu-alpine-ssh"
+        ],
+        [
+          "query-optimize",
+          "db-wal-recovery"
+        ],
+        [
+          "protein-assembly",
+          "path-tracing-reverse"
+        ],
+        [
+          "polyglot-rust-c",
+          "chess-best-move"
+        ],
+        [
+          "polyglot-c-py",
+          "path-tracing"
+        ],
+        [
+          "adaptive-rejection-sampler",
+          "break-filter-js-from-html"
+        ],
+        [
+          "financial-document-processor",
+          "mailman"
+        ],
+        [
+          "overfull-hbox",
+          "winning-avg-corewars"
+        ],
+        [
+          "rstan-to-pystan",
+          "sanitize-git-repo"
+        ],
+        [
+          "compile-compcert",
+          "extract-elf"
+        ],
+        [
+          "configure-git-webserver",
+          "tune-mjcf"
+        ],
+        [
+          "crack-7z-hash",
+          "build-cython-ext"
+        ],
+        [
+          "mcmc-sampling-stan",
+          "fix-ocaml-gc"
+        ],
+        [
+          "build-pmars",
+          "llm-inference-batching-scheduler"
+        ],
+        [
+          "hf-model-inference",
+          "sqlite-db-truncate"
+        ],
+        [
+          "build-pov-ray",
+          "pypi-server"
+        ],
+        [
+          "fix-git",
+          "git-leak-recovery"
+        ]
+      ],
+      "reversals": 16,
+      "test_n": 34,
+      "test_pass_gap_points": -4.873949579831932
+    }
+  ]
+}
