@@ -22,6 +22,8 @@ A [held-out study](calibration/README.md) checks 280 new inputs and compares equ
 
 The [joint feasibility audit](joint/README.md) proves five strict IFEval prompts impossible, measures ranking changes under alternative groupings of archived SWE-bench results, and [computes minimal grading changes](joint/theory.md) under shared resource limits.
 
+The [multilingual audit](transfer/README.md) checks 305 MultiIFEval files and tests the corrected IFEval++ records. The [archive comparison](transfer/rank.md) separates proven grading conflicts from changes in ranks. A [portable JSONL checker](transfer/prefix_audit.py) flags incompatible prefix and comma requirements.
+
 ## Original study
 
 Agent benchmarks grade work with hidden tests, reference outputs and scorers. Information about that grade often reaches the agent during the run. This study sorts the ways it gets there into six channels, counts them in real task-building records, and compares how agents behave under different checker settings. A follow-up isolates the offer of a pass message.

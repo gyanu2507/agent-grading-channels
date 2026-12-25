@@ -1,0 +1,48 @@
+{
+  "google": {
+    "counts": {
+      "conflict": 5,
+      "unsupported": 154,
+      "witness": 382
+    },
+    "digest": "80a3936b3f788526266ce6282c7ca4c0c3ec266f9b1d8e21810942b5dc5cc586",
+    "without_witness": [
+      "1627",
+      "3369",
+      "3371",
+      "3718",
+      "374"
+    ]
+  },
+  "ifeval_original": {
+    "counts": {
+      "conflict": 5,
+      "unsupported": 154,
+      "witness": 382
+    },
+    "digest": "80a3936b3f788526266ce6282c7ca4c0c3ec266f9b1d8e21810942b5dc5cc586",
+    "without_witness": [
+      "1627",
+      "3369",
+      "3371",
+      "3718",
+      "374"
+    ]
+  },
+  "ifeval_original_fix": {
+    "counts": {
+      "unsupported": 152,
+      "witness": 389
+    },
+    "digest": "07258200d02c0237e95a5516c206986d1824fa2fad49ba2f709b05553a295895",
+    "without_witness": []
+  },
+  "ifeval_pp_verified": {
+    "counts": {
+      "unsupported": 1520,
+      "witness": 3890
+    },
+    "digest": "40ccf3a384a7df3e34aed1a381e9e3ab1ea92af77874a16f79338ac8be44b5d1",
+    "without_witness": []
+  }
+}

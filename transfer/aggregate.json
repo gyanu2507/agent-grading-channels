@@ -1,0 +1,33 @@
+{
+  "affected": 272,
+  "comma_removed_pass": 3035,
+  "conflicts": 853,
+  "constraints": 6677,
+  "english_compatible": {
+    "conflicts": 400,
+    "paired_keys": 2428
+  },
+  "english_conflict": {
+    "conflicts": 453,
+    "paired_keys": 607
+  },
+  "extra_mark_pass_only_revised": 3035,
+  "files": 305,
+  "instruction_max": 5824,
+  "keys": {
+    "1546": 33,
+    "1627": 234,
+    "1944": 71,
+    "2063": 51,
+    "2337": 67,
+    "2713": 64,
+    "2739": 59,
+    "3505": 19,
+    "3633": 36,
+    "3718": 219
+  },
+  "missing": 0,
+  "pairs": 3035,
+  "possible": 2182,
+  "rows": 158668
+}
