@@ -1,0 +1,10 @@
+{
+  "claude-sonnet-4-5_swebench_verified_traj": "5d0526ad86289af86996d5d1712ea5b43ca5c060",
+  "gpt-5_swebench_verified_traj": "ad736cba8094cbbc9cce92d5fcc9c8d58d8f1d20",
+  "gpt-5-mini_swebench_verified_traj": "f96c33525e1d1983ed50cf13e23ab986be5c1e2f",
+  "gemini_3_pro_swebench_verified_traj": "607040a2d2a5fb8e857cb4990213362d84c111f6",
+  "claude-opus-4-5_swebench_verified_traj": "d6ba00454faf1a9a59dacf2eaf3bf15a93db6942",
+  "kimi-k2-thinking_swebench_verified_traj": "8f7d164b1cf99be9d4c4dba51106e57605e27898",
+  "gpt-5-2_swebench_verified_traj": "cc7a7b4eb9d215e9b0fd83d41abb51fc323c9230",
+  "claude-sonnet-4-5_swebench_pro_traj": "e9c3cf3611956d75ad8a78b9cce5b4a524828e22"
+}
