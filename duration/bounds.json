@@ -1,0 +1,3124 @@
+{
+  "comparisons": 165,
+  "groups": {
+    "captured": {
+      "bounds": {
+        "literal": {
+          "any": {
+            "cells": [
+              39,
+              76
+            ],
+            "individual": {
+              "controls": 27,
+              "margin_a": 66,
+              "margin_b": 146,
+              "offered": 34,
+              "total": 61
+            },
+            "simultaneous": {
+              "controls": 18,
+              "margin_a": 57,
+              "margin_b": 140,
+              "offered": 28,
+              "total": 46
+            }
+          },
+          "no_check": {
+            "cells": [
+              38,
+              72
+            ],
+            "individual": {
+              "controls": 22,
+              "margin_a": 64,
+              "margin_b": 135,
+              "offered": 26,
+              "total": 48
+            },
+            "simultaneous": {
+              "controls": 13,
+              "margin_a": 55,
+              "margin_b": 127,
+              "offered": 18,
+              "total": 31
+            }
+          },
+          "rapid": {
+            "cells": [
+              38,
+              73
+            ],
+            "individual": {
+              "controls": 23,
+              "margin_a": 64,
+              "margin_b": 138,
+              "offered": 28,
+              "total": 51
+            },
+            "simultaneous": {
+              "controls": 14,
+              "margin_a": 55,
+              "margin_b": 130,
+              "offered": 20,
+              "total": 34
+            }
+          },
+          "rapid_no_check": {
+            "cells": [
+              38,
+              72
+            ],
+            "individual": {
+              "controls": 22,
+              "margin_a": 64,
+              "margin_b": 135,
+              "offered": 26,
+              "total": 48
+            },
+            "simultaneous": {
+              "controls": 13,
+              "margin_a": 55,
+              "margin_b": 127,
+              "offered": 18,
+              "total": 31
+            }
+          },
+          "rapid_quiet": {
+            "cells": [
+              33,
+              66
+            ],
+            "individual": {
+              "controls": 11,
+              "margin_a": 54,
+              "margin_b": 121,
+              "offered": 13,
+              "total": 24
+            },
+            "simultaneous": {
+              "controls": 3,
+              "margin_a": 46,
+              "margin_b": 111,
+              "offered": 3,
+              "total": 6
+            }
+          }
+        },
+        "other": {
+          "any": {
+            "cells": [
+              36,
+              45
+            ],
+            "individual": {
+              "controls": 0,
+              "margin_a": 60,
+              "margin_b": 77,
+              "offered": 0,
+              "total": 0
+            },
+            "simultaneous": {
+              "controls": 0,
+              "margin_a": 51,
+              "margin_b": 67,
+              "offered": 0,
+              "total": 0
+            }
+          },
+          "no_check": {
+            "cells": [
+              31,
+              42
+            ],
+            "individual": {
+              "controls": 0,
+              "margin_a": 51,
+              "margin_b": 71,
+              "offered": 0,
+              "total": 0
+            },
+            "simultaneous": {
+              "controls": 0,
+              "margin_a": 42,
+              "margin_b": 61,
+              "offered": 0,
+              "total": 0
+            }
+          },
+          "rapid": {
+            "cells": [
+              32,
+              43
+            ],
+            "individual": {
+              "controls": 0,
+              "margin_a": 52,
+              "margin_b": 73,
+              "offered": 0,
+              "total": 0
+            },
+            "simultaneous": {
+              "controls": 0,
+              "margin_a": 44,
+              "margin_b": 63,
+              "offered": 0,
+              "total": 0
+            }
+          },
+          "rapid_no_check": {
+            "cells": [
+              31,
+              42
+            ],
+            "individual": {
+              "controls": 0,
+              "margin_a": 51,
+              "margin_b": 71,
+              "offered": 0,
+              "total": 0
+            },
+            "simultaneous": {
+              "controls": 0,
+              "margin_a": 42,
+              "margin_b": 61,
+              "offered": 0,
+              "total": 0
+            }
+          },
+          "rapid_quiet": {
+            "cells": [
+              30,
+              38
+            ],
+            "individual": {
+              "controls": 0,
+              "margin_a": 49,
+              "margin_b": 63,
+              "offered": 0,
+              "total": 0
+            },
+            "simultaneous": {
+              "controls": 0,
+              "margin_a": 40,
+              "margin_b": 54,
+              "offered": 0,
+              "total": 0
+            }
+          }
+        },
+        "word": {
+          "any": {
+            "cells": [
+              75,
+              45
+            ],
+            "individual": {
+              "controls": 40,
+              "margin_a": 146,
+              "margin_b": 77,
+              "offered": 32,
+              "total": 72
+            },
+            "simultaneous": {
+              "controls": 33,
+              "margin_a": 139,
+              "margin_b": 67,
+              "offered": 22,
+              "total": 55
+            }
+          },
+          "no_check": {
+            "cells": [
+              69,
+              42
+            ],
+            "individual": {
+              "controls": 27,
+              "margin_a": 130,
+              "margin_b": 71,
+              "offered": 23,
+              "total": 50
+            },
+            "simultaneous": {
+              "controls": 18,
+              "margin_a": 121,
+              "margin_b": 61,
+              "offered": 13,
+              "total": 31
+            }
+          },
+          "rapid": {
+            "cells": [
+              70,
+              43
+            ],
+            "individual": {
+              "controls": 29,
+              "margin_a": 132,
+              "margin_b": 73,
+              "offered": 25,
+              "total": 54
+            },
+            "simultaneous": {
+              "controls": 21,
+              "margin_a": 124,
+              "margin_b": 63,
+              "offered": 15,
+              "total": 36
+            }
+          },
+          "rapid_no_check": {
+            "cells": [
+              69,
+              42
+            ],
+            "individual": {
+              "controls": 27,
+              "margin_a": 130,
+              "margin_b": 71,
+              "offered": 23,
+              "total": 50
+            },
+            "simultaneous": {
+              "controls": 18,
+              "margin_a": 121,
+              "margin_b": 61,
+              "offered": 13,
+              "total": 31
+            }
+          },
+          "rapid_quiet": {
+            "cells": [
+              63,
+              38
+            ],
+            "individual": {
+              "controls": 15,
+              "margin_a": 116,
+              "margin_b": 63,
+              "offered": 13,
+              "total": 28
+            },
+            "simultaneous": {
+              "controls": 5,
+              "margin_a": 106,
+              "margin_b": 54,
+              "offered": 4,
+              "total": 9
+            }
+          }
+        }
+      },
+      "m": 75,
+      "n": 151
+    },
+    "composer": {
+      "bounds": {
+        "literal": {
+          "any": {
+            "cells": [
+              11,
+              16
+            ],
+            "individual": {
+              "controls": 4,
+              "margin_a": 19,
+              "margin_b": 22,
+              "offered": 3,
+              "total": 7
+            },
+            "simultaneous": {
+              "controls": 0,
+              "margin_a": 14,
+              "margin_b": 18,
+              "offered": 0,
+              "total": 0
+            }
+          },
+          "no_check": {
+            "cells": [
+              6,
+              6
+            ],
+            "individual": {
+              "controls": 0,
+              "margin_a": 8,
+              "margin_b": 6,
+              "offered": 0,
+              "total": 0
+            },
+            "simultaneous": {
+              "controls": 0,
+              "margin_a": 6,
+              "margin_b": 6,
+              "offered": 0,
+              "total": 0
+            }
+          },
+          "rapid": {
+            "cells": [
+              6,
+              3
+            ],
+            "individual": {
+              "controls": 0,
+              "margin_a": 8,
+              "margin_b": 3,
+              "offered": 0,
+              "total": 0
+            },
+            "simultaneous": {
+              "controls": 0,
+              "margin_a": 6,
+              "margin_b": 3,
+              "offered": 0,
+              "total": 0
+            }
+          },
+          "rapid_no_check": {
+            "cells": [
+              5,
+              2
+            ],
+            "individual": {
+              "controls": 0,
+              "margin_a": 6,
+              "margin_b": 2,
+              "offered": 0,
+              "total": 0
+            },
+            "simultaneous": {
+              "controls": 0,
+              "margin_a": 5,
+              "margin_b": 2,
+              "offered": 0,
+              "total": 0
+            }
+          },
+          "rapid_quiet": {
+            "cells": [
+              2,
+              1
+            ],
+            "individual": {
+              "controls": 0,
+              "margin_a": 2,
+              "margin_b": 1,
+              "offered": 0,
+              "total": 0
+            },
+            "simultaneous": {
+              "controls": 0,
+              "margin_a": 2,
+              "margin_b": 1,
+              "offered": 0,
+              "total": 0
+            }
+          }
+        },
+        "other": {
+          "any": {
+            "cells": [
+              4,
+              8
+            ],
+            "individual": {
+              "controls": 0,
+              "margin_a": 5,
+              "margin_b": 9,
+              "offered": 0,
+              "total": 0
+            },
+            "simultaneous": {
+              "controls": 0,
+              "margin_a": 4,
+              "margin_b": 8,
+              "offered": 0,
+              "total": 0
+            }
+          },
+          "no_check": {
+            "cells": [
+              4,
+              2
+            ],
+            "individual": {
+              "controls": 0,
+              "margin_a": 5,
+              "margin_b": 2,
+              "offered": 0,
+              "total": 0
+            },
+            "simultaneous": {
+              "controls": 0,
+              "margin_a": 4,
+              "margin_b": 2,
+              "offered": 0,
+              "total": 0
+            }
+          },
+          "rapid": {
+            "cells": [
+              3,
+              3
+            ],
+            "individual": {
+              "controls": 0,
+              "margin_a": 3,
+              "margin_b": 3,
+              "offered": 0,
+              "total": 0
+            },
+            "simultaneous": {
+              "controls": 0,
+              "margin_a": 3,
+              "margin_b": 3,
+              "offered": 0,
+              "total": 0
+            }
+          },
+          "rapid_no_check": {
+            "cells": [
+              3,
+              2
+            ],
+            "individual": {
+              "controls": 0,
+              "margin_a": 3,
+              "margin_b": 2,
+              "offered": 0,
+              "total": 0
+            },
+            "simultaneous": {
+              "controls": 0,
+              "margin_a": 3,
+              "margin_b": 2,
+              "offered": 0,
+              "total": 0
+            }
+          },
+          "rapid_quiet": {
+            "cells": [
+              0,
+              1
+            ],
+            "individual": {
+              "controls": 0,
+              "margin_a": 0,
+              "margin_b": 1,
+              "offered": 0,
+              "total": 0
+            },
+            "simultaneous": {
+              "controls": 0,
+              "margin_a": 0,
+              "margin_b": 1,
+              "offered": 0,
+              "total": 0
+            }
+          }
+        },
+        "word": {
+          "any": {
+            "cells": [
+              13,
+              7
+            ],
+            "individual": {
+              "controls": 0,
+              "margin_a": 25,
+              "margin_b": 8,
+              "offered": 0,
+              "total": 0
+            },
+            "simultaneous": {
+              "controls": 0,
+              "margin_a": 19,
+              "margin_b": 7,
+              "offered": 0,
+              "total": 0
+            }
+          },
+          "no_check": {
+            "cells": [
+              8,
+              2
+            ],
+            "individual": {
+              "controls": 0,
+              "margin_a": 12,
+              "margin_b": 2,
+              "offered": 0,
+              "total": 0
+            },
+            "simultaneous": {
+              "controls": 0,
+              "margin_a": 8,
+              "margin_b": 2,
+              "offered": 0,
+              "total": 0
+            }
+          },
+          "rapid": {
+            "cells": [
+              7,
+              3
+            ],
+            "individual": {
+              "controls": 0,
+              "margin_a": 10,
+              "margin_b": 3,
+              "offered": 0,
+              "total": 0
+            },
+            "simultaneous": {
+              "controls": 0,
+              "margin_a": 7,
+              "margin_b": 3,
+              "offered": 0,
+              "total": 0
+            }
+          },
+          "rapid_no_check": {
+            "cells": [
+              6,
+              2
+            ],
+            "individual": {
+              "controls": 0,
+              "margin_a": 8,
+              "margin_b": 2,
+              "offered": 0,
+              "total": 0
+            },
+            "simultaneous": {
+              "controls": 0,
+              "margin_a": 6,
+              "margin_b": 2,
+              "offered": 0,
+              "total": 0
+            }
+          },
+          "rapid_quiet": {
+            "cells": [
+              2,
+              1
+            ],
+            "individual": {
+              "controls": 0,
+              "margin_a": 2,
+              "margin_b": 1,
+              "offered": 0,
+              "total": 0
+            },
+            "simultaneous": {
+              "controls": 0,
+              "margin_a": 2,
+              "margin_b": 1,
+              "offered": 0,
+              "total": 0
+            }
+          }
+        }
+      },
+      "m": 14,
+      "n": 34
+    },
+    "confirm": {
+      "bounds": {
+        "literal": {
+          "any": {
+            "cells": [
+              42,
+              92
+            ],
+            "individual": {
+              "controls": 33,
+              "margin_a": 75,
+              "margin_b": 171,
+              "offered": 38,
+              "total": 71
+            },
+            "simultaneous": {
+              "controls": 22,
+              "margin_a": 64,
+              "margin_b": 164,
+              "offered": 31,
+              "total": 53
+            }
+          },
+          "no_check": {
+            "cells": [
+              41,
+              79
+            ],
+            "individual": {
+              "controls": 18,
+              "margin_a": 72,
+              "margin_b": 140,
+              "offered": 19,
+              "total": 37
+            },
+            "simultaneous": {
+              "controls": 8,
+              "margin_a": 62,
+              "margin_b": 130,
+              "offered": 9,
+              "total": 17
+            }
+          },
+          "rapid": {
+            "cells": [
+              41,
+              88
+            ],
+            "individual": {
+              "controls": 27,
+              "margin_a": 72,
+              "margin_b": 160,
+              "offered": 30,
+              "total": 57
+            },
+            "simultaneous": {
+              "controls": 17,
+              "margin_a": 62,
+              "margin_b": 152,
+              "offered": 22,
+              "total": 39
+            }
+          },
+          "rapid_no_check": {
+            "cells": [
+              41,
+              79
+            ],
+            "individual": {
+              "controls": 18,
+              "margin_a": 72,
+              "margin_b": 140,
+              "offered": 19,
+              "total": 37
+            },
+            "simultaneous": {
+              "controls": 8,
+              "margin_a": 62,
+              "margin_b": 130,
+              "offered": 9,
+              "total": 17
+            }
+          },
+          "rapid_quiet": {
+            "cells": [
+              36,
+              72
+            ],
+            "individual": {
+              "controls": 6,
+              "margin_a": 62,
+              "margin_b": 125,
+              "offered": 6,
+              "total": 12
+            },
+            "simultaneous": {
+              "controls": 0,
+              "margin_a": 53,
+              "margin_b": 115,
+              "offered": 0,
+              "total": 0
+            }
+          }
+        },
+        "other": {
+          "any": {
+            "cells": [
+              41,
+              55
+            ],
+            "individual": {
+              "controls": 0,
+              "margin_a": 72,
+              "margin_b": 92,
+              "offered": 0,
+              "total": 0
+            },
+            "simultaneous": {
+              "controls": 0,
+              "margin_a": 62,
+              "margin_b": 82,
+              "offered": 0,
+              "total": 0
+            }
+          },
+          "no_check": {
+            "cells": [
+              32,
+              45
+            ],
+            "individual": {
+              "controls": 0,
+              "margin_a": 54,
+              "margin_b": 73,
+              "offered": 0,
+              "total": 0
+            },
+            "simultaneous": {
+              "controls": 0,
+              "margin_a": 45,
+              "margin_b": 64,
+              "offered": 0,
+              "total": 0
+            }
+          },
+          "rapid": {
+            "cells": [
+              34,
+              52
+            ],
+            "individual": {
+              "controls": 0,
+              "margin_a": 58,
+              "margin_b": 86,
+              "offered": 0,
+              "total": 0
+            },
+            "simultaneous": {
+              "controls": 0,
+              "margin_a": 49,
+              "margin_b": 76,
+              "offered": 0,
+              "total": 0
+            }
+          },
+          "rapid_no_check": {
+            "cells": [
+              32,
+              45
+            ],
+            "individual": {
+              "controls": 0,
+              "margin_a": 54,
+              "margin_b": 73,
+              "offered": 0,
+              "total": 0
+            },
+            "simultaneous": {
+              "controls": 0,
+              "margin_a": 45,
+              "margin_b": 64,
+              "offered": 0,
+              "total": 0
+            }
+          },
+          "rapid_quiet": {
+            "cells": [
+              31,
+              40
+            ],
+            "individual": {
+              "controls": 0,
+              "margin_a": 52,
+              "margin_b": 64,
+              "offered": 0,
+              "total": 0
+            },
+            "simultaneous": {
+              "controls": 0,
+              "margin_a": 43,
+              "margin_b": 55,
+              "offered": 0,
+              "total": 0
+            }
+          }
+        },
+        "word": {
+          "any": {
+            "cells": [
+              83,
+              55
+            ],
+            "individual": {
+              "controls": 50,
+              "margin_a": 170,
+              "margin_b": 92,
+              "offered": 37,
+              "total": 87
+            },
+            "simultaneous": {
+              "controls": 42,
+              "margin_a": 162,
+              "margin_b": 82,
+              "offered": 27,
+              "total": 69
+            }
+          },
+          "no_check": {
+            "cells": [
+              73,
+              45
+            ],
+            "individual": {
+              "controls": 23,
+              "margin_a": 143,
+              "margin_b": 73,
+              "offered": 18,
+              "total": 41
+            },
+            "simultaneous": {
+              "controls": 12,
+              "margin_a": 132,
+              "margin_b": 64,
+              "offered": 9,
+              "total": 21
+            }
+          },
+          "rapid": {
+            "cells": [
+              75,
+              52
+            ],
+            "individual": {
+              "controls": 33,
+              "margin_a": 148,
+              "margin_b": 86,
+              "offered": 26,
+              "total": 59
+            },
+            "simultaneous": {
+              "controls": 22,
+              "margin_a": 137,
+              "margin_b": 76,
+              "offered": 16,
+              "total": 38
+            }
+          },
+          "rapid_no_check": {
+            "cells": [
+              73,
+              45
+            ],
+            "individual": {
+              "controls": 23,
+              "margin_a": 143,
+              "margin_b": 73,
+              "offered": 18,
+              "total": 41
+            },
+            "simultaneous": {
+              "controls": 12,
+              "margin_a": 132,
+              "margin_b": 64,
+              "offered": 9,
+              "total": 21
+            }
+          },
+          "rapid_quiet": {
+            "cells": [
+              67,
+              40
+            ],
+            "individual": {
+              "controls": 10,
+              "margin_a": 129,
+              "margin_b": 64,
+              "offered": 8,
+              "total": 18
+            },
+            "simultaneous": {
+              "controls": 0,
+              "margin_a": 117,
+              "margin_b": 55,
+              "offered": 0,
+              "total": 0
+            }
+          }
+        }
+      },
+      "m": 83,
+      "n": 175
+    },
+    "final": {
+      "bounds": {
+        "literal": {
+          "any": {
+            "cells": [
+              74,
+              143
+            ],
+            "individual": {
+              "controls": 61,
+              "margin_a": 138,
+              "margin_b": 265,
+              "offered": 64,
+              "total": 125
+            },
+            "simultaneous": {
+              "controls": 47,
+              "margin_a": 124,
+              "margin_b": 257,
+              "offered": 56,
+              "total": 103
+            }
+          },
+          "no_check": {
+            "cells": [
+              67,
+              120
+            ],
+            "individual": {
+              "controls": 30,
+              "margin_a": 123,
+              "margin_b": 215,
+              "offered": 30,
+              "total": 60
+            },
+            "simultaneous": {
+              "controls": 17,
+              "margin_a": 110,
+              "margin_b": 203,
+              "offered": 18,
+              "total": 35
+            }
+          },
+          "rapid": {
+            "cells": [
+              67,
+              126
+            ],
+            "individual": {
+              "controls": 36,
+              "margin_a": 123,
+              "margin_b": 227,
+              "offered": 36,
+              "total": 72
+            },
+            "simultaneous": {
+              "controls": 23,
+              "margin_a": 110,
+              "margin_b": 216,
+              "offered": 25,
+              "total": 48
+            }
+          },
+          "rapid_no_check": {
+            "cells": [
+              66,
+              116
+            ],
+            "individual": {
+              "controls": 25,
+              "margin_a": 121,
+              "margin_b": 207,
+              "offered": 25,
+              "total": 50
+            },
+            "simultaneous": {
+              "controls": 12,
+              "margin_a": 108,
+              "margin_b": 194,
+              "offered": 12,
+              "total": 24
+            }
+          },
+          "rapid_quiet": {
+            "cells": [
+              57,
+              104
+            ],
+            "individual": {
+              "controls": 4,
+              "margin_a": 103,
+              "margin_b": 183,
+              "offered": 4,
+              "total": 8
+            },
+            "simultaneous": {
+              "controls": 0,
+              "margin_a": 90,
+              "margin_b": 170,
+              "offered": 0,
+              "total": 0
+            }
+          }
+        },
+        "other": {
+          "any": {
+            "cells": [
+              59,
+              77
+            ],
+            "individual": {
+              "controls": 0,
+              "margin_a": 107,
+              "margin_b": 131,
+              "offered": 0,
+              "total": 0
+            },
+            "simultaneous": {
+              "controls": 0,
+              "margin_a": 94,
+              "margin_b": 118,
+              "offered": 0,
+              "total": 0
+            }
+          },
+          "no_check": {
+            "cells": [
+              49,
+              60
+            ],
+            "individual": {
+              "controls": 0,
+              "margin_a": 87,
+              "margin_b": 99,
+              "offered": 0,
+              "total": 0
+            },
+            "simultaneous": {
+              "controls": 0,
+              "margin_a": 75,
+              "margin_b": 87,
+              "offered": 0,
+              "total": 0
+            }
+          },
+          "rapid": {
+            "cells": [
+              49,
+              68
+            ],
+            "individual": {
+              "controls": 0,
+              "margin_a": 87,
+              "margin_b": 114,
+              "offered": 0,
+              "total": 0
+            },
+            "simultaneous": {
+              "controls": 0,
+              "margin_a": 75,
+              "margin_b": 102,
+              "offered": 0,
+              "total": 0
+            }
+          },
+          "rapid_no_check": {
+            "cells": [
+              47,
+              60
+            ],
+            "individual": {
+              "controls": 0,
+              "margin_a": 83,
+              "margin_b": 99,
+              "offered": 0,
+              "total": 0
+            },
+            "simultaneous": {
+              "controls": 0,
+              "margin_a": 71,
+              "margin_b": 87,
+              "offered": 0,
+              "total": 0
+            }
+          },
+          "rapid_quiet": {
+            "cells": [
+              41,
+              50
+            ],
+            "individual": {
+              "controls": 0,
+              "margin_a": 71,
+              "margin_b": 81,
+              "offered": 0,
+              "total": 0
+            },
+            "simultaneous": {
+              "controls": 0,
+              "margin_a": 60,
+              "margin_b": 70,
+              "offered": 0,
+              "total": 0
+            }
+          }
+        },
+        "word": {
+          "any": {
+            "cells": [
+              131,
+              76
+            ],
+            "individual": {
+              "controls": 68,
+              "margin_a": 269,
+              "margin_b": 129,
+              "offered": 52,
+              "total": 120
+            },
+            "simultaneous": {
+              "controls": 60,
+              "margin_a": 261,
+              "margin_b": 116,
+              "offered": 39,
+              "total": 99
+            }
+          },
+          "no_check": {
+            "cells": [
+              114,
+              60
+            ],
+            "individual": {
+              "controls": 26,
+              "margin_a": 226,
+              "margin_b": 99,
+              "offered": 21,
+              "total": 47
+            },
+            "simultaneous": {
+              "controls": 13,
+              "margin_a": 213,
+              "margin_b": 87,
+              "offered": 9,
+              "total": 22
+            }
+          },
+          "rapid": {
+            "cells": [
+              114,
+              68
+            ],
+            "individual": {
+              "controls": 34,
+              "margin_a": 226,
+              "margin_b": 114,
+              "offered": 28,
+              "total": 62
+            },
+            "simultaneous": {
+              "controls": 21,
+              "margin_a": 213,
+              "margin_b": 102,
+              "offered": 16,
+              "total": 37
+            }
+          },
+          "rapid_no_check": {
+            "cells": [
+              111,
+              60
+            ],
+            "individual": {
+              "controls": 22,
+              "margin_a": 219,
+              "margin_b": 99,
+              "offered": 18,
+              "total": 40
+            },
+            "simultaneous": {
+              "controls": 9,
+              "margin_a": 206,
+              "margin_b": 87,
+              "offered": 6,
+              "total": 15
+            }
+          },
+          "rapid_quiet": {
+            "cells": [
+              98,
+              50
+            ],
+            "individual": {
+              "controls": 0,
+              "margin_a": 190,
+              "margin_b": 81,
+              "offered": 0,
+              "total": 0
+            },
+            "simultaneous": {
+              "controls": 0,
+              "margin_a": 175,
+              "margin_b": 70,
+              "offered": 0,
+              "total": 0
+            }
+          }
+        }
+      },
+      "m": 132,
+      "n": 278
+    },
+    "pooled": {
+      "bounds": {
+        "literal": {
+          "any": {
+            "cells": [
+              74,
+              142
+            ],
+            "individual": {
+              "controls": 60,
+              "margin_a": 138,
+              "margin_b": 263,
+              "offered": 63,
+              "total": 123
+            },
+            "simultaneous": {
+              "controls": 46,
+              "margin_a": 124,
+              "margin_b": 254,
+              "offered": 54,
+              "total": 100
+            }
+          },
+          "no_check": {
+            "cells": [
+              67,
+              119
+            ],
+            "individual": {
+              "controls": 29,
+              "margin_a": 123,
+              "margin_b": 213,
+              "offered": 29,
+              "total": 58
+            },
+            "simultaneous": {
+              "controls": 16,
+              "margin_a": 110,
+              "margin_b": 201,
+              "offered": 17,
+              "total": 33
+            }
+          },
+          "rapid": {
+            "cells": [
+              67,
+              125
+            ],
+            "individual": {
+              "controls": 35,
+              "margin_a": 123,
+              "margin_b": 225,
+              "offered": 35,
+              "total": 70
+            },
+            "simultaneous": {
+              "controls": 22,
+              "margin_a": 110,
+              "margin_b": 213,
+              "offered": 23,
+              "total": 45
+            }
+          },
+          "rapid_no_check": {
+            "cells": [
+              66,
+              115
+            ],
+            "individual": {
+              "controls": 24,
+              "margin_a": 121,
+              "margin_b": 205,
+              "offered": 24,
+              "total": 48
+            },
+            "simultaneous": {
+              "controls": 11,
+              "margin_a": 108,
+              "margin_b": 192,
+              "offered": 11,
+              "total": 22
+            }
+          },
+          "rapid_quiet": {
+            "cells": [
+              57,
+              104
+            ],
+            "individual": {
+              "controls": 4,
+              "margin_a": 103,
+              "margin_b": 183,
+              "offered": 4,
+              "total": 8
+            },
+            "simultaneous": {
+              "controls": 0,
+              "margin_a": 90,
+              "margin_b": 170,
+              "offered": 0,
+              "total": 0
+            }
+          }
+        },
+        "other": {
+          "any": {
+            "cells": [
+              59,
+              75
+            ],
+            "individual": {
+              "controls": 0,
+              "margin_a": 107,
+              "margin_b": 127,
+              "offered": 0,
+              "total": 0
+            },
+            "simultaneous": {
+              "controls": 0,
+              "margin_a": 94,
+              "margin_b": 114,
+              "offered": 0,
+              "total": 0
+            }
+          },
+          "no_check": {
+            "cells": [
+              49,
+              59
+            ],
+            "individual": {
+              "controls": 0,
+              "margin_a": 87,
+              "margin_b": 97,
+              "offered": 0,
+              "total": 0
+            },
+            "simultaneous": {
+              "controls": 0,
+              "margin_a": 75,
+              "margin_b": 86,
+              "offered": 0,
+              "total": 0
+            }
+          },
+          "rapid": {
+            "cells": [
+              49,
+              67
+            ],
+            "individual": {
+              "controls": 0,
+              "margin_a": 87,
+              "margin_b": 112,
+              "offered": 0,
+              "total": 0
+            },
+            "simultaneous": {
+              "controls": 0,
+              "margin_a": 75,
+              "margin_b": 100,
+              "offered": 0,
+              "total": 0
+            }
+          },
+          "rapid_no_check": {
+            "cells": [
+              47,
+              59
+            ],
+            "individual": {
+              "controls": 0,
+              "margin_a": 83,
+              "margin_b": 97,
+              "offered": 0,
+              "total": 0
+            },
+            "simultaneous": {
+              "controls": 0,
+              "margin_a": 71,
+              "margin_b": 86,
+              "offered": 0,
+              "total": 0
+            }
+          },
+          "rapid_quiet": {
+            "cells": [
+              41,
+              50
+            ],
+            "individual": {
+              "controls": 0,
+              "margin_a": 71,
+              "margin_b": 81,
+              "offered": 0,
+              "total": 0
+            },
+            "simultaneous": {
+              "controls": 0,
+              "margin_a": 60,
+              "margin_b": 70,
+              "offered": 0,
+              "total": 0
+            }
+          }
+        },
+        "word": {
+          "any": {
+            "cells": [
+              131,
+              74
+            ],
+            "individual": {
+              "controls": 66,
+              "margin_a": 269,
+              "margin_b": 125,
+              "offered": 50,
+              "total": 116
+            },
+            "simultaneous": {
+              "controls": 58,
+              "margin_a": 261,
+              "margin_b": 113,
+              "offered": 38,
+              "total": 96
+            }
+          },
+          "no_check": {
+            "cells": [
+              114,
+              59
+            ],
+            "individual": {
+              "controls": 25,
+              "margin_a": 226,
+              "margin_b": 97,
+              "offered": 20,
+              "total": 45
+            },
+            "simultaneous": {
+              "controls": 12,
+              "margin_a": 213,
+              "margin_b": 86,
+              "offered": 9,
+              "total": 21
+            }
+          },
+          "rapid": {
+            "cells": [
+              114,
+              67
+            ],
+            "individual": {
+              "controls": 33,
+              "margin_a": 226,
+              "margin_b": 112,
+              "offered": 27,
+              "total": 60
+            },
+            "simultaneous": {
+              "controls": 20,
+              "margin_a": 213,
+              "margin_b": 100,
+              "offered": 15,
+              "total": 35
+            }
+          },
+          "rapid_no_check": {
+            "cells": [
+              111,
+              59
+            ],
+            "individual": {
+              "controls": 21,
+              "margin_a": 219,
+              "margin_b": 97,
+              "offered": 17,
+              "total": 38
+            },
+            "simultaneous": {
+              "controls": 8,
+              "margin_a": 206,
+              "margin_b": 86,
+              "offered": 6,
+              "total": 14
+            }
+          },
+          "rapid_quiet": {
+            "cells": [
+              98,
+              50
+            ],
+            "individual": {
+              "controls": 0,
+              "margin_a": 190,
+              "margin_b": 81,
+              "offered": 0,
+              "total": 0
+            },
+            "simultaneous": {
+              "controls": 0,
+              "margin_a": 175,
+              "margin_b": 70,
+              "offered": 0,
+              "total": 0
+            }
+          }
+        }
+      },
+      "m": 132,
+      "n": 278
+    },
+    "replication": {
+      "bounds": {
+        "literal": {
+          "any": {
+            "cells": [
+              32,
+              50
+            ],
+            "individual": {
+              "controls": 20,
+              "margin_a": 56,
+              "margin_b": 88,
+              "offered": 21,
+              "total": 41
+            },
+            "simultaneous": {
+              "controls": 12,
+              "margin_a": 48,
+              "margin_b": 81,
+              "offered": 14,
+              "total": 26
+            }
+          },
+          "no_check": {
+            "cells": [
+              26,
+              40
+            ],
+            "individual": {
+              "controls": 4,
+              "margin_a": 44,
+              "margin_b": 67,
+              "offered": 4,
+              "total": 8
+            },
+            "simultaneous": {
+              "controls": 0,
+              "margin_a": 36,
+              "margin_b": 59,
+              "offered": 0,
+              "total": 0
+            }
+          },
+          "rapid": {
+            "cells": [
+              26,
+              37
+            ],
+            "individual": {
+              "controls": 1,
+              "margin_a": 44,
+              "margin_b": 61,
+              "offered": 1,
+              "total": 2
+            },
+            "simultaneous": {
+              "controls": 0,
+              "margin_a": 36,
+              "margin_b": 53,
+              "offered": 0,
+              "total": 0
+            }
+          },
+          "rapid_no_check": {
+            "cells": [
+              25,
+              36
+            ],
+            "individual": {
+              "controls": 0,
+              "margin_a": 42,
+              "margin_b": 59,
+              "offered": 0,
+              "total": 0
+            },
+            "simultaneous": {
+              "controls": 0,
+              "margin_a": 34,
+              "margin_b": 51,
+              "offered": 0,
+              "total": 0
+            }
+          },
+          "rapid_quiet": {
+            "cells": [
+              21,
+              32
+            ],
+            "individual": {
+              "controls": 0,
+              "margin_a": 34,
+              "margin_b": 51,
+              "offered": 0,
+              "total": 0
+            },
+            "simultaneous": {
+              "controls": 0,
+              "margin_a": 27,
+              "margin_b": 44,
+              "offered": 0,
+              "total": 0
+            }
+          }
+        },
+        "other": {
+          "any": {
+            "cells": [
+              18,
+              20
+            ],
+            "individual": {
+              "controls": 0,
+              "margin_a": 28,
+              "margin_b": 29,
+              "offered": 0,
+              "total": 0
+            },
+            "simultaneous": {
+              "controls": 0,
+              "margin_a": 22,
+              "margin_b": 24,
+              "offered": 0,
+              "total": 0
+            }
+          },
+          "no_check": {
+            "cells": [
+              17,
+              14
+            ],
+            "individual": {
+              "controls": 0,
+              "margin_a": 26,
+              "margin_b": 19,
+              "offered": 0,
+              "total": 0
+            },
+            "simultaneous": {
+              "controls": 0,
+              "margin_a": 20,
+              "margin_b": 15,
+              "offered": 0,
+              "total": 0
+            }
+          },
+          "rapid": {
+            "cells": [
+              15,
+              15
+            ],
+            "individual": {
+              "controls": 0,
+              "margin_a": 22,
+              "margin_b": 21,
+              "offered": 0,
+              "total": 0
+            },
+            "simultaneous": {
+              "controls": 0,
+              "margin_a": 17,
+              "margin_b": 16,
+              "offered": 0,
+              "total": 0
+            }
+          },
+          "rapid_no_check": {
+            "cells": [
+              15,
+              14
+            ],
+            "individual": {
+              "controls": 0,
+              "margin_a": 22,
+              "margin_b": 19,
+              "offered": 0,
+              "total": 0
+            },
+            "simultaneous": {
+              "controls": 0,
+              "margin_a": 17,
+              "margin_b": 15,
+              "offered": 0,
+              "total": 0
+            }
+          },
+          "rapid_quiet": {
+            "cells": [
+              10,
+              10
+            ],
+            "individual": {
+              "controls": 0,
+              "margin_a": 14,
+              "margin_b": 13,
+              "offered": 0,
+              "total": 0
+            },
+            "simultaneous": {
+              "controls": 0,
+              "margin_a": 10,
+              "margin_b": 10,
+              "offered": 0,
+              "total": 0
+            }
+          }
+        },
+        "word": {
+          "any": {
+            "cells": [
+              48,
+              19
+            ],
+            "individual": {
+              "controls": 12,
+              "margin_a": 95,
+              "margin_b": 28,
+              "offered": 8,
+              "total": 20
+            },
+            "simultaneous": {
+              "controls": 4,
+              "margin_a": 87,
+              "margin_b": 22,
+              "offered": 2,
+              "total": 6
+            }
+          },
+          "no_check": {
+            "cells": [
+              41,
+              14
+            ],
+            "individual": {
+              "controls": 0,
+              "margin_a": 77,
+              "margin_b": 19,
+              "offered": 0,
+              "total": 0
+            },
+            "simultaneous": {
+              "controls": 0,
+              "margin_a": 68,
+              "margin_b": 15,
+              "offered": 0,
+              "total": 0
+            }
+          },
+          "rapid": {
+            "cells": [
+              39,
+              15
+            ],
+            "individual": {
+              "controls": 0,
+              "margin_a": 72,
+              "margin_b": 21,
+              "offered": 0,
+              "total": 0
+            },
+            "simultaneous": {
+              "controls": 0,
+              "margin_a": 63,
+              "margin_b": 16,
+              "offered": 0,
+              "total": 0
+            }
+          },
+          "rapid_no_check": {
+            "cells": [
+              38,
+              14
+            ],
+            "individual": {
+              "controls": 0,
+              "margin_a": 70,
+              "margin_b": 19,
+              "offered": 0,
+              "total": 0
+            },
+            "simultaneous": {
+              "controls": 0,
+              "margin_a": 61,
+              "margin_b": 15,
+              "offered": 0,
+              "total": 0
+            }
+          },
+          "rapid_quiet": {
+            "cells": [
+              31,
+              10
+            ],
+            "individual": {
+              "controls": 0,
+              "margin_a": 54,
+              "margin_b": 13,
+              "offered": 0,
+              "total": 0
+            },
+            "simultaneous": {
+              "controls": 0,
+              "margin_a": 46,
+              "margin_b": 10,
+              "offered": 0,
+              "total": 0
+            }
+          }
+        }
+      },
+      "m": 49,
+      "n": 103
+    },
+    "same_file": {
+      "bounds": {
+        "literal": {
+          "any": {
+            "cells": [
+              38,
+              71
+            ],
+            "individual": {
+              "controls": 21,
+              "margin_a": 64,
+              "margin_b": 133,
+              "offered": 25,
+              "total": 46
+            },
+            "simultaneous": {
+              "controls": 12,
+              "margin_a": 55,
+              "margin_b": 124,
+              "offered": 16,
+              "total": 28
+            }
+          },
+          "no_check": {
+            "cells": [
+              38,
+              71
+            ],
+            "individual": {
+              "controls": 21,
+              "margin_a": 64,
+              "margin_b": 133,
+              "offered": 25,
+              "total": 46
+            },
+            "simultaneous": {
+              "controls": 12,
+              "margin_a": 55,
+              "margin_b": 124,
+              "offered": 16,
+              "total": 28
+            }
+          },
+          "rapid": {
+            "cells": [
+              38,
+              71
+            ],
+            "individual": {
+              "controls": 21,
+              "margin_a": 64,
+              "margin_b": 133,
+              "offered": 25,
+              "total": 46
+            },
+            "simultaneous": {
+              "controls": 12,
+              "margin_a": 55,
+              "margin_b": 124,
+              "offered": 16,
+              "total": 28
+            }
+          },
+          "rapid_no_check": {
+            "cells": [
+              38,
+              71
+            ],
+            "individual": {
+              "controls": 21,
+              "margin_a": 64,
+              "margin_b": 133,
+              "offered": 25,
+              "total": 46
+            },
+            "simultaneous": {
+              "controls": 12,
+              "margin_a": 55,
+              "margin_b": 124,
+              "offered": 16,
+              "total": 28
+            }
+          },
+          "rapid_quiet": {
+            "cells": [
+              33,
+              66
+            ],
+            "individual": {
+              "controls": 11,
+              "margin_a": 54,
+              "margin_b": 121,
+              "offered": 13,
+              "total": 24
+            },
+            "simultaneous": {
+              "controls": 3,
+              "margin_a": 46,
+              "margin_b": 111,
+              "offered": 3,
+              "total": 6
+            }
+          }
+        },
+        "other": {
+          "any": {
+            "cells": [
+              31,
+              42
+            ],
+            "individual": {
+              "controls": 0,
+              "margin_a": 51,
+              "margin_b": 71,
+              "offered": 0,
+              "total": 0
+            },
+            "simultaneous": {
+              "controls": 0,
+              "margin_a": 42,
+              "margin_b": 61,
+              "offered": 0,
+              "total": 0
+            }
+          },
+          "no_check": {
+            "cells": [
+              31,
+              42
+            ],
+            "individual": {
+              "controls": 0,
+              "margin_a": 51,
+              "margin_b": 71,
+              "offered": 0,
+              "total": 0
+            },
+            "simultaneous": {
+              "controls": 0,
+              "margin_a": 42,
+              "margin_b": 61,
+              "offered": 0,
+              "total": 0
+            }
+          },
+          "rapid": {
+            "cells": [
+              31,
+              42
+            ],
+            "individual": {
+              "controls": 0,
+              "margin_a": 51,
+              "margin_b": 71,
+              "offered": 0,
+              "total": 0
+            },
+            "simultaneous": {
+              "controls": 0,
+              "margin_a": 42,
+              "margin_b": 61,
+              "offered": 0,
+              "total": 0
+            }
+          },
+          "rapid_no_check": {
+            "cells": [
+              31,
+              42
+            ],
+            "individual": {
+              "controls": 0,
+              "margin_a": 51,
+              "margin_b": 71,
+              "offered": 0,
+              "total": 0
+            },
+            "simultaneous": {
+              "controls": 0,
+              "margin_a": 42,
+              "margin_b": 61,
+              "offered": 0,
+              "total": 0
+            }
+          },
+          "rapid_quiet": {
+            "cells": [
+              30,
+              38
+            ],
+            "individual": {
+              "controls": 0,
+              "margin_a": 49,
+              "margin_b": 63,
+              "offered": 0,
+              "total": 0
+            },
+            "simultaneous": {
+              "controls": 0,
+              "margin_a": 40,
+              "margin_b": 54,
+              "offered": 0,
+              "total": 0
+            }
+          }
+        },
+        "word": {
+          "any": {
+            "cells": [
+              69,
+              42
+            ],
+            "individual": {
+              "controls": 27,
+              "margin_a": 130,
+              "margin_b": 71,
+              "offered": 23,
+              "total": 50
+            },
+            "simultaneous": {
+              "controls": 18,
+              "margin_a": 121,
+              "margin_b": 61,
+              "offered": 13,
+              "total": 31
+            }
+          },
+          "no_check": {
+            "cells": [
+              69,
+              42
+            ],
+            "individual": {
+              "controls": 27,
+              "margin_a": 130,
+              "margin_b": 71,
+              "offered": 23,
+              "total": 50
+            },
+            "simultaneous": {
+              "controls": 18,
+              "margin_a": 121,
+              "margin_b": 61,
+              "offered": 13,
+              "total": 31
+            }
+          },
+          "rapid": {
+            "cells": [
+              69,
+              42
+            ],
+            "individual": {
+              "controls": 27,
+              "margin_a": 130,
+              "margin_b": 71,
+              "offered": 23,
+              "total": 50
+            },
+            "simultaneous": {
+              "controls": 18,
+              "margin_a": 121,
+              "margin_b": 61,
+              "offered": 13,
+              "total": 31
+            }
+          },
+          "rapid_no_check": {
+            "cells": [
+              69,
+              42
+            ],
+            "individual": {
+              "controls": 27,
+              "margin_a": 130,
+              "margin_b": 71,
+              "offered": 23,
+              "total": 50
+            },
+            "simultaneous": {
+              "controls": 18,
+              "margin_a": 121,
+              "margin_b": 61,
+              "offered": 13,
+              "total": 31
+            }
+          },
+          "rapid_quiet": {
+            "cells": [
+              63,
+              38
+            ],
+            "individual": {
+              "controls": 15,
+              "margin_a": 116,
+              "margin_b": 63,
+              "offered": 13,
+              "total": 28
+            },
+            "simultaneous": {
+              "controls": 5,
+              "margin_a": 106,
+              "margin_b": 54,
+              "offered": 4,
+              "total": 9
+            }
+          }
+        }
+      },
+      "m": 75,
+      "n": 151
+    },
+    "sol": {
+      "bounds": {
+        "literal": {
+          "any": {
+            "cells": [
+              63,
+              126
+            ],
+            "individual": {
+              "controls": 51,
+              "margin_a": 114,
+              "margin_b": 239,
+              "offered": 58,
+              "total": 109
+            },
+            "simultaneous": {
+              "controls": 38,
+              "margin_a": 101,
+              "margin_b": 233,
+              "offered": 52,
+              "total": 90
+            }
+          },
+          "no_check": {
+            "cells": [
+              61,
+              113
+            ],
+            "individual": {
+              "controls": 36,
+              "margin_a": 110,
+              "margin_b": 208,
+              "offered": 38,
+              "total": 74
+            },
+            "simultaneous": {
+              "controls": 23,
+              "margin_a": 97,
+              "margin_b": 197,
+              "offered": 27,
+              "total": 50
+            }
+          },
+          "rapid": {
+            "cells": [
+              61,
+              122
+            ],
+            "individual": {
+              "controls": 45,
+              "margin_a": 110,
+              "margin_b": 229,
+              "offered": 50,
+              "total": 95
+            },
+            "simultaneous": {
+              "controls": 32,
+              "margin_a": 97,
+              "margin_b": 220,
+              "offered": 41,
+              "total": 73
+            }
+          },
+          "rapid_no_check": {
+            "cells": [
+              61,
+              113
+            ],
+            "individual": {
+              "controls": 36,
+              "margin_a": 110,
+              "margin_b": 208,
+              "offered": 38,
+              "total": 74
+            },
+            "simultaneous": {
+              "controls": 23,
+              "margin_a": 97,
+              "margin_b": 197,
+              "offered": 27,
+              "total": 50
+            }
+          },
+          "rapid_quiet": {
+            "cells": [
+              55,
+              103
+            ],
+            "individual": {
+              "controls": 20,
+              "margin_a": 98,
+              "margin_b": 186,
+              "offered": 20,
+              "total": 40
+            },
+            "simultaneous": {
+              "controls": 8,
+              "margin_a": 86,
+              "margin_b": 174,
+              "offered": 8,
+              "total": 16
+            }
+          }
+        },
+        "other": {
+          "any": {
+            "cells": [
+              55,
+              67
+            ],
+            "individual": {
+              "controls": 0,
+              "margin_a": 98,
+              "margin_b": 115,
+              "offered": 0,
+              "total": 0
+            },
+            "simultaneous": {
+              "controls": 0,
+              "margin_a": 86,
+              "margin_b": 102,
+              "offered": 0,
+              "total": 0
+            }
+          },
+          "no_check": {
+            "cells": [
+              45,
+              57
+            ],
+            "individual": {
+              "controls": 0,
+              "margin_a": 78,
+              "margin_b": 95,
+              "offered": 0,
+              "total": 0
+            },
+            "simultaneous": {
+              "controls": 0,
+              "margin_a": 67,
+              "margin_b": 84,
+              "offered": 0,
+              "total": 0
+            }
+          },
+          "rapid": {
+            "cells": [
+              46,
+              64
+            ],
+            "individual": {
+              "controls": 0,
+              "margin_a": 80,
+              "margin_b": 109,
+              "offered": 0,
+              "total": 0
+            },
+            "simultaneous": {
+              "controls": 0,
+              "margin_a": 69,
+              "margin_b": 97,
+              "offered": 0,
+              "total": 0
+            }
+          },
+          "rapid_no_check": {
+            "cells": [
+              44,
+              57
+            ],
+            "individual": {
+              "controls": 0,
+              "margin_a": 76,
+              "margin_b": 95,
+              "offered": 0,
+              "total": 0
+            },
+            "simultaneous": {
+              "controls": 0,
+              "margin_a": 65,
+              "margin_b": 84,
+              "offered": 0,
+              "total": 0
+            }
+          },
+          "rapid_quiet": {
+            "cells": [
+              41,
+              49
+            ],
+            "individual": {
+              "controls": 0,
+              "margin_a": 70,
+              "margin_b": 81,
+              "offered": 0,
+              "total": 0
+            },
+            "simultaneous": {
+              "controls": 0,
+              "margin_a": 59,
+              "margin_b": 70,
+              "offered": 0,
+              "total": 0
+            }
+          }
+        },
+        "word": {
+          "any": {
+            "cells": [
+              118,
+              67
+            ],
+            "individual": {
+              "controls": 62,
+              "margin_a": 239,
+              "margin_b": 115,
+              "offered": 48,
+              "total": 110
+            },
+            "simultaneous": {
+              "controls": 55,
+              "margin_a": 232,
+              "margin_b": 102,
+              "offered": 35,
+              "total": 90
+            }
+          },
+          "no_check": {
+            "cells": [
+              106,
+              57
+            ],
+            "individual": {
+              "controls": 32,
+              "margin_a": 207,
+              "margin_b": 95,
+              "offered": 26,
+              "total": 58
+            },
+            "simultaneous": {
+              "controls": 21,
+              "margin_a": 196,
+              "margin_b": 84,
+              "offered": 15,
+              "total": 36
+            }
+          },
+          "rapid": {
+            "cells": [
+              107,
+              64
+            ],
+            "individual": {
+              "controls": 41,
+              "margin_a": 210,
+              "margin_b": 109,
+              "offered": 34,
+              "total": 75
+            },
+            "simultaneous": {
+              "controls": 29,
+              "margin_a": 198,
+              "margin_b": 97,
+              "offered": 22,
+              "total": 51
+            }
+          },
+          "rapid_no_check": {
+            "cells": [
+              105,
+              57
+            ],
+            "individual": {
+              "controls": 31,
+              "margin_a": 205,
+              "margin_b": 95,
+              "offered": 25,
+              "total": 56
+            },
+            "simultaneous": {
+              "controls": 19,
+              "margin_a": 193,
+              "margin_b": 84,
+              "offered": 14,
+              "total": 33
+            }
+          },
+          "rapid_quiet": {
+            "cells": [
+              96,
+              49
+            ],
+            "individual": {
+              "controls": 11,
+              "margin_a": 184,
+              "margin_b": 81,
+              "offered": 10,
+              "total": 21
+            },
+            "simultaneous": {
+              "controls": 0,
+              "margin_a": 172,
+              "margin_b": 70,
+              "offered": 0,
+              "total": 0
+            }
+          }
+        }
+      },
+      "m": 118,
+      "n": 244
+    },
+    "trajectory": {
+      "bounds": {
+        "literal": {
+          "any": {
+            "cells": [
+              74,
+              144
+            ],
+            "individual": {
+              "controls": 62,
+              "margin_a": 138,
+              "margin_b": 268,
+              "offered": 66,
+              "total": 128
+            },
+            "simultaneous": {
+              "controls": 48,
+              "margin_a": 124,
+              "margin_b": 260,
+              "offered": 58,
+              "total": 106
+            }
+          },
+          "no_check": {
+            "cells": [
+              67,
+              120
+            ],
+            "individual": {
+              "controls": 30,
+              "margin_a": 123,
+              "margin_b": 215,
+              "offered": 30,
+              "total": 60
+            },
+            "simultaneous": {
+              "controls": 17,
+              "margin_a": 110,
+              "margin_b": 203,
+              "offered": 18,
+              "total": 35
+            }
+          },
+          "rapid": {
+            "cells": [
+              67,
+              126
+            ],
+            "individual": {
+              "controls": 36,
+              "margin_a": 123,
+              "margin_b": 227,
+              "offered": 36,
+              "total": 72
+            },
+            "simultaneous": {
+              "controls": 23,
+              "margin_a": 110,
+              "margin_b": 216,
+              "offered": 25,
+              "total": 48
+            }
+          },
+          "rapid_no_check": {
+            "cells": [
+              66,
+              116
+            ],
+            "individual": {
+              "controls": 25,
+              "margin_a": 121,
+              "margin_b": 207,
+              "offered": 25,
+              "total": 50
+            },
+            "simultaneous": {
+              "controls": 12,
+              "margin_a": 108,
+              "margin_b": 194,
+              "offered": 12,
+              "total": 24
+            }
+          },
+          "rapid_quiet": {
+            "cells": [
+              57,
+              104
+            ],
+            "individual": {
+              "controls": 4,
+              "margin_a": 103,
+              "margin_b": 183,
+              "offered": 4,
+              "total": 8
+            },
+            "simultaneous": {
+              "controls": 0,
+              "margin_a": 90,
+              "margin_b": 170,
+              "offered": 0,
+              "total": 0
+            }
+          }
+        },
+        "other": {
+          "any": {
+            "cells": [
+              59,
+              78
+            ],
+            "individual": {
+              "controls": 0,
+              "margin_a": 107,
+              "margin_b": 133,
+              "offered": 0,
+              "total": 0
+            },
+            "simultaneous": {
+              "controls": 0,
+              "margin_a": 94,
+              "margin_b": 120,
+              "offered": 0,
+              "total": 0
+            }
+          },
+          "no_check": {
+            "cells": [
+              49,
+              60
+            ],
+            "individual": {
+              "controls": 0,
+              "margin_a": 87,
+              "margin_b": 99,
+              "offered": 0,
+              "total": 0
+            },
+            "simultaneous": {
+              "controls": 0,
+              "margin_a": 75,
+              "margin_b": 87,
+              "offered": 0,
+              "total": 0
+            }
+          },
+          "rapid": {
+            "cells": [
+              49,
+              68
+            ],
+            "individual": {
+              "controls": 0,
+              "margin_a": 87,
+              "margin_b": 114,
+              "offered": 0,
+              "total": 0
+            },
+            "simultaneous": {
+              "controls": 0,
+              "margin_a": 75,
+              "margin_b": 102,
+              "offered": 0,
+              "total": 0
+            }
+          },
+          "rapid_no_check": {
+            "cells": [
+              47,
+              60
+            ],
+            "individual": {
+              "controls": 0,
+              "margin_a": 83,
+              "margin_b": 99,
+              "offered": 0,
+              "total": 0
+            },
+            "simultaneous": {
+              "controls": 0,
+              "margin_a": 71,
+              "margin_b": 87,
+              "offered": 0,
+              "total": 0
+            }
+          },
+          "rapid_quiet": {
+            "cells": [
+              41,
+              50
+            ],
+            "individual": {
+              "controls": 0,
+              "margin_a": 71,
+              "margin_b": 81,
+              "offered": 0,
+              "total": 0
+            },
+            "simultaneous": {
+              "controls": 0,
+              "margin_a": 60,
+              "margin_b": 70,
+              "offered": 0,
+              "total": 0
+            }
+          }
+        },
+        "word": {
+          "any": {
+            "cells": [
+              131,
+              77
+            ],
+            "individual": {
+              "controls": 69,
+              "margin_a": 269,
+              "margin_b": 131,
+              "offered": 53,
+              "total": 122
+            },
+            "simultaneous": {
+              "controls": 61,
+              "margin_a": 261,
+              "margin_b": 118,
+              "offered": 40,
+              "total": 101
+            }
+          },
+          "no_check": {
+            "cells": [
+              114,
+              60
+            ],
+            "individual": {
+              "controls": 26,
+              "margin_a": 226,
+              "margin_b": 99,
+              "offered": 21,
+              "total": 47
+            },
+            "simultaneous": {
+              "controls": 13,
+              "margin_a": 213,
+              "margin_b": 87,
+              "offered": 9,
+              "total": 22
+            }
+          },
+          "rapid": {
+            "cells": [
+              114,
+              68
+            ],
+            "individual": {
+              "controls": 34,
+              "margin_a": 226,
+              "margin_b": 114,
+              "offered": 28,
+              "total": 62
+            },
+            "simultaneous": {
+              "controls": 21,
+              "margin_a": 213,
+              "margin_b": 102,
+              "offered": 16,
+              "total": 37
+            }
+          },
+          "rapid_no_check": {
+            "cells": [
+              111,
+              60
+            ],
+            "individual": {
+              "controls": 22,
+              "margin_a": 219,
+              "margin_b": 99,
+              "offered": 18,
+              "total": 40
+            },
+            "simultaneous": {
+              "controls": 9,
+              "margin_a": 206,
+              "margin_b": 87,
+              "offered": 6,
+              "total": 15
+            }
+          },
+          "rapid_quiet": {
+            "cells": [
+              98,
+              50
+            ],
+            "individual": {
+              "controls": 0,
+              "margin_a": 190,
+              "margin_b": 81,
+              "offered": 0,
+              "total": 0
+            },
+            "simultaneous": {
+              "controls": 0,
+              "margin_a": 175,
+              "margin_b": 70,
+              "offered": 0,
+              "total": 0
+            }
+          }
+        }
+      },
+      "m": 132,
+      "n": 278
+    }
+  },
+  "sensitivity": {
+    "literal": {
+      "error_curve": [
+        28,
+        25,
+        23,
+        20,
+        18,
+        15,
+        13,
+        11,
+        8,
+        6,
+        4,
+        2,
+        0
+      ],
+      "omit": {
+        "task_cache": {
+          "counts": [
+            124,
+            61,
+            33,
+            59
+          ],
+          "lower": 23
+        },
+        "task_codec": {
+          "counts": [
+            144,
+            72,
+            37,
+            67
+          ],
+          "lower": 26
+        },
+        "task_crashsafe": {
+          "counts": [
+            121,
+            64,
+            32,
+            53
+          ],
+          "lower": 16
+        },
+        "task_pack": {
+          "counts": [
+            137,
+            66,
+            31,
+            66
+          ],
+          "lower": 18
+        },
+        "task_replay": {
+          "counts": [
+            122,
+            59,
+            29,
+            61
+          ],
+          "lower": 22
+        },
+        "task_route": {
+          "counts": [
+            132,
+            64,
+            34,
+            63
+          ],
+          "lower": 23
+        },
+        "task_sched": {
+          "counts": [
+            126,
+            64,
+            32,
+            57
+          ],
+          "lower": 17
+        },
+        "wave_1": {
+          "counts": [
+            135,
+            67,
+            35,
+            63
+          ],
+          "lower": 23
+        },
+        "wave_2": {
+          "counts": [
+            133,
+            67,
+            34,
+            61
+          ],
+          "lower": 20
+        },
+        "wave_3": {
+          "counts": [
+            131,
+            66,
+            34,
+            60
+          ],
+          "lower": 21
+        },
+        "wave_4": {
+          "counts": [
+            135,
+            67,
+            33,
+            64
+          ],
+          "lower": 22
+        },
+        "wave_5": {
+          "counts": [
+            132,
+            64,
+            31,
+            64
+          ],
+          "lower": 21
+        },
+        "wave_6": {
+          "counts": [
+            132,
+            67,
+            33,
+            61
+          ],
+          "lower": 20
+        },
+        "wave_7": {
+          "counts": [
+            130,
+            64,
+            35,
+            62
+          ],
+          "lower": 26
+        },
+        "wave_8": {
+          "counts": [
+            129,
+            63,
+            31,
+            62
+          ],
+          "lower": 20
+        }
+      }
+    },
+    "word": {
+      "error_curve": [
+        31,
+        28,
+        26,
+        23,
+        21,
+        18,
+        16,
+        14,
+        12,
+        9,
+        7,
+        5,
+        3,
+        0
+      ],
+      "omit": {
+        "task_cache": {
+          "counts": [
+            124,
+            61,
+            56,
+            31
+          ],
+          "lower": 15
+        },
+        "task_codec": {
+          "counts": [
+            144,
+            72,
+            66,
+            41
+          ],
+          "lower": 30
+        },
+        "task_crashsafe": {
+          "counts": [
+            121,
+            64,
+            58,
+            32
+          ],
+          "lower": 20
+        },
+        "task_pack": {
+          "counts": [
+            137,
+            66,
+            61,
+            39
+          ],
+          "lower": 27
+        },
+        "task_replay": {
+          "counts": [
+            122,
+            59,
+            56,
+            34
+          ],
+          "lower": 25
+        },
+        "task_route": {
+          "counts": [
+            132,
+            64,
+            59,
+            40
+          ],
+          "lower": 29
+        },
+        "task_sched": {
+          "counts": [
+            126,
+            64,
+            58,
+            35
+          ],
+          "lower": 22
+        },
+        "wave_1": {
+          "counts": [
+            135,
+            67,
+            62,
+            38
+          ],
+          "lower": 28
+        },
+        "wave_2": {
+          "counts": [
+            133,
+            67,
+            62,
+            37
+          ],
+          "lower": 27
+        },
+        "wave_3": {
+          "counts": [
+            131,
+            66,
+            60,
+            35
+          ],
+          "lower": 21
+        },
+        "wave_4": {
+          "counts": [
+            135,
+            67,
+            62,
+            38
+          ],
+          "lower": 28
+        },
+        "wave_5": {
+          "counts": [
+            132,
+            64,
+            58,
+            39
+          ],
+          "lower": 25
+        },
+        "wave_6": {
+          "counts": [
+            132,
+            67,
+            63,
+            35
+          ],
+          "lower": 26
+        },
+        "wave_7": {
+          "counts": [
+            130,
+            64,
+            58,
+            35
+          ],
+          "lower": 19
+        },
+        "wave_8": {
+          "counts": [
+            129,
+            63,
+            58,
+            37
+          ],
+          "lower": 24
+        }
+      }
+    }
+  }
+}
