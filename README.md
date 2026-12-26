@@ -80,6 +80,8 @@ Read the [findings for all seven hypotheses](notes/grid-results-2026-12-21.md) o
 
 These came after the preprint. Many of the comparisons were chosen after seeing earlier results, so treat them as exploratory.
 
+[Can concurrent work explain the reporting effect?](interference/README.md) When earlier assignments can influence later work, the simultaneous 95% lower limit is eight of 78 selected opportunities for a change in pass vocabulary with an unchanged main file, rapid completion and no further on-clock check. The limit for the exact phrase is zero. The [proof](interference/proof.md) explains why this counts a different intervention and population from the 31 of 151 below.
+
 [What changed in the final answer?](duration/README.md) Randomly offering ALL PASS increased the use of pass vocabulary by 50.32 percentage points after weighting. The [lower-bound analysis](duration/bounds.md) separates changes in reporting from changes in the submitted main file, rapid completion and further checks.
 
 [What follows a passing test?](behavior/README.md) In eight published Live-SWE-agent configurations, agents requested submission more often after passing than after failing. The probabilities transferred from SWE-smith predicted submissions worse than a constant on both target benchmarks. On Verified, a different pytest command more often came first than a submission.

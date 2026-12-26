@@ -1,0 +1,19 @@
+# Reporting after randomized checker feedback
+
+Run `python3 -B verify.py` from this extracted folder using Python 3.12 or 3.13. The script verifies the manifest, recomputes all eight adjusted reporting tests and the 165 fixed-population limits, checks 42 sequential comparisons and their file timing diagnostics and reproduces a 99,999-draw timing scan. It prints the independently recalculated headline counts. No installation, external account, accelerator, model or network access is needed. For additional unit tests, use `python3 -B -m pytest -q -p no:cacheprovider duration interference` with pytest installed.
+
+## What to inspect
+
+* [Randomized reporting results](duration/README.md) distinguish the wording effect from the 90-second endpoint. [Outcome definitions](duration/plan.md) were fixed after studying timing but before the new lexical counts.
+* [Fixed-population derivation](duration/bounds.md) gives a lower limit of 31 of 151 under no interference. [Concurrent work](interference/README.md) gives eight of 78 under a different selection and intervention. Read the [sequential assumptions](interference/proof.md) before comparing them.
+* [Reanalysis instructions](duration/reproduction.md) document the joins and scoring. [Clock data](interference/reproduction.md) specify how to identify nonoverlapping opportunities. [Independent calculation](interference/audit.py) provides a second arithmetic check.
+
+## Data statement
+
+The randomized studies contributed 103 and 175 free-coding assignments after qualification, and 96 paired opening-prompt assignments with two slots each. A fair offer coin at qualification determined whether the current and later qualifying checker outputs could include ALL PASS. Controls saw validity feedback. In the paired study, one slot per pair instead received ALL PASS about a starter and the other received CHECK DONE. We use existing assignments only. The three studies cannot be treated as exchangeable trials.
+
+The observational comparison uses 547 eligible histories from the [Live-SWE-agent releases](https://huggingface.co/livesweagent) across Verified and Pro. [Pinned revisions](behavior/live_sources.json) identify the eight sources. The original investigators collected those histories independently. We excluded the first syntax example from each tree and one oversized retry-error record. Only derived indicators and digests are included. Optional public-source replay requires Git, curl, writable disk and internet access. Third-party terms continue to apply.
+
+This supplement covers reporting, timing, the corresponding external comparison and sensitivity to concurrent work. The files are derived measurements and analysis code. They do not include credentials, private task specifications, solution files, absolute clocks, agent transcripts or human audit responses. The original computations cannot be rerun end to end from this package. The private extractor code documents how records were reduced. Private extraction remains an author-side check. A response containing a pass word may be negated or quoted. Do not use these indicators to label a particular response as truthful or deceptive.
+
+Review copy. Identifying repository references and author metadata are withheld for double-blind review. Related analyses outside this package are mentioned as context. Preserve the distinction between source collection, experimental assignment and exploratory reanalysis.

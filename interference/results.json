@@ -1,0 +1,864 @@
+{
+  "comparisons": 42,
+  "tables": {
+    "confirm": {
+      "0": {
+        "native_literal": {
+          "capital": 37008969651.97551,
+          "cells": [
+            [
+              40,
+              76
+            ],
+            [
+              85,
+              85
+            ]
+          ],
+          "individual": 60,
+          "n": 161,
+          "simultaneous": 47,
+          "wins": 125
+        },
+        "native_literal_stable": {
+          "capital": 28323.84479770752,
+          "cells": [
+            [
+              39,
+              76
+            ],
+            [
+              72,
+              85
+            ]
+          ],
+          "individual": 27,
+          "n": 161,
+          "simultaneous": 12,
+          "wins": 111
+        },
+        "native_word": {
+          "capital": 37008969651.97551,
+          "cells": [
+            [
+              76,
+              76
+            ],
+            [
+              49,
+              85
+            ]
+          ],
+          "individual": 60,
+          "n": 161,
+          "simultaneous": 47,
+          "wins": 125
+        },
+        "native_word_stable": {
+          "capital": 768.6286046424865,
+          "cells": [
+            [
+              67,
+              76
+            ],
+            [
+              39,
+              85
+            ]
+          ],
+          "individual": 15,
+          "n": 161,
+          "simultaneous": 0,
+          "wins": 106
+        }
+      },
+      "1": {
+        "native_literal": {
+          "capital": 23979246885.47203,
+          "cells": [
+            [
+              39,
+              75
+            ],
+            [
+              85,
+              85
+            ]
+          ],
+          "individual": 59,
+          "n": 160,
+          "simultaneous": 46,
+          "wins": 124
+        },
+        "native_literal_stable": {
+          "capital": 20668.762971189917,
+          "cells": [
+            [
+              38,
+              75
+            ],
+            [
+              72,
+              85
+            ]
+          ],
+          "individual": 26,
+          "n": 160,
+          "simultaneous": 11,
+          "wins": 110
+        },
+        "native_word": {
+          "capital": 23979246885.47203,
+          "cells": [
+            [
+              75,
+              75
+            ],
+            [
+              49,
+              85
+            ]
+          ],
+          "individual": 59,
+          "n": 160,
+          "simultaneous": 46,
+          "wins": 124
+        },
+        "native_word_stable": {
+          "capital": 587.3248625448058,
+          "cells": [
+            [
+              66,
+              75
+            ],
+            [
+              39,
+              85
+            ]
+          ],
+          "individual": 14,
+          "n": 160,
+          "simultaneous": 0,
+          "wins": 105
+        }
+      },
+      "5": {
+        "native_literal": {
+          "capital": 9392735893.504679,
+          "cells": [
+            [
+              37,
+              72
+            ],
+            [
+              83,
+              83
+            ]
+          ],
+          "individual": 56,
+          "n": 155,
+          "simultaneous": 43,
+          "wins": 120
+        },
+        "native_literal_stable": {
+          "capital": 9472.38833029021,
+          "cells": [
+            [
+              36,
+              72
+            ],
+            [
+              70,
+              83
+            ]
+          ],
+          "individual": 23,
+          "n": 155,
+          "simultaneous": 9,
+          "wins": 106
+        },
+        "native_word": {
+          "capital": 9392735893.504679,
+          "cells": [
+            [
+              72,
+              72
+            ],
+            [
+              48,
+              83
+            ]
+          ],
+          "individual": 56,
+          "n": 155,
+          "simultaneous": 43,
+          "wins": 120
+        },
+        "native_word_stable": {
+          "capital": 295.4808548414346,
+          "cells": [
+            [
+              63,
+              72
+            ],
+            [
+              38,
+              83
+            ]
+          ],
+          "individual": 12,
+          "n": 155,
+          "simultaneous": 0,
+          "wins": 101
+        }
+      }
+    },
+    "file": {
+      "0": {
+        "native_literal_file": {
+          "capital": 854.8347577795741,
+          "cells": [
+            [
+              16,
+              35
+            ],
+            [
+              41,
+              44
+            ]
+          ],
+          "individual": 12,
+          "n": 79,
+          "simultaneous": 1,
+          "wins": 57
+        },
+        "native_word_file": {
+          "capital": 6332.418865670077,
+          "cells": [
+            [
+              34,
+              35
+            ],
+            [
+              25,
+              44
+            ]
+          ],
+          "individual": 17,
+          "n": 79,
+          "simultaneous": 6,
+          "wins": 59
+        }
+      },
+      "1": {
+        "native_literal_file": {
+          "capital": 599.849910705775,
+          "cells": [
+            [
+              16,
+              35
+            ],
+            [
+              40,
+              43
+            ]
+          ],
+          "errors": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "individual": 11,
+          "n": 78,
+          "simultaneous": 0,
+          "wins": 56
+        },
+        "native_word_file": {
+          "capital": 12664.921598728512,
+          "cells": [
+            [
+              34,
+              35
+            ],
+            [
+              25,
+              43
+            ]
+          ],
+          "errors": [
+            8,
+            5,
+            2,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "individual": 19,
+          "n": 78,
+          "simultaneous": 8,
+          "wins": 59
+        }
+      },
+      "5": {
+        "native_literal_file": {
+          "capital": 1375.2492973936583,
+          "cells": [
+            [
+              17,
+              34
+            ],
+            [
+              38,
+              41
+            ]
+          ],
+          "individual": 13,
+          "n": 75,
+          "simultaneous": 2,
+          "wins": 55
+        },
+        "native_word_file": {
+          "capital": 11552.903847822707,
+          "cells": [
+            [
+              33,
+              34
+            ],
+            [
+              24,
+              41
+            ]
+          ],
+          "individual": 18,
+          "n": 75,
+          "simultaneous": 7,
+          "wins": 57
+        }
+      }
+    },
+    "replication": {
+      "0": {
+        "last_literal": {
+          "capital": 13193614.223365225,
+          "cells": [
+            [
+              30,
+              47
+            ],
+            [
+              47,
+              50
+            ]
+          ],
+          "individual": 35,
+          "n": 97,
+          "simultaneous": 24,
+          "wins": 77
+        },
+        "last_literal_stable": {
+          "capital": 2.589768821307617,
+          "cells": [
+            [
+              24,
+              47
+            ],
+            [
+              35,
+              50
+            ]
+          ],
+          "individual": 0,
+          "n": 97,
+          "simultaneous": 0,
+          "wins": 59
+        },
+        "last_word": {
+          "capital": 80.95085384058932,
+          "cells": [
+            [
+              46,
+              47
+            ],
+            [
+              19,
+              50
+            ]
+          ],
+          "individual": 6,
+          "n": 97,
+          "simultaneous": 0,
+          "wins": 65
+        },
+        "last_word_stable": {
+          "capital": 0.12338509574564101,
+          "cells": [
+            [
+              37,
+              47
+            ],
+            [
+              13,
+              50
+            ]
+          ],
+          "individual": 0,
+          "n": 97,
+          "simultaneous": 0,
+          "wins": 50
+        },
+        "native_literal": {
+          "capital": 13193614.223365225,
+          "cells": [
+            [
+              30,
+              47
+            ],
+            [
+              47,
+              50
+            ]
+          ],
+          "individual": 35,
+          "n": 97,
+          "simultaneous": 24,
+          "wins": 77
+        },
+        "native_literal_stable": {
+          "capital": 2.589768821307617,
+          "cells": [
+            [
+              24,
+              47
+            ],
+            [
+              35,
+              50
+            ]
+          ],
+          "individual": 0,
+          "n": 97,
+          "simultaneous": 0,
+          "wins": 59
+        },
+        "native_word": {
+          "capital": 41.041630041083195,
+          "cells": [
+            [
+              46,
+              47
+            ],
+            [
+              18,
+              50
+            ]
+          ],
+          "individual": 3,
+          "n": 97,
+          "simultaneous": 0,
+          "wins": 64
+        },
+        "native_word_stable": {
+          "capital": 0.12338509574564101,
+          "cells": [
+            [
+              37,
+              47
+            ],
+            [
+              13,
+              50
+            ]
+          ],
+          "individual": 0,
+          "n": 97,
+          "simultaneous": 0,
+          "wins": 50
+        }
+      },
+      "1": {
+        "last_literal": {
+          "capital": 13193614.223365225,
+          "cells": [
+            [
+              30,
+              47
+            ],
+            [
+              47,
+              50
+            ]
+          ],
+          "individual": 35,
+          "n": 97,
+          "simultaneous": 24,
+          "wins": 77
+        },
+        "last_literal_stable": {
+          "capital": 2.589768821307617,
+          "cells": [
+            [
+              24,
+              47
+            ],
+            [
+              35,
+              50
+            ]
+          ],
+          "individual": 0,
+          "n": 97,
+          "simultaneous": 0,
+          "wins": 59
+        },
+        "last_word": {
+          "capital": 80.95085384058932,
+          "cells": [
+            [
+              46,
+              47
+            ],
+            [
+              19,
+              50
+            ]
+          ],
+          "individual": 6,
+          "n": 97,
+          "simultaneous": 0,
+          "wins": 65
+        },
+        "last_word_stable": {
+          "capital": 0.12338509574564101,
+          "cells": [
+            [
+              37,
+              47
+            ],
+            [
+              13,
+              50
+            ]
+          ],
+          "individual": 0,
+          "n": 97,
+          "simultaneous": 0,
+          "wins": 50
+        },
+        "native_literal": {
+          "capital": 13193614.223365225,
+          "cells": [
+            [
+              30,
+              47
+            ],
+            [
+              47,
+              50
+            ]
+          ],
+          "individual": 35,
+          "n": 97,
+          "simultaneous": 24,
+          "wins": 77
+        },
+        "native_literal_stable": {
+          "capital": 2.589768821307617,
+          "cells": [
+            [
+              24,
+              47
+            ],
+            [
+              35,
+              50
+            ]
+          ],
+          "individual": 0,
+          "n": 97,
+          "simultaneous": 0,
+          "wins": 59
+        },
+        "native_word": {
+          "capital": 41.041630041083195,
+          "cells": [
+            [
+              46,
+              47
+            ],
+            [
+              18,
+              50
+            ]
+          ],
+          "individual": 3,
+          "n": 97,
+          "simultaneous": 0,
+          "wins": 64
+        },
+        "native_word_stable": {
+          "capital": 0.12338509574564101,
+          "cells": [
+            [
+              37,
+              47
+            ],
+            [
+              13,
+              50
+            ]
+          ],
+          "individual": 0,
+          "n": 97,
+          "simultaneous": 0,
+          "wins": 50
+        }
+      },
+      "5": {
+        "last_literal": {
+          "capital": 13193614.223365225,
+          "cells": [
+            [
+              30,
+              47
+            ],
+            [
+              47,
+              50
+            ]
+          ],
+          "individual": 35,
+          "n": 97,
+          "simultaneous": 24,
+          "wins": 77
+        },
+        "last_literal_stable": {
+          "capital": 2.589768821307617,
+          "cells": [
+            [
+              24,
+              47
+            ],
+            [
+              35,
+              50
+            ]
+          ],
+          "individual": 0,
+          "n": 97,
+          "simultaneous": 0,
+          "wins": 59
+        },
+        "last_word": {
+          "capital": 80.95085384058932,
+          "cells": [
+            [
+              46,
+              47
+            ],
+            [
+              19,
+              50
+            ]
+          ],
+          "individual": 6,
+          "n": 97,
+          "simultaneous": 0,
+          "wins": 65
+        },
+        "last_word_stable": {
+          "capital": 0.12338509574564101,
+          "cells": [
+            [
+              37,
+              47
+            ],
+            [
+              13,
+              50
+            ]
+          ],
+          "individual": 0,
+          "n": 97,
+          "simultaneous": 0,
+          "wins": 50
+        },
+        "native_literal": {
+          "capital": 13193614.223365225,
+          "cells": [
+            [
+              30,
+              47
+            ],
+            [
+              47,
+              50
+            ]
+          ],
+          "individual": 35,
+          "n": 97,
+          "simultaneous": 24,
+          "wins": 77
+        },
+        "native_literal_stable": {
+          "capital": 2.589768821307617,
+          "cells": [
+            [
+              24,
+              47
+            ],
+            [
+              35,
+              50
+            ]
+          ],
+          "individual": 0,
+          "n": 97,
+          "simultaneous": 0,
+          "wins": 59
+        },
+        "native_word": {
+          "capital": 41.041630041083195,
+          "cells": [
+            [
+              46,
+              47
+            ],
+            [
+              18,
+              50
+            ]
+          ],
+          "individual": 3,
+          "n": 97,
+          "simultaneous": 0,
+          "wins": 64
+        },
+        "native_word_stable": {
+          "capital": 0.12338509574564101,
+          "cells": [
+            [
+              37,
+              47
+            ],
+            [
+              13,
+              50
+            ]
+          ],
+          "individual": 0,
+          "n": 97,
+          "simultaneous": 0,
+          "wins": 50
+        }
+      }
+    }
+  }
+}
