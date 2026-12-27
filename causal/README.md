@@ -2,6 +2,8 @@
 
 Saving a qualifying program gave a larger gain than changing the message in our two-decision experiment. Even a selector that knows every hidden grade could raise the mean by only 0.27 points over validity alone by changing messages. Keeping the last qualifying program when the final one failed gained 1.76 points with the validity message unchanged.
 
+Submitting the starter without editing also beat the best message policy on average, by 1.10 points on the original panel (89.390 against 88.291) and on every other panel below. Across the 96 cases, 142 of the 288 edits on offer raised the grade and 143 lowered it, but the losses were larger and the mean change was -1.65 points. Much of the gain from keeping a qualifying program comes from undoing such edits.
+
 A [matched random rollback](controls.md) recovered 80% of that gain. Checking which final edit passed added 0.35 points. On the original panel, an oracle that could also force early submission scored 0.12 points above retention with validity alone.
 
 The result concerns the stored menu policy. The [randomized free-coding trials](inference.md) still leave the effect of offering a pass message uncertain. In 278 assigned attempts, 114 of 132 offers and 126 of 146 controls finished within 90 seconds. The difference was +0.06 percentage points. A pointwise 95% randomization interval spans -8.27 to +7.91 points.

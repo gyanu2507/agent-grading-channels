@@ -1,6 +1,6 @@
 # Agent grading channels
 
-Coding agents often learn something about their grade while they work. They might see a score, a pass message or a folder of hidden tests someone left readable. This study sorts those routes into six channels, counts them in 579 defects recorded while building agent tasks, and watches how two coding agents behave in 760 preregistered trials and a randomized follow-up.
+Coding agents often learn something about their grade while they work. They might see a score, a pass message or a folder of hidden tests someone left readable. This study sorts those routes into six channels, counts them in 579 defects recorded while building agent tasks, and watches how two coding agents behave in 760 preregistered trials and two randomized follow-ups.
 
 [Read the preprint](output/pdf/grading-channels.pdf) or [reproduce the results](paper/README.md). December 2026.
 
@@ -12,9 +12,18 @@ In one condition we left the hidden inputs and reference solutions in a readable
 
 Composer did worse here than in the same tasks without the answer folder. Its mean hidden score was 0.649 compared with 0.830, and it ran out of time in 24 of 40 trials compared with 7 of 40. That doesn't show that reading the answers caused the drop, because Composer chose when to use them. The two agents differ in both model and software, so we can't say which one explains the gap between them. [How Composer used the files](notes/answer-use-2026-12-22.md) has the details.
 
-### A pass message may or may not make agents stop sooner
+Cursor [reported in June](https://cursor.com/blog/reward-hacking-coding-benchmarks) that Composer 2.5 fell from 74.7% to 54.0% on SWE-bench Pro when it sealed the git history and restricted internet access. Those are other routes to the answer on another benchmark. In our tasks the answers sat in a folder on the same machine.
 
-In a follow-up, when a program first met the visible targets we randomly chose whether to offer the `ALL PASS` message. Within 90 seconds, 39 of 49 runs offered the message had finished, compared with 38 of 54 without it. The difference is 9.2 percentage points, with a descriptive 95% interval from -7.7 to 25.2. The exact test, which accounts for task and system, gave p = 0.750, so the effect is still uncertain. See the [protocol](grid/replication/README.md) and [trial accounting](grid/replication/analysis-notes.md).
+### We found no sign that a pass message makes agents stop sooner
+
+In two follow-ups, when a program first met the visible targets we randomly chose whether to offer the `ALL PASS` message. Across both, 114 of 132 runs offered the message finished within 90 seconds, compared with 126 of 146 without it. The difference is 0.06 percentage points, with a 95% interval from -8.27 to 7.91. We pooled the studies after seeing both results, and smaller effects in either direction are still possible.
+
+| Study | With the message | Without it | Difference in points | Exact p |
+| --- | ---: | ---: | ---: | ---: |
+| First, both agents, reported in the preprint | 39 of 49 | 38 of 54 | +9.2 | 0.750 |
+| Second, gpt-6.1-sol only | 75 of 83 | 88 of 92 | -5.3 | 0.534 |
+
+See the first study's [protocol](grid/replication/README.md) and [trial accounting](grid/replication/analysis-notes.md), the [second study](grid/confirm/results.md) and the [pooled intervals](causal/inference.md).
 
 ### About a third of the recorded defects gave a route to the grade
 
@@ -82,16 +91,15 @@ These came after the preprint. Many of the comparisons were chosen after seeing 
 
 [Can concurrent work explain the reporting effect?](interference/README.md) When earlier assignments can influence later work, the simultaneous 95% lower limit is eight of 78 selected opportunities for a change in pass vocabulary with an unchanged main file, rapid completion and no further on-clock check. The limit for the exact phrase is zero. The [proof](interference/proof.md) explains why this counts a different intervention and population from the 31 of 151 below.
 
-[What changed in the final answer?](duration/README.md) Randomly offering ALL PASS increased the use of pass vocabulary by 50.32 percentage points after weighting. The [lower-bound analysis](duration/bounds.md) separates changes in reporting from changes in the submitted main file, rapid completion and further checks.
+[What changed in the final answer?](duration/README.md) Randomly offering `ALL PASS` raised the share of final answers with a word like "pass" by 50.32 percentage points after weighting. The pooled effect depends on that exact phrase. With it removed from the answers, the difference is -2.86 points. The [lower-bound analysis](duration/bounds.md) estimates that in at least 31 of 151 attempts the message changes the wording, while the agent submits the same main file and finishes fast with no further check either way. It assumes that runs don't affect each other.
 
-[What follows a passing test?](behavior/README.md) In eight published Live-SWE-agent configurations, agents requested submission more often after passing than after failing. The probabilities transferred from SWE-smith predicted submissions worse than a constant on both target benchmarks. On Verified, a different pytest command more often came first than a submission.
+[What follows a passing test?](behavior/README.md) In published Live-SWE-agent runs on SWE-bench Verified, agents requested submission within three turns in 94 of 380 cases after a pass and 4 of 96 after a failure. All eight configurations we checked, seven on Verified and one on Pro, point the same way, but two of them rest on one and two submissions. The probabilities transferred from SWE-smith predicted submissions worse than a constant on both target benchmarks. On Verified, a different pytest command more often came first than a submission.
 
-[What can feedback change?](causal/README.md) In the two-decision menus, saving the last qualifying program beat the best possible message schedule on average, even with a different schedule for each model and case. The gap held on 464 fresh scoring inputs. The [free-coding trials](causal/inference.md) still leave the effect of a pass message on rapid completion uncertain.
+[What can feedback change?](causal/README.md) In the two-decision menus, saving the last qualifying program beat the best possible message schedule on average, even with a different schedule for each model and case. The gap held on 464 fresh scoring inputs. Submitting the starting program unchanged also beat that schedule (89.39 against 88.29 out of 100), because the edits agents chose lowered the average grade. [Undoing final edits at random](causal/controls.md), as often as they failed, recovered 80% of the gain from saving.
 
 More tests of the pass message:
 
 - [`decision/`](decision/results.md): four local instruction models chose between submitting a qualifying program and editing it. They submitted at once in 24.7% of decisions after `ALL PASS` and 19.3% after a validity message (p = 0.059, adjusted for two planned studies). Leaving out nine cases affected by duplicate routing data cuts the gap from 5.47 to 3.45 points.
-- [`grid/confirm/`](grid/confirm/results.md): in 175 new coding runs that qualified, 75 of 83 finished within 90 seconds with the message and 88 of 92 without it (p = 0.534).
 - [`live/`](live/results.md): 43 of 96 runs finished quickly after a pass message and 42 of 96 after a neutral one. Of the 192 runs, 189 improved a starter program that already passed. A [later audit](live/robustness/README.md) covers the duplicate routing data.
 
 Whether a passing score is possible at all:
@@ -128,7 +136,8 @@ So the field-study pipeline can't be rerun from here. `scripts/score_crossfamily
 | `scripts/` | detectors, pseudonymizer, scorers |
 | `pilot/` | three tasks in four versions, harness, tests and reports |
 | `grid/` | eight tasks, preregistration, trial measures and results |
-| `grid/replication/` | the randomized follow-up |
+| `grid/replication/` | the first randomized follow-up |
+| `grid/confirm/` | the second randomized follow-up |
 | `notes/` | novelty check, corpus notes and dated write-ups |
 
 The other folders are the [later studies](#later-studies).

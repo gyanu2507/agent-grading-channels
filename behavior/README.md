@@ -1,6 +1,6 @@
 # A passing test predicts a change of action. How often does it predict submission?
 
-In archived Live-SWE-agent runs, every one of eight configurations requested submission more often after a passing pytest check than after a failing one. All eight repeated the identical command less often after a pass. But the submission probabilities we carried over from SWE-smith made worse predictions than one constant probability on both target benchmarks.
+In archived Live-SWE-agent runs, every one of eight configurations requested submission more often after a passing pytest check than after a failing one. Two of the eight rest on very few submissions within three turns (1/103 after a pass against 0/23 after a failure, and 2/56 against 0/15). Five had none after a failure, so the opposite order was impossible there. The [table by configuration](forecast.md) has every count. All eight repeated the identical command less often after a pass. But the submission probabilities we carried over from SWE-smith made worse predictions than one constant probability on both target benchmarks.
 
 The distinction matters for a grader deciding whether to stop an agent. Within five turns of a passing check on Verified, 199 of 380 runs issued a different pytest command before another identical check or a submission. Only 104 requested submission first. On Pro those counts were 30 and four out of 56. Stopping when tests pass would often preempt more testing. We cannot score the patch at that earlier point.
 

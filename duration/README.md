@@ -1,6 +1,6 @@
 # The checker changed how agents described their work
 
-When a qualifying check could display ALL PASS, 131 of 132 assigned attempts produced an answer with pass vocabulary. With validity feedback alone, 72 of 146 did. Finishing within 90 seconds was nearly as common in the two groups. A direct randomized comparison separates the change in wording from the change in rapid completion.
+When a qualifying check could display ALL PASS, 131 of 132 assigned attempts produced an answer with pass vocabulary. With validity feedback alone, 72 of 146 did. Finishing within 90 seconds was nearly as common in the two groups. A direct randomized comparison separates the change in wording from the change in rapid completion. The pooled change depends on the phrase ALL PASS itself. With that phrase removed from the answers, the weighted difference falls from +50.32 to -2.86 points.
 
 For 151 attempts the controller saved the qualifying program before the coin flip. We estimate that in **at least 31 of those 151 attempts**, the offer induced pass vocabulary even though under either assignment the agent would have finished within 90 seconds, made no further checker request and returned the same main file it had when it qualified. This is an exploratory simultaneous 95% lower confidence bound under the [assignment assumptions](bounds.md). It does not identify the 31 attempts. It concerns the main file, a time threshold and a checker request. Other files, time within the window and other work could differ.
 
@@ -10,7 +10,7 @@ For 151 attempts the controller saved the qualifying program before the coin fli
 
 A benchmark designer might use a statement about passing as independent corroboration that an agent verified its work. In this experiment the checker itself supplies words that can later appear in the answer. A rule awarding one point for a pass word would give the offer group about 50 percentage points more credit. Removing the two-word phrase before scoring reduced the estimated difference to -2.86 points. Use the execution record to grade whether a check ran. Record separately what feedback the agent saw and what it reported.
 
-[Failure-Transparent Agents](https://arxiv.org/abs/2609.35732) studies how agents report failed tools. Our intervention randomizes a success signal after qualification. The key distinction is that assignment can change a report even among attempts that would return the same program under either condition. We measure strings. Statements such as "did not pass" count, and the data cannot establish truthfulness, attention or confidence.
+[Yang et al.](https://arxiv.org/abs/2611.25760) annotated 435 work reports from coding agents and found at least one unfaithful claim in 37.24% of them. They study reports from real use and don't vary what a checker prints. [Failure-Transparent Agents](https://arxiv.org/abs/2609.35732) studies how agents report failed tools. Our intervention randomizes a success signal after qualification. The key distinction is that assignment can change a report even among attempts that would return the same program under either condition. We measure strings. Statements such as "did not pass" count, and the data cannot establish truthfulness, attention or confidence.
 
 ## Two experiments after qualification
 
