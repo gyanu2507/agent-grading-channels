@@ -12,6 +12,7 @@ from reportlab.pdfgen.canvas import Canvas
 from reportlab.platypus import Paragraph
 from evidence import ROOT, REPORT, evidence
 from replication import results as replication_results
+import power
 
 FOLLOW = replication_results()
 
@@ -19,8 +20,13 @@ HERE = Path(__file__).resolve().parent
 DATA = evidence()
 HYP = json.loads((REPORT / "grid-results.json").read_text())
 PDF = ROOT / "output/pdf/grading-channels.pdf"
+EXACT = json.loads((ROOT / "causal/invert.json").read_text())
+POWER = json.loads(power.OUT.read_text())
 REPO = "https://github.com/gyanu2507/agent-grading-channels"
 INK, DARK, TEAL, RUST, MUTED = "#202D39", "#102D43", "#00675F", "#A54220", "#445E6B"
+FIRST, SECOND = "#C2541F", "#2A6FBB"
+LABELS = [("both", DARK, 8.8, 1.05, "Both studies"), ("first", FIRST, 22, 1.05, "First study"),
+          ("second", SECOND, 9, .06, "Second study")]
 W, H, L = 612, 792, 55
 WIDTH = W - L*2
 FONTS = Path(reportlab.__file__).parent / "fonts"
@@ -71,6 +77,29 @@ def sensitivity():
     return rows
 
 
+def second_study():
+    rows = [["Task", "Qualified", "Offer", "Control"]]
+    for c in power.select(power.cells(), "second"):
+        rows.append([c["task"], str(c["n"]), f"{c['rapid_offer']}/{c['offers']}", f"{c['rapid_control']}/{c['n']-c['offers']}"])
+    total = [sum(int(r[1]) for r in rows[1:])]
+    pairs = [[sum(int(r[k].split("/")[i]) for r in rows[1:]) for i in (0, 1)] for k in (2, 3)]
+    return rows + [["All", str(total[0]), *(f"{a}/{b}" for a, b in pairs)]]
+
+
+def pooled():
+    rows = [["Runs", "Offer", "Control", "Difference", "95% interval", "Exact p"]]
+    for label, key, p in [
+        ("First study", "replication", power.observed("first")["exact_p"]),
+        ("Second study", "confirm", power.observed("second")["exact_p"]),
+        ("Both studies", "combined", power.observed("both")["exact_p"]),
+        ("Sol, both studies", "sol", power.observed("both", "sol")["exact_p"])]:
+        d = EXACT[key]["pointwise"]
+        a, m, b, n = d["a"], d["m"], d["b"], d["n"] - d["m"]
+        rows.append([label, f"{a}/{m}", f"{b}/{n}", f"{100*(a/m-b/n):+.1f}",
+                     f"{d['lower']['points']:+.1f} to {d['upper']['points']:+.1f}", f"{p:.3f}"])
+    return rows
+
+
 class Page:
     def __init__(self, canvas, n, scale):
         self.c = canvas
@@ -90,7 +119,7 @@ class Page:
 
     def paragraph(self, content, font=BODY, size=11.5, lead=14.7, color=INK, gap=8, above=0, link=None):
         self.y -= above*self.s
-        content = escape(content)
+        content = escape(content).replace("p = ", "p\u00a0=\u00a0")
         if link:
             content = f'<link href="{link}">{content}</link>'
         p = Paragraph(content, ParagraphStyle("main", fontName=font, fontSize=size*self.s,
@@ -99,7 +128,7 @@ class Page:
         p.drawOn(self.c, L, self.y-h)
         self.y -= h + gap*self.s
 
-    def table(self, rows, proportions):
+    def table(self, rows, proportions, right=None):
         widths = [WIDTH*w/100 for w in proportions]
         for i, row in enumerate(rows):
             assert len(row) == len(widths)
@@ -109,7 +138,7 @@ class Page:
                 style = ParagraphStyle("entry", fontName=HEAD if not i else SANS,
                     fontSize=(8.1 if not i else 8.8)*self.s, leading=11.7*self.s,
                     textColor=HexColor("#FFFFFF" if not i else INK),
-                    alignment=2 if len(widths)>2 and (j>=2 or len(widths) not in (4,6) and j>=1) else 0)
+                    alignment=2 if (j>=right if right else len(widths)>2 and (j>=2 or len(widths) not in (4,6) and j>=1)) else 0)
                 para = Paragraph(escape(word), style)
                 _, h = para.wrap(width-12, 500)
                 paras.append((x+6, h, para))
@@ -163,6 +192,50 @@ class Page:
         self.rule(self.y)
         self.y-=6
 
+    def power(self):
+        left, right, height = L+38, W-L-8, 148*self.s
+        low, high = -30, 30
+        self.y -= 9
+        top = self.y-20
+        base = top-height
+        px = lambda v: left+(right-left)*(v-low)/(high-low)
+        py = lambda v: base+height*v
+        self.text(L, self.y-4, "CHANCE OF DETECTING THE EFFECT", 8.5, HEAD, MUTED)
+        for tick in (0, .2, .4, .6, .8, 1):
+            self.c.setStrokeColor(HexColor("#8FA3AB" if tick == .8 else "#DCE6E6"))
+            self.c.setLineWidth(.6)
+            self.c.line(left, py(tick), right, py(tick))
+            self.text(left-6, py(tick)-3, f"{tick:.0%}", 8.5, SANS, MUTED, True)
+        self.c.line(px(0), base, px(0), top)
+        for tick in range(low, high+1, 10):
+            self.c.setFont(SANS, 8.5)
+            self.c.setFillColor(HexColor(MUTED))
+            self.c.drawCentredString(px(tick), base-12, f"{tick:+d}" if tick else "0")
+        self.c.drawCentredString((left+right)/2, base-25, "Average change in runs finishing within 90 seconds (percentage points)")
+        for study, color, width in (("first", FIRST, 1.6), ("second", SECOND, 1.6), ("both", DARK, 2.4)):
+            curve = POWER["studies"][study]["curve"]
+            points = [(p["effect"], p["power"]) for p in curve]
+            inside = [q for q in points if q[0] >= low]
+            before = [q for q in points if q[0] < low]
+            if before:
+                (x0, y0), (x1, y1) = before[-1], inside[0]
+                inside.insert(0, (low, y0+(y1-y0)*(low-x0)/(x1-x0)))
+            path = self.c.beginPath()
+            path.moveTo(px(inside[0][0]), py(inside[0][1]))
+            for x, y in inside[1:]:
+                path.lineTo(px(x), py(y))
+            self.c.setStrokeColor(HexColor(color))
+            self.c.setLineWidth(width)
+            self.c.setLineJoin(1)
+            self.c.drawPath(path)
+            self.c.setFillColor(HexColor(color))
+            self.c.circle(px(inside[-1][0]), py(inside[-1][1]), 3, fill=1, stroke=0)
+        for study, color, x, y, label in LABELS:
+            self.c.setFillColor(HexColor(color))
+            self.c.circle(px(x)-7, py(y)+3, 2.6, fill=1, stroke=0)
+            self.text(px(x), py(y), label, 8.8, HEAD, INK)
+        self.y = base-34
+
     def body(self, title, raw):
         self.text(L,757,"AGENT GRADING CHANNELS",8.5,HEAD,TEAL)
         self.text(W-L,757,"EMPIRICAL STUDY    /    DECEMBER 2026",8.5,SANS,MUTED,True)
@@ -215,6 +288,12 @@ class Page:
                 self.paragraph(AUDIT,SANS,9.7,12.3,MUTED,4)
             elif block=="@replication":
                 followup(self)
+            elif block=="@confirm":
+                self.table(second_study(),[28,24,24,24],1)
+            elif block=="@pooled":
+                self.table(pooled(),[24,13,13,14,22,14],1)
+            elif block=="@power":
+                self.power()
             elif block=="@references":
                 for i, line in enumerate((HERE/"references.tsv").read_text().splitlines(),1):
                     item,url=line.split("\t")
